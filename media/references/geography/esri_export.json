@@ -1,0 +1,16 @@
+{
+ "href": "https://services.arcgisonline.com/arcgis/rest/directories/arcgisoutput/World_Imagery_MapServer/_ags_map776692de4c8046ccb1f65fa3e66f9bac.jpg",
+ "width": 2048,
+ "height": 1922,
+ "extent": {
+  "xmin": 4180258.3863199316,
+  "ymin": 7525202.6097130124,
+  "xmax": 4181082.1505518015,
+  "ymax": 7525975.6931376485,
+  "spatialReference": {
+   "wkid": 102100,
+   "latestWkid": 3857
+  }
+ },
+ "scale": 1520.2311472837482
+}

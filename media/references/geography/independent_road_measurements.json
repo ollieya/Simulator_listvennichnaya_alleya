@@ -1,0 +1,32 @@
+{
+  "method": "Manual bracket of visible asphalt boundaries on georeferenced 1.5m-long satellite strips; not a survey or calibrated video measurement",
+  "source": "Esri World Imagery export, acquired2026-12-14; acquisition date of imagery unknown",
+  "image_ground_pixel_approx_m": 0.22588857296660916,
+  "samples": [
+    {
+      "axis_station_m": 225,
+      "lateral_south_m": -4.0,
+      "lateral_north_m": 3.5,
+      "rough_width_m": 7.5,
+      "reading_uncertainty_m": 1.5
+    },
+    {
+      "axis_station_m": 425,
+      "lateral_south_m": -3.0,
+      "lateral_north_m": 4.0,
+      "rough_width_m": 7.0,
+      "reading_uncertainty_m": 1.5
+    }
+  ],
+  "uncertainty_type": "Visual plausible bracket, not statistical CI; edges obscured by tree crowns/shadows, image orthorectification and date not independently validated",
+  "other_sections": "15/17 sampled sections substantially obscured or ambiguous; 100/350m offer only partial lower bounds",
+  "sidewalks": "No defensible complete pair of edges in satellite canopy; widths not recovered",
+  "decision": "Does not independently confirm exactly6.5m, but does not support a reliable correction either. Keep working width until calibrated ground observations; compare only broad6–9m bracket.",
+  "evidence": [
+    "road_cross_sections.jpg",
+    "road_cross_sections.json",
+    "teaching_satellite.jpg",
+    "esri_export.json",
+    "satellite_osm_alignment.jpg"
+  ]
+}

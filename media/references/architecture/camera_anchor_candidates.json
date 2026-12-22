@@ -1,0 +1,4087 @@
+[
+  {
+    "building": "way/32791874",
+    "name": "corpus3",
+    "source_photos": [
+      "outputs/final_visual_reconstruction/references/commons/Moscow - Listvenichnaya 3 - 2024-04-20.jpg",
+      "campus_geodata/evidence/media/IMG_6013/frame_065.000s.jpg"
+    ],
+    "height_uncertainty_m": 2.0,
+    "points": [
+      {
+        "id": "vertex_0_ground",
+        "xyz": [
+          46.98840318611548,
+          90.5409703781716,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_0_eave",
+        "xyz": [
+          46.98840318611548,
+          90.5409703781716,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_1_ground",
+        "xyz": [
+          56.66338628445523,
+          63.95337813423275,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_1_eave",
+        "xyz": [
+          56.66338628445523,
+          63.95337813423275,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_2_ground",
+        "xyz": [
+          81.38883180324116,
+          72.90541167174314,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_2_eave",
+        "xyz": [
+          81.38883180324116,
+          72.90541167174314,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_3_ground",
+        "xyz": [
+          88.64524559581173,
+          52.964773415434664,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_3_eave",
+        "xyz": [
+          88.64524559581173,
+          52.964773415434664,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_4_ground",
+        "xyz": [
+          100.54430057183289,
+          57.2070413439301,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_4_eave",
+        "xyz": [
+          100.54430057183289,
+          57.2070413439301,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_5_ground",
+        "xyz": [
+          101.6220318815973,
+          58.120044666574614,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_5_eave",
+        "xyz": [
+          101.6220318815973,
+          58.120044666574614,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_6_ground",
+        "xyz": [
+          101.97290553025508,
+          59.077566636873854,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_6_eave",
+        "xyz": [
+          101.97290553025508,
+          59.077566636873854,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_7_ground",
+        "xyz": [
+          102.22977800726218,
+          60.50270941222407,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_7_eave",
+        "xyz": [
+          102.22977800726218,
+          60.50270941222407,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_8_ground",
+        "xyz": [
+          101.94151091258965,
+          61.82763443721458,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_8_eave",
+        "xyz": [
+          101.94151091258965,
+          61.82763443721458,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_9_ground",
+        "xyz": [
+          101.24595844800093,
+          62.97440786750116,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_9_eave",
+        "xyz": [
+          101.24595844800093,
+          62.97440786750116,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_10_ground",
+        "xyz": [
+          100.40630008140539,
+          63.62015344104255,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_10_eave",
+        "xyz": [
+          100.40630008140539,
+          63.62015344104255,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_11_ground",
+        "xyz": [
+          99.52278588211486,
+          64.0098189140734,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_11_eave",
+        "xyz": [
+          99.52278588211486,
+          64.0098189140734,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_12_ground",
+        "xyz": [
+          98.51396005723288,
+          64.04319753505078,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_12_eave",
+        "xyz": [
+          98.51396005723288,
+          64.04319753505078,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_13_ground",
+        "xyz": [
+          97.30463292462522,
+          63.60894889552958,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_13_eave",
+        "xyz": [
+          97.30463292462522,
+          63.60894889552958,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_14_ground",
+        "xyz": [
+          96.61533011347038,
+          65.55736263041746,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_14_eave",
+        "xyz": [
+          96.61533011347038,
+          65.55736263041746,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_15_ground",
+        "xyz": [
+          95.60644260395875,
+          68.40761377447011,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_15_eave",
+        "xyz": [
+          95.60644260395875,
+          68.40761377447011,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_16_ground",
+        "xyz": [
+          94.55369016595718,
+          71.4582740641621,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_16_eave",
+        "xyz": [
+          94.55369016595718,
+          71.4582740641621,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_17_ground",
+        "xyz": [
+          93.4633430946186,
+          74.52006769334783,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_17_eave",
+        "xyz": [
+          93.4633430946186,
+          74.52006769334783,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_18_ground",
+        "xyz": [
+          91.72756428284995,
+          79.37440276300435,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_18_eave",
+        "xyz": [
+          91.72756428284995,
+          79.37440276300435,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_19_ground",
+        "xyz": [
+          95.3116697009004,
+          80.766215140717,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_19_eave",
+        "xyz": [
+          95.3116697009004,
+          80.766215140717,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_20_ground",
+        "xyz": [
+          98.96470050005752,
+          82.068961006881,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_20_eave",
+        "xyz": [
+          98.96470050005752,
+          82.068961006881,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_21_ground",
+        "xyz": [
+          99.63515320835072,
+          82.32505561429409,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_21_eave",
+        "xyz": [
+          99.63515320835072,
+          82.32505561429409,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_22_ground",
+        "xyz": [
+          103.88344122287108,
+          83.91730024163776,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_22_eave",
+        "xyz": [
+          103.88344122287108,
+          83.91730024163776,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_23_ground",
+        "xyz": [
+          104.3847589046671,
+          82.23609622871501,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_23_eave",
+        "xyz": [
+          104.3847589046671,
+          82.23609622871501,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_24_ground",
+        "xyz": [
+          104.9110961682817,
+          82.40311713852336,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_24_eave",
+        "xyz": [
+          104.9110961682817,
+          82.40311713852336,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_25_ground",
+        "xyz": [
+          105.96377003069294,
+          82.75942691382632,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_25_eave",
+        "xyz": [
+          105.96377003069294,
+          82.75942691382632,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_26_ground",
+        "xyz": [
+          107.28587753138731,
+          83.22708240867846,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_26_eave",
+        "xyz": [
+          107.28587753138731,
+          83.22708240867846,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_27_ground",
+        "xyz": [
+          111.89131980214317,
+          84.89728089097628,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_27_eave",
+        "xyz": [
+          111.89131980214317,
+          84.89728089097628,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_28_ground",
+        "xyz": [
+          112.34876227538584,
+          83.85070788761583,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_28_eave",
+        "xyz": [
+          112.34876227538584,
+          83.85070788761583,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_29_ground",
+        "xyz": [
+          112.67461330119687,
+          83.04907689816939,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_29_eave",
+        "xyz": [
+          112.67461330119687,
+          83.04907689816939,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_30_ground",
+        "xyz": [
+          113.34509238783896,
+          82.2585888032816,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_30_eave",
+        "xyz": [
+          113.34509238783896,
+          82.2585888032816,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_31_ground",
+        "xyz": [
+          114.43538195145547,
+          81.83552994098136,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_31_eave",
+        "xyz": [
+          114.43538195145547,
+          81.83552994098136,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_32_ground",
+        "xyz": [
+          115.47553182645495,
+          81.8689591418246,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_32_eave",
+        "xyz": [
+          115.47553182645495,
+          81.8689591418246,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_33_ground",
+        "xyz": [
+          116.27755489667351,
+          82.64835223483558,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_33_eave",
+        "xyz": [
+          116.27755489667351,
+          82.64835223483558,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_34_ground",
+        "xyz": [
+          116.49683923880801,
+          83.56133636672237,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_34_eave",
+        "xyz": [
+          116.49683923880801,
+          83.56133636672237,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_35_ground",
+        "xyz": [
+          116.42162673595077,
+          84.34070602505099,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_35_eave",
+        "xyz": [
+          116.42162673595077,
+          84.34070602505099,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_36_ground",
+        "xyz": [
+          116.08950736395289,
+          85.209139853187,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_36_eave",
+        "xyz": [
+          116.08950736395289,
+          85.209139853187,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_37_ground",
+        "xyz": [
+          113.2445559039445,
+          93.02504926388502,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_37_eave",
+        "xyz": [
+          113.2445559039445,
+          93.02504926388502,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_38_ground",
+        "xyz": [
+          111.60915753284264,
+          92.43491118375721,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_38_eave",
+        "xyz": [
+          111.60915753284264,
+          92.43491118375721,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_39_ground",
+        "xyz": [
+          105.46811641143776,
+          109.18011515861048,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_39_eave",
+        "xyz": [
+          105.46811641143776,
+          109.18011515861048,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_40_ground",
+        "xyz": [
+          95.79359951540026,
+          105.67271811683685,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_40_eave",
+        "xyz": [
+          95.79359951540026,
+          105.67271811683685,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_41_ground",
+        "xyz": [
+          98.52571715424963,
+          98.1685432349826,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_41_eave",
+        "xyz": [
+          98.52571715424963,
+          98.1685432349826,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_42_ground",
+        "xyz": [
+          63.96921585871311,
+          85.64227978317766,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_42_eave",
+        "xyz": [
+          63.96921585871311,
+          85.64227978317766,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_43_ground",
+        "xyz": [
+          60.416279054911286,
+          95.3955087941693,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_43_eave",
+        "xyz": [
+          60.416279054911286,
+          95.3955087941693,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      }
+    ],
+    "image_pixels": null,
+    "status": "Candidates for manual 2D landmark matching, not established photo correspondences"
+  },
+  {
+    "building": "way/32791722",
+    "name": "corpus12",
+    "source_photos": [
+      "outputs/final_visual_reconstruction/references/commons/Moscow - Listvenichnaya 2 - 2024-04-20 - p12.jpg",
+      "campus_geodata/evidence/media/IMG_6012/frame_004.000s.jpg"
+    ],
+    "height_uncertainty_m": 1.8,
+    "points": [
+      {
+        "id": "vertex_0_ground",
+        "xyz": [
+          124.57570654041385,
+          12.605340260761276,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_0_eave",
+        "xyz": [
+          124.57570654041385,
+          12.605340260761276,
+          12.0
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_1_ground",
+        "xyz": [
+          119.13010179742363,
+          26.856553801637123,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_1_eave",
+        "xyz": [
+          119.13010179742363,
+          26.856553801637123,
+          12.0
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_2_ground",
+        "xyz": [
+          99.54260708995128,
+          19.407494441333522,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_2_eave",
+        "xyz": [
+          99.54260708995128,
+          19.407494441333522,
+          12.0
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_3_ground",
+        "xyz": [
+          122.42794351610011,
+          -40.50332609560876,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_3_eave",
+        "xyz": [
+          122.42794351610011,
+          -40.50332609560876,
+          12.0
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_4_ground",
+        "xyz": [
+          151.90349768289832,
+          -29.290578018300398,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_4_eave",
+        "xyz": [
+          151.90349768289832,
+          -29.290578018300398,
+          12.0
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_5_ground",
+        "xyz": [
+          156.97327570018842,
+          -42.550847636520125,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_5_eave",
+        "xyz": [
+          156.97327570018842,
+          -42.550847636520125,
+          12.0
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_6_ground",
+        "xyz": [
+          147.88748886052517,
+          -46.3032840381326,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_6_eave",
+        "xyz": [
+          147.88748886052517,
+          -46.3032840381326,
+          12.0
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_7_ground",
+        "xyz": [
+          142.58674264315553,
+          -59.074020524678716,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_7_eave",
+        "xyz": [
+          142.58674264315553,
+          -59.074020524678716,
+          12.0
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_8_ground",
+        "xyz": [
+          147.8883593525998,
+          -71.84440189680824,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_8_eave",
+        "xyz": [
+          147.8883593525998,
+          -71.84440189680824,
+          12.0
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_9_ground",
+        "xyz": [
+          160.6841159582497,
+          -77.13253921673791,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_9_eave",
+        "xyz": [
+          160.6841159582497,
+          -77.13253921673791,
+          12.0
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_10_ground",
+        "xyz": [
+          168.89270362361765,
+          -73.74752841555187,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_10_eave",
+        "xyz": [
+          168.89270362361765,
+          -73.74752841555187,
+          12.0
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_11_ground",
+        "xyz": [
+          171.06729693754266,
+          -79.43685513172427,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_11_eave",
+        "xyz": [
+          171.06729693754266,
+          -79.43685513172427,
+          12.0
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_12_ground",
+        "xyz": [
+          205.568379671736,
+          -66.30851499907693,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_12_eave",
+        "xyz": [
+          205.568379671736,
+          -66.30851499907693,
+          12.0
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_13_ground",
+        "xyz": [
+          200.59869533470098,
+          -53.293243322779254,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_13_eave",
+        "xyz": [
+          200.59869533470098,
+          -53.293243322779254,
+          12.0
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_14_ground",
+        "xyz": [
+          179.8016263850517,
+          -61.210342758683886,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_14_eave",
+        "xyz": [
+          179.8016263850517,
+          -61.210342758683886,
+          12.0
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_15_ground",
+        "xyz": [
+          172.53840037286267,
+          -42.873139125384014,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_15_eave",
+        "xyz": [
+          172.53840037286267,
+          -42.873139125384014,
+          12.0
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_16_ground",
+        "xyz": [
+          163.125699289962,
+          -17.710936118319207,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_16_eave",
+        "xyz": [
+          163.125699289962,
+          -17.710936118319207,
+          12.0
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_17_ground",
+        "xyz": [
+          161.7094143623908,
+          -13.858666832865435,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_17_eave",
+        "xyz": [
+          161.7094143623908,
+          -13.858666832865435,
+          12.0
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_18_ground",
+        "xyz": [
+          130.51082634176015,
+          -25.728432826009893,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_18_eave",
+        "xyz": [
+          130.51082634176015,
+          -25.728432826009893,
+          12.0
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_19_ground",
+        "xyz": [
+          116.96877749971252,
+          9.71031975565713,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_19_eave",
+        "xyz": [
+          116.96877749971252,
+          9.71031975565713,
+          12.0
+        ],
+        "kind": "same plan corner; estimated eave height"
+      }
+    ],
+    "image_pixels": null,
+    "status": "Candidates for manual 2D landmark matching, not established photo correspondences"
+  },
+  {
+    "building": "way/32791585",
+    "name": "corpus2",
+    "source_photos": [
+      "campus_geodata/evidence/media/IMG_6013/frame_094.967s.jpg",
+      "outputs/final_completion/references/architecture/kaluga_180.jpg"
+    ],
+    "height_uncertainty_m": 1.5,
+    "points": [
+      {
+        "id": "vertex_0_ground",
+        "xyz": [
+          265.7337513976877,
+          77.02118756502433,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_0_eave",
+        "xyz": [
+          265.7337513976877,
+          77.02118756502433,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_1_ground",
+        "xyz": [
+          253.05168730087615,
+          72.3887349313132,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_1_eave",
+        "xyz": [
+          253.05168730087615,
+          72.3887349313132,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_2_ground",
+        "xyz": [
+          256.3919945786928,
+          63.27028260491076,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_2_eave",
+        "xyz": [
+          256.3919945786928,
+          63.27028260491076,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_3_ground",
+        "xyz": [
+          254.39945573896873,
+          62.45739202725939,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_3_eave",
+        "xyz": [
+          254.39945573896873,
+          62.45739202725939,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_4_ground",
+        "xyz": [
+          252.77034660863845,
+          61.599987998138204,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_4_eave",
+        "xyz": [
+          252.77034660863845,
+          61.599987998138204,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_5_ground",
+        "xyz": [
+          251.91196310314973,
+          60.597888812454215,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_5_eave",
+        "xyz": [
+          251.91196310314973,
+          60.597888812454215,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_6_ground",
+        "xyz": [
+          251.1100202441845,
+          58.78301976993666,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_6_eave",
+        "xyz": [
+          251.1100202441845,
+          58.78301976993666,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_7_ground",
+        "xyz": [
+          251.89966961664032,
+          56.48948611912721,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_7_eave",
+        "xyz": [
+          251.89966961664032,
+          56.48948611912721,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_8_ground",
+        "xyz": [
+          253.93619293541738,
+          55.26487795276947,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_8_eave",
+        "xyz": [
+          253.93619293541738,
+          55.26487795276947,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_9_ground",
+        "xyz": [
+          256.72459825051754,
+          54.71948188521402,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_9_eave",
+        "xyz": [
+          256.72459825051754,
+          54.71948188521402,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_10_ground",
+        "xyz": [
+          259.14950329724695,
+          55.3876588737033,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_10_eave",
+        "xyz": [
+          259.14950329724695,
+          55.3876588737033,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_11_ground",
+        "xyz": [
+          270.29233226310384,
+          25.382530988038546,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_11_eave",
+        "xyz": [
+          270.29233226310384,
+          25.382530988038546,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_12_ground",
+        "xyz": [
+          241.05553624600117,
+          14.703417259896481,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_12_eave",
+        "xyz": [
+          241.05553624600117,
+          14.703417259896481,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_13_ground",
+        "xyz": [
+          245.30458383266532,
+          3.1132864306630372,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_13_eave",
+        "xyz": [
+          245.30458383266532,
+          3.1132864306630372,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_14_ground",
+        "xyz": [
+          287.2236599217199,
+          18.424943652200234,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_14_eave",
+        "xyz": [
+          287.2236599217199,
+          18.424943652200234,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      }
+    ],
+    "image_pixels": null,
+    "status": "Candidates for manual 2D landmark matching, not established photo correspondences"
+  },
+  {
+    "building": "way/32791586",
+    "name": "corpus24",
+    "source_photos": [
+      "campus_geodata/evidence/media/IMG_6013/frame_170.000s.jpg"
+    ],
+    "height_uncertainty_m": 1.5,
+    "points": [
+      {
+        "id": "vertex_0_ground",
+        "xyz": [
+          359.21178822602576,
+          50.26206989737678,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_0_eave",
+        "xyz": [
+          359.21178822602576,
+          50.26206989737678,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_1_ground",
+        "xyz": [
+          345.36094347850263,
+          87.3701703442395,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_1_eave",
+        "xyz": [
+          345.36094347850263,
+          87.3701703442395,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_2_ground",
+        "xyz": [
+          366.0755596398071,
+          95.06538050730566,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_2_eave",
+        "xyz": [
+          366.0755596398071,
+          95.06538050730566,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_3_ground",
+        "xyz": [
+          376.4982553994319,
+          67.15363247111553,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_3_eave",
+        "xyz": [
+          376.4982553994319,
+          67.15363247111553,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_4_ground",
+        "xyz": [
+          391.0411297108973,
+          72.56598485473852,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_4_eave",
+        "xyz": [
+          391.0411297108973,
+          72.56598485473852,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_5_ground",
+        "xyz": [
+          376.2311748370086,
+          112.23469442161226,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_5_eave",
+        "xyz": [
+          376.2311748370086,
+          112.23469442161226,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_6_ground",
+        "xyz": [
+          326.9573242960903,
+          93.9154667152562,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_6_eave",
+        "xyz": [
+          326.9573242960903,
+          93.9154667152562,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_7_ground",
+        "xyz": [
+          330.7552663386461,
+          83.73938713844872,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_7_eave",
+        "xyz": [
+          330.7552663386461,
+          83.73938713844872,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_8_ground",
+        "xyz": [
+          309.6645851896591,
+          75.89957842456842,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_8_eave",
+        "xyz": [
+          309.6645851896591,
+          75.89957842456842,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_9_ground",
+        "xyz": [
+          308.57409852710146,
+          78.80544368166244,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_9_eave",
+        "xyz": [
+          308.57409852710146,
+          78.80544368166244,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_10_ground",
+        "xyz": [
+          296.1489897794675,
+          74.18401723019527,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_10_eave",
+        "xyz": [
+          296.1489897794675,
+          74.18401723019527,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_11_ground",
+        "xyz": [
+          311.6790748879489,
+          32.588926964525854,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_11_eave",
+        "xyz": [
+          311.6790748879489,
+          32.588926964525854,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_12_ground",
+        "xyz": [
+          323.8599175814938,
+          37.12130831754014,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_12_eave",
+        "xyz": [
+          323.8599175814938,
+          37.12130831754014,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_13_ground",
+        "xyz": [
+          313.4562903352951,
+          64.97751351505846,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_13_eave",
+        "xyz": [
+          313.4562903352951,
+          64.97751351505846,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_14_ground",
+        "xyz": [
+          335.1923957561436,
+          73.05120184244186,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_14_eave",
+        "xyz": [
+          335.1923957561436,
+          73.05120184244186,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_15_ground",
+        "xyz": [
+          345.58987717881314,
+          45.19504793163985,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_15_eave",
+        "xyz": [
+          345.58987717881314,
+          45.19504793163985,
+          10.1
+        ],
+        "kind": "same plan corner; estimated eave height"
+      }
+    ],
+    "image_pixels": null,
+    "status": "Candidates for manual 2D landmark matching, not established photo correspondences"
+  },
+  {
+    "building": "way/32791835",
+    "name": "corpus26",
+    "source_photos": [
+      "campus_geodata/evidence/media/IMG_6013/frame_180.000s.jpg"
+    ],
+    "height_uncertainty_m": 2.0,
+    "points": [
+      {
+        "id": "vertex_0_ground",
+        "xyz": [
+          309.04550511258344,
+          146.29906745380484,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_0_eave",
+        "xyz": [
+          309.04550511258344,
+          146.29906745380484,
+          12.0
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_1_ground",
+        "xyz": [
+          319.75360137784605,
+          150.16330047752226,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_1_eave",
+        "xyz": [
+          319.75360137784605,
+          150.16330047752226,
+          12.0
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_2_ground",
+        "xyz": [
+          320.4993912078842,
+          148.11472117783754,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_2_eave",
+        "xyz": [
+          320.4993912078842,
+          148.11472117783754,
+          12.0
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_3_ground",
+        "xyz": [
+          329.67237763803405,
+          151.4221714574535,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_3_eave",
+        "xyz": [
+          329.67237763803405,
+          151.4221714574535,
+          12.0
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_4_ground",
+        "xyz": [
+          337.92429421016925,
+          154.39555284708558,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_4_eave",
+        "xyz": [
+          337.92429421016925,
+          154.39555284708558,
+          12.0
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_5_ground",
+        "xyz": [
+          337.1784972331343,
+          156.44412917087263,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_5_eave",
+        "xyz": [
+          337.1784972331343,
+          156.44412917087263,
+          12.0
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_6_ground",
+        "xyz": [
+          381.38274401039996,
+          172.3803752448694,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_6_eave",
+        "xyz": [
+          381.38274401039996,
+          172.3803752448694,
+          12.0
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_7_ground",
+        "xyz": [
+          372.33899616359315,
+          197.36402271544736,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_7_eave",
+        "xyz": [
+          372.33899616359315,
+          197.36402271544736,
+          12.0
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_8_ground",
+        "xyz": [
+          359.5383463597826,
+          192.74238169565984,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_8_eave",
+        "xyz": [
+          359.5383463597826,
+          192.74238169565984,
+          12.0
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_9_ground",
+        "xyz": [
+          362.9539998200071,
+          183.32340119438584,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_9_eave",
+        "xyz": [
+          362.9539998200071,
+          183.32340119438584,
+          12.0
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_10_ground",
+        "xyz": [
+          283.88745753335945,
+          154.8259022578164,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_10_eave",
+        "xyz": [
+          283.88745753335945,
+          154.8259022578164,
+          12.0
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_11_ground",
+        "xyz": [
+          280.47821914501947,
+          164.2449450120793,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_11_eave",
+        "xyz": [
+          280.47821914501947,
+          164.2449450120793,
+          12.0
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_12_ground",
+        "xyz": [
+          268.9994397476701,
+          160.10241392900815,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_12_eave",
+        "xyz": [
+          268.9994397476701,
+          160.10241392900815,
+          12.0
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_13_ground",
+        "xyz": [
+          278.0489353428936,
+          135.1296867176293,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_13_eave",
+        "xyz": [
+          278.0489353428936,
+          135.1296867176293,
+          12.0
+        ],
+        "kind": "same plan corner; estimated eave height"
+      }
+    ],
+    "image_pixels": null,
+    "status": "Candidates for manual 2D landmark matching, not established photo correspondences"
+  },
+  {
+    "building": "way/27874463",
+    "name": "dorm3",
+    "source_photos": [
+      "outputs/final_visual_reconstruction/references/commons/Moscow - Listvennichnaya 16 - 2026-09 - p01.jpg"
+    ],
+    "height_uncertainty_m": 1.5,
+    "points": [
+      {
+        "id": "vertex_0_ground",
+        "xyz": [
+          999.7599029588465,
+          219.71986102129105,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_0_eave",
+        "xyz": [
+          999.7599029588465,
+          219.71986102129105,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_1_ground",
+        "xyz": [
+          1011.3255839227029,
+          223.70847173627052,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_1_eave",
+        "xyz": [
+          1011.3255839227029,
+          223.70847173627052,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_2_ground",
+        "xyz": [
+          1008.6483040151575,
+          231.44589772991418,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_2_eave",
+        "xyz": [
+          1008.6483040151575,
+          231.44589772991418,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_3_ground",
+        "xyz": [
+          1019.2365675485264,
+          235.1002859840798,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_3_eave",
+        "xyz": [
+          1019.2365675485264,
+          235.1002859840798,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_4_ground",
+        "xyz": [
+          1016.4464216614922,
+          243.1605634201272,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_4_eave",
+        "xyz": [
+          1016.4464216614922,
+          243.1605634201272,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_5_ground",
+        "xyz": [
+          1005.9584169775757,
+          239.55074070690236,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_5_eave",
+        "xyz": [
+          1005.9584169775757,
+          239.55074070690236,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_6_ground",
+        "xyz": [
+          996.6726937768376,
+          266.3701246720154,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_6_eave",
+        "xyz": [
+          996.6726937768376,
+          266.3701246720154,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_7_ground",
+        "xyz": [
+          1003.3200730917617,
+          268.6652369182153,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_7_eave",
+        "xyz": [
+          1003.3200730917617,
+          268.6652369182153,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_8_ground",
+        "xyz": [
+          992.1096029492867,
+          301.0288617862096,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_8_eave",
+        "xyz": [
+          992.1096029492867,
+          301.0288617862096,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_9_ground",
+        "xyz": [
+          1016.1990888384785,
+          309.34031518531924,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_9_eave",
+        "xyz": [
+          1016.1990888384785,
+          309.34031518531924,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_10_ground",
+        "xyz": [
+          1040.7333072945917,
+          317.7967496167581,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_10_eave",
+        "xyz": [
+          1040.7333072945917,
+          317.7967496167581,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_11_ground",
+        "xyz": [
+          1052.151015355153,
+          284.8098022190032,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_11_eave",
+        "xyz": [
+          1052.151015355153,
+          284.8098022190032,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_12_ground",
+        "xyz": [
+          1058.4412236544267,
+          286.98243966025825,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_12_eave",
+        "xyz": [
+          1058.4412236544267,
+          286.98243966025825,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_13_ground",
+        "xyz": [
+          1072.9817032754868,
+          244.98899915538007,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_13_eave",
+        "xyz": [
+          1072.9817032754868,
+          244.98899915538007,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_14_ground",
+        "xyz": [
+          1087.2851379001063,
+          249.9137366970349,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_14_eave",
+        "xyz": [
+          1087.2851379001063,
+          249.9137366970349,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_15_ground",
+        "xyz": [
+          1072.0673602877832,
+          293.8665259267068,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_15_eave",
+        "xyz": [
+          1072.0673602877832,
+          293.8665259267068,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_16_ground",
+        "xyz": [
+          1063.6282257381051,
+          290.95850498112213,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_16_eave",
+        "xyz": [
+          1063.6282257381051,
+          290.95850498112213,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_17_ground",
+        "xyz": [
+          1050.291830367797,
+          329.4673647563701,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_17_eave",
+        "xyz": [
+          1050.291830367797,
+          329.4673647563701,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_18_ground",
+        "xyz": [
+          1038.5385120184253,
+          325.42293513497947,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_18_eave",
+        "xyz": [
+          1038.5385120184253,
+          325.42293513497947,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_19_ground",
+        "xyz": [
+          1036.4067315812013,
+          331.579464017301,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_19_eave",
+        "xyz": [
+          1036.4067315812013,
+          331.579464017301,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_20_ground",
+        "xyz": [
+          1011.2398069382969,
+          322.9002286479181,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_20_eave",
+        "xyz": [
+          1011.2398069382969,
+          322.9002286479181,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_21_ground",
+        "xyz": [
+          985.7971140095276,
+          314.1320056438232,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_21_eave",
+        "xyz": [
+          985.7971140095276,
+          314.1320056438232,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_22_ground",
+        "xyz": [
+          988.1545439041681,
+          307.3186042357356,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_22_eave",
+        "xyz": [
+          988.1545439041681,
+          307.3186042357356,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_23_ground",
+        "xyz": [
+          983.2176034533845,
+          305.6139982541142,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_23_eave",
+        "xyz": [
+          983.2176034533845,
+          305.6139982541142,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_24_ground",
+        "xyz": [
+          978.575119451802,
+          304.0208031479806,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_24_eave",
+        "xyz": [
+          978.575119451802,
+          304.0208031479806,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_25_ground",
+        "xyz": [
+          990.6005626253038,
+          269.2858117998174,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_25_eave",
+        "xyz": [
+          990.6005626253038,
+          269.2858117998174,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_26_ground",
+        "xyz": [
+          983.4519593111037,
+          266.82359713506895,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_26_eave",
+        "xyz": [
+          983.4519593111037,
+          266.82359713506895,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      }
+    ],
+    "image_pixels": null,
+    "status": "Candidates for manual 2D landmark matching, not established photo correspondences"
+  },
+  {
+    "building": "way/27874464",
+    "name": "dorm2",
+    "source_photos": [],
+    "height_uncertainty_m": 2.0,
+    "points": [
+      {
+        "id": "vertex_0_ground",
+        "xyz": [
+          883.8527537128086,
+          172.65404559459324,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_0_eave",
+        "xyz": [
+          883.8527537128086,
+          172.65404559459324,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_1_ground",
+        "xyz": [
+          895.1492588898054,
+          176.53095265357,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_1_eave",
+        "xyz": [
+          895.1492588898054,
+          176.53095265357,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_2_ground",
+        "xyz": [
+          893.0677583885004,
+          182.5762221357757,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_2_eave",
+        "xyz": [
+          893.0677583885004,
+          182.5762221357757,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_3_ground",
+        "xyz": [
+          880.4534916498965,
+          219.19298606945804,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_3_eave",
+        "xyz": [
+          880.4534916498965,
+          219.19298606945804,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_4_ground",
+        "xyz": [
+          887.4268040878374,
+          221.5881916763707,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_4_eave",
+        "xyz": [
+          887.4268040878374,
+          221.5881916763707,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_5_ground",
+        "xyz": [
+          876.2609235606081,
+          254.01892590533345,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_5_eave",
+        "xyz": [
+          876.2609235606081,
+          254.01892590533345,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_6_ground",
+        "xyz": [
+          897.6881646786842,
+          261.3716697566897,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_6_eave",
+        "xyz": [
+          897.6881646786842,
+          261.3716697566897,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_7_ground",
+        "xyz": [
+          924.9044161118978,
+          270.7075811156386,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_7_eave",
+        "xyz": [
+          924.9044161118978,
+          270.7075811156386,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_8_ground",
+        "xyz": [
+          936.2587049621907,
+          237.7425854376489,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_8_eave",
+        "xyz": [
+          936.2587049621907,
+          237.7425854376489,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_9_ground",
+        "xyz": [
+          942.6179602452382,
+          239.92620356825094,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_9_eave",
+        "xyz": [
+          942.6179602452382,
+          239.92620356825094,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_10_ground",
+        "xyz": [
+          957.0822890689495,
+          197.9212273477653,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_10_eave",
+        "xyz": [
+          957.0822890689495,
+          197.9212273477653,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_11_ground",
+        "xyz": [
+          971.3797470909507,
+          202.83444718962323,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_11_eave",
+        "xyz": [
+          971.3797470909507,
+          202.83444718962323,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_12_ground",
+        "xyz": [
+          956.2381627008893,
+          246.80992423398322,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_12_eave",
+        "xyz": [
+          956.2381627008893,
+          246.80992423398322,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_13_ground",
+        "xyz": [
+          947.7299383541933,
+          243.89097984239567,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_13_eave",
+        "xyz": [
+          947.7299383541933,
+          243.89097984239567,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_14_ground",
+        "xyz": [
+          934.4633473416719,
+          282.4113419237117,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_14_eave",
+        "xyz": [
+          934.4633473416719,
+          282.4113419237117,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_15_ground",
+        "xyz": [
+          922.6721994542243,
+          278.36721835765525,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_15_eave",
+        "xyz": [
+          922.6721994542243,
+          278.36721835765525,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_16_ground",
+        "xyz": [
+          920.5656325081984,
+          284.47927352326246,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_16_eave",
+        "xyz": [
+          920.5656325081984,
+          284.47927352326246,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_17_ground",
+        "xyz": [
+          892.8294425982276,
+          274.96514000219094,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_17_eave",
+        "xyz": [
+          892.8294425982276,
+          274.96514000219094,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_18_ground",
+        "xyz": [
+          869.9173899231312,
+          267.11109724107456,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_18_eave",
+        "xyz": [
+          869.9173899231312,
+          267.11109724107456,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_19_ground",
+        "xyz": [
+          872.280938007017,
+          260.2530990654434,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_19_eave",
+        "xyz": [
+          872.280938007017,
+          260.2530990654434,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_20_ground",
+        "xyz": [
+          862.7389114413686,
+          256.97782927998395,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_20_eave",
+        "xyz": [
+          862.7389114413686,
+          256.97782927998395,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_21_ground",
+        "xyz": [
+          874.707172233158,
+          222.20910626317493,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_21_eave",
+        "xyz": [
+          874.707172233158,
+          222.20910626317493,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_22_ground",
+        "xyz": [
+          867.6210766080158,
+          219.7804968932166,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_22_eave",
+        "xyz": [
+          867.6210766080158,
+          219.7804968932166,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      }
+    ],
+    "image_pixels": null,
+    "status": "Candidates for manual 2D landmark matching, not established photo correspondences"
+  },
+  {
+    "building": "way/27874465",
+    "name": "dorm1",
+    "source_photos": [],
+    "height_uncertainty_m": 2.0,
+    "points": [
+      {
+        "id": "vertex_0_ground",
+        "xyz": [
+          763.4240421660065,
+          133.15043816866645,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_0_eave",
+        "xyz": [
+          763.4240421660065,
+          133.15043816866645,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_1_ground",
+        "xyz": [
+          764.5524642410999,
+          129.96634659254306,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_1_eave",
+        "xyz": [
+          764.5524642410999,
+          129.96634659254306,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_2_ground",
+        "xyz": [
+          768.4057515111215,
+          131.32536088431127,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_2_eave",
+        "xyz": [
+          768.4057515111215,
+          131.32536088431127,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_3_ground",
+        "xyz": [
+          775.310334240828,
+          133.76490931315902,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_3_eave",
+        "xyz": [
+          775.310334240828,
+          133.76490931315902,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_4_ground",
+        "xyz": [
+          759.2053073628092,
+          179.17716798609962,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_4_eave",
+        "xyz": [
+          759.2053073628092,
+          179.17716798609962,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_5_ground",
+        "xyz": [
+          766.6737098487256,
+          181.80607755494714,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_5_eave",
+        "xyz": [
+          766.6737098487256,
+          181.80607755494714,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_6_ground",
+        "xyz": [
+          755.2956533608069,
+          213.89193317050604,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_6_eave",
+        "xyz": [
+          755.2956533608069,
+          213.89193317050604,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_7_ground",
+        "xyz": [
+          777.6881259587499,
+          221.80094620722724,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_7_eave",
+        "xyz": [
+          777.6881259587499,
+          221.80094620722724,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_8_ground",
+        "xyz": [
+          803.7833367180118,
+          231.01342366378145,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_8_eave",
+        "xyz": [
+          803.7833367180118,
+          231.01342366378145,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_9_ground",
+        "xyz": [
+          815.5315816395864,
+          197.90344665105346,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_9_eave",
+        "xyz": [
+          815.5315816395864,
+          197.90344665105346,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_10_ground",
+        "xyz": [
+          821.4962255671951,
+          200.00887577603785,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_10_eave",
+        "xyz": [
+          821.4962255671951,
+          200.00887577603785,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_11_ground",
+        "xyz": [
+          836.3793185302911,
+          158.04811467641676,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_11_eave",
+        "xyz": [
+          836.3793185302911,
+          158.04811467641676,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_12_ground",
+        "xyz": [
+          850.6143642601912,
+          163.0722630307796,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_12_eave",
+        "xyz": [
+          850.6143642601912,
+          163.0722630307796,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_13_ground",
+        "xyz": [
+          849.9372772080774,
+          164.9871581556946,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_13_eave",
+        "xyz": [
+          849.9372772080774,
+          164.9871581556946,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_14_ground",
+        "xyz": [
+          835.0728849701966,
+          206.8922073784587,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_14_eave",
+        "xyz": [
+          835.0728849701966,
+          206.8922073784587,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_15_ground",
+        "xyz": [
+          827.0344203921034,
+          204.05152748514533,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_15_eave",
+        "xyz": [
+          827.0344203921034,
+          204.05152748514533,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_16_ground",
+        "xyz": [
+          813.3803099612071,
+          242.5387818553458,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_16_eave",
+        "xyz": [
+          813.3803099612071,
+          242.5387818553458,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_17_ground",
+        "xyz": [
+          801.8270452490138,
+          238.46162992501786,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_17_eave",
+        "xyz": [
+          801.8270452490138,
+          238.46162992501786,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_18_ground",
+        "xyz": [
+          799.5702044066907,
+          244.8297950126405,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_18_eave",
+        "xyz": [
+          799.5702044066907,
+          244.8297950126405,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_19_ground",
+        "xyz": [
+          772.8485348302407,
+          235.3834195051615,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_19_eave",
+        "xyz": [
+          772.8485348302407,
+          235.3834195051615,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_20_ground",
+        "xyz": [
+          749.0840032351902,
+          227.0065710705211,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_20_eave",
+        "xyz": [
+          749.0840032351902,
+          227.0065710705211,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_21_ground",
+        "xyz": [
+          751.4097373889326,
+          220.43798192854058,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_21_eave",
+        "xyz": [
+          751.4097373889326,
+          220.43798192854058,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_22_ground",
+        "xyz": [
+          741.7046485798993,
+          217.00707594130168,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_22_eave",
+        "xyz": [
+          741.7046485798993,
+          217.00707594130168,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_23_ground",
+        "xyz": [
+          753.9665084045943,
+          182.43848215944297,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_23_eave",
+        "xyz": [
+          753.9665084045943,
+          182.43848215944297,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_24_ground",
+        "xyz": [
+          746.8364347995994,
+          179.92099151168838,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_24_eave",
+        "xyz": [
+          746.8364347995994,
+          179.92099151168838,
+          13.3
+        ],
+        "kind": "same plan corner; estimated eave height"
+      }
+    ],
+    "image_pixels": null,
+    "status": "Candidates for manual 2D landmark matching, not established photo correspondences"
+  },
+  {
+    "building": "way/32791290",
+    "name": "dorm11",
+    "source_photos": [],
+    "height_uncertainty_m": 4.0,
+    "points": [
+      {
+        "id": "vertex_0_ground",
+        "xyz": [
+          1138.31877494577,
+          204.8234621564721,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_0_eave",
+        "xyz": [
+          1138.31877494577,
+          204.8234621564721,
+          48.5
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_1_ground",
+        "xyz": [
+          1145.8620901229042,
+          207.46417810596498,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_1_eave",
+        "xyz": [
+          1145.8620901229042,
+          207.46417810596498,
+          48.5
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_2_ground",
+        "xyz": [
+          1150.8910403499158,
+          193.18073673543688,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_2_eave",
+        "xyz": [
+          1150.8910403499158,
+          193.18073673543688,
+          48.5
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_3_ground",
+        "xyz": [
+          1165.2947773227474,
+          198.2282303706274,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_3_eave",
+        "xyz": [
+          1165.2947773227474,
+          198.2282303706274,
+          48.5
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_4_ground",
+        "xyz": [
+          1159.1997879193732,
+          215.56205433404267,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_4_eave",
+        "xyz": [
+          1159.1997879193732,
+          215.56205433404267,
+          48.5
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_5_ground",
+        "xyz": [
+          1153.016044722906,
+          213.3892993509898,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_5_eave",
+        "xyz": [
+          1153.016044722906,
+          213.3892993509898,
+          48.5
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_6_ground",
+        "xyz": [
+          1141.8169874468801,
+          245.21811169990096,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_6_eave",
+        "xyz": [
+          1141.8169874468801,
+          245.21811169990096,
+          48.5
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_7_ground",
+        "xyz": [
+          1126.0413093504412,
+          239.6804484557546,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_7_eave",
+        "xyz": [
+          1126.0413093504412,
+          239.6804484557546,
+          48.5
+        ],
+        "kind": "same plan corner; estimated eave height"
+      }
+    ],
+    "image_pixels": null,
+    "status": "Candidates for manual 2D landmark matching, not established photo correspondences"
+  },
+  {
+    "building": "way/32791292",
+    "name": "dorm4",
+    "source_photos": [],
+    "height_uncertainty_m": 5.0,
+    "points": [
+      {
+        "id": "vertex_0_ground",
+        "xyz": [
+          1019.9403202015703,
+          146.67515138223644,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_0_eave",
+        "xyz": [
+          1019.9403202015703,
+          146.67515138223644,
+          70.9
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_1_ground",
+        "xyz": [
+          1024.9651572227071,
+          148.34641782879743,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_1_eave",
+        "xyz": [
+          1024.9651572227071,
+          148.34641782879743,
+          70.9
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_2_ground",
+        "xyz": [
+          1027.5171707487236,
+          140.73144586608998,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_2_eave",
+        "xyz": [
+          1027.5171707487236,
+          140.73144586608998,
+          70.9
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_3_ground",
+        "xyz": [
+          1035.3426373345028,
+          143.3386345633318,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_3_eave",
+        "xyz": [
+          1035.3426373345028,
+          143.3386345633318,
+          70.9
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_4_ground",
+        "xyz": [
+          1049.9722832923524,
+          148.22992447888288,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_4_eave",
+        "xyz": [
+          1049.9722832923524,
+          148.22992447888288,
+          70.9
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_5_ground",
+        "xyz": [
+          1044.7239787398144,
+          163.88289655773806,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_5_eave",
+        "xyz": [
+          1044.7239787398144,
+          163.88289655773806,
+          70.9
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_6_ground",
+        "xyz": [
+          1035.5828318770245,
+          160.83002133229348,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_6_eave",
+        "xyz": [
+          1035.5828318770245,
+          160.83002133229348,
+          70.9
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_7_ground",
+        "xyz": [
+          1031.3252998233193,
+          173.52163362365164,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_7_eave",
+        "xyz": [
+          1031.3252998233193,
+          173.52163362365164,
+          70.9
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_8_ground",
+        "xyz": [
+          1026.4759247167997,
+          171.90607066303943,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_8_eave",
+        "xyz": [
+          1026.4759247167997,
+          171.90607066303943,
+          70.9
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_9_ground",
+        "xyz": [
+          1024.7954966742966,
+          176.91592074048287,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_9_eave",
+        "xyz": [
+          1024.7954966742966,
+          176.91592074048287,
+          70.9
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_10_ground",
+        "xyz": [
+          1016.4751224967891,
+          174.1416267138354,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_10_eave",
+        "xyz": [
+          1016.4751224967891,
+          174.1416267138354,
+          70.9
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_11_ground",
+        "xyz": [
+          1018.2245133010529,
+          168.93137972930586,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_11_eave",
+        "xyz": [
+          1018.2245133010529,
+          168.93137972930586,
+          70.9
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_12_ground",
+        "xyz": [
+          1013.0555960911572,
+          167.20441797806419,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_12_eave",
+        "xyz": [
+          1013.0555960911572,
+          167.20441797806419,
+          70.9
+        ],
+        "kind": "same plan corner; estimated eave height"
+      }
+    ],
+    "image_pixels": null,
+    "status": "Candidates for manual 2D landmark matching, not established photo correspondences"
+  },
+  {
+    "building": "way/32791293",
+    "name": "dorm5",
+    "source_photos": [],
+    "height_uncertainty_m": 5.0,
+    "points": [
+      {
+        "id": "vertex_0_ground",
+        "xyz": [
+          1074.7003368139663,
+          161.74137842197206,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_0_eave",
+        "xyz": [
+          1074.7003368139663,
+          161.74137842197206,
+          70.9
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_1_ground",
+        "xyz": [
+          1078.3593099325865,
+          162.889076167913,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_1_eave",
+        "xyz": [
+          1078.3593099325865,
+          162.889076167913,
+          70.9
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_2_ground",
+        "xyz": [
+          1080.0586942837613,
+          157.51183351194513,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_2_eave",
+        "xyz": [
+          1080.0586942837613,
+          157.51183351194513,
+          70.9
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_3_ground",
+        "xyz": [
+          1085.4218490790427,
+          159.19438811711103,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_3_eave",
+        "xyz": [
+          1085.4218490790427,
+          159.19438811711103,
+          70.9
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_4_ground",
+        "xyz": [
+          1094.963992926489,
+          162.19180010672068,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_4_eave",
+        "xyz": [
+          1094.963992926489,
+          162.19180010672068,
+          70.9
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_5_ground",
+        "xyz": [
+          1102.5016158223702,
+          138.3115307881983,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_5_eave",
+        "xyz": [
+          1102.5016158223702,
+          138.3115307881983,
+          70.9
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_6_ground",
+        "xyz": [
+          1115.9095311766637,
+          142.523565913637,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_6_eave",
+        "xyz": [
+          1115.9095311766637,
+          142.523565913637,
+          70.9
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_7_ground",
+        "xyz": [
+          1114.4107674694287,
+          147.2662146424862,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_7_eave",
+        "xyz": [
+          1114.4107674694287,
+          147.2662146424862,
+          70.9
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_8_ground",
+        "xyz": [
+          1121.5971405438265,
+          149.52824448474541,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_8_eave",
+        "xyz": [
+          1121.5971405438265,
+          149.52824448474541,
+          70.9
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_9_ground",
+        "xyz": [
+          1109.8704642915536,
+          186.65672829294877,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_9_eave",
+        "xyz": [
+          1109.8704642915536,
+          186.65672829294877,
+          70.9
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_10_ground",
+        "xyz": [
+          1098.6242164739836,
+          183.1244251922786,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_10_eave",
+        "xyz": [
+          1098.6242164739836,
+          183.1244251922786,
+          70.9
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_11_ground",
+        "xyz": [
+          1097.7462999648155,
+          185.8965398809125,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_11_eave",
+        "xyz": [
+          1097.7462999648155,
+          185.8965398809125,
+          70.9
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_12_ground",
+        "xyz": [
+          1090.6038158685485,
+          183.71249762040227,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_12_eave",
+        "xyz": [
+          1090.6038158685485,
+          183.71249762040227,
+          70.9
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_13_ground",
+        "xyz": [
+          1083.7182484110806,
+          181.42832634138645,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_13_eave",
+        "xyz": [
+          1083.7182484110806,
+          181.42832634138645,
+          70.9
+        ],
+        "kind": "same plan corner; estimated eave height"
+      },
+      {
+        "id": "vertex_14_ground",
+        "xyz": [
+          1069.846772563927,
+          177.12720504088958,
+          0
+        ],
+        "kind": "OSM footprint corner; not field surveyed"
+      },
+      {
+        "id": "vertex_14_eave",
+        "xyz": [
+          1069.846772563927,
+          177.12720504088958,
+          70.9
+        ],
+        "kind": "same plan corner; estimated eave height"
+      }
+    ],
+    "image_pixels": null,
+    "status": "Candidates for manual 2D landmark matching, not established photo correspondences"
+  }
+]

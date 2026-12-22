@@ -1,0 +1,342 @@
+[
+  {
+    "station_from_axis_start_m": 25,
+    "center_enu": [
+      7.342515412234274,
+      2.856436889778945
+    ],
+    "unit_tangent": [
+      0.9369657131275388,
+      0.34942131077454724
+    ],
+    "unit_left_normal": [
+      -0.34942131077454724,
+      0.9369657131275388
+    ],
+    "center_pixel": [
+      73.88816524654317,
+      1601.598427909431
+    ],
+    "image_sampling": "median not applied; actual 1.5m longitudinal strip; x is lateral metres, negative=south"
+  },
+  {
+    "station_from_axis_start_m": 50,
+    "center_enu": [
+      30.775072979013302,
+      11.569323068493459
+    ],
+    "unit_tangent": [
+      0.9377984230208444,
+      0.34718023817552957
+    ],
+    "unit_left_normal": [
+      -0.34718023817552957,
+      0.9377984230208444
+    ],
+    "center_pixel": [
+      177.38402131476644,
+      1563.0344677007438
+    ],
+    "image_sampling": "median not applied; actual 1.5m longitudinal strip; x is lateral metres, negative=south"
+  },
+  {
+    "station_from_axis_start_m": 75,
+    "center_enu": [
+      54.22003355453441,
+      20.2488290228817
+    ],
+    "unit_tangent": [
+      0.9377984230208444,
+      0.34718023817552957
+    ],
+    "unit_left_normal": [
+      -0.34718023817552957,
+      0.9377984230208444
+    ],
+    "center_pixel": [
+      280.93507229250423,
+      1524.6187370255766
+    ],
+    "image_sampling": "median not applied; actual 1.5m longitudinal strip; x is lateral metres, negative=south"
+  },
+  {
+    "station_from_axis_start_m": 100,
+    "center_enu": [
+      77.67031724796095,
+      28.91369140409353
+    ],
+    "unit_tangent": [
+      0.9418306224171328,
+      0.3360879031999762
+    ],
+    "unit_left_normal": [
+      -0.3360879031999762,
+      0.9418306224171328
+    ],
+    "center_pixel": [
+      384.51004734729634,
+      1486.2683057425818
+    ],
+    "image_sampling": "median not applied; actual 1.5m longitudinal strip; x is lateral metres, negative=south"
+  },
+  {
+    "station_from_axis_start_m": 125,
+    "center_enu": [
+      101.21608280838927,
+      37.315888984092936
+    ],
+    "unit_tangent": [
+      0.9418306224171328,
+      0.3360879031999762
+    ],
+    "unit_left_normal": [
+      -0.3360879031999762,
+      0.9418306224171328
+    ],
+    "center_pixel": [
+      488.50713121442,
+      1449.0809671060206
+    ],
+    "image_sampling": "median not applied; actual 1.5m longitudinal strip; x is lateral metres, negative=south"
+  },
+  {
+    "station_from_axis_start_m": 150,
+    "center_enu": [
+      124.76159038402874,
+      45.71880944025118
+    ],
+    "unit_tangent": [
+      0.9418060619826567,
+      0.33615672180207884
+    ],
+    "unit_left_normal": [
+      -0.33615672180207884,
+      0.9418060619826567
+    ],
+    "center_pixel": [
+      592.5034784293408,
+      1411.8909227045485
+    ],
+    "image_sampling": "median not applied; actual 1.5m longitudinal strip; x is lateral metres, negative=south"
+  },
+  {
+    "station_from_axis_start_m": 175,
+    "center_enu": [
+      148.30674193359516,
+      54.122727485303145
+    ],
+    "unit_tangent": [
+      0.9418060619826567,
+      0.33615672180207884
+    ],
+    "unit_left_normal": [
+      -0.33615672180207884,
+      0.9418060619826567
+    ],
+    "center_pixel": [
+      696.4986560528172,
+      1374.6969565818736
+    ],
+    "image_sampling": "median not applied; actual 1.5m longitudinal strip; x is lateral metres, negative=south"
+  },
+  {
+    "station_from_axis_start_m": 200,
+    "center_enu": [
+      171.8510195386663,
+      62.529092717371775
+    ],
+    "unit_tangent": [
+      0.9416901336173151,
+      0.33648134011829434
+    ],
+    "unit_left_normal": [
+      -0.33648134011829434,
+      0.9416901336173151
+    ],
+    "center_pixel": [
+      800.4903768457775,
+      1337.4926523844924
+    ],
+    "image_sampling": "median not applied; actual 1.5m longitudinal strip; x is lateral metres, negative=south"
+  },
+  {
+    "station_from_axis_start_m": 225,
+    "center_enu": [
+      195.39327287909916,
+      70.94112622032914
+    ],
+    "unit_tangent": [
+      0.9416901336173151,
+      0.33648134011829434
+    ],
+    "unit_left_normal": [
+      -0.33648134011829434,
+      0.9416901336173151
+    ],
+    "center_pixel": [
+      904.4735608468526,
+      1300.263752620325
+    ],
+    "image_sampling": "median not applied; actual 1.5m longitudinal strip; x is lateral metres, negative=south"
+  },
+  {
+    "station_from_axis_start_m": 250,
+    "center_enu": [
+      218.93552621953205,
+      79.3531597232865
+    ],
+    "unit_tangent": [
+      0.9416901336173151,
+      0.33648134011829434
+    ],
+    "unit_left_normal": [
+      -0.33648134011829434,
+      0.9416901336173151
+    ],
+    "center_pixel": [
+      1008.4571479601095,
+      1263.0353463988354
+    ],
+    "image_sampling": "median not applied; actual 1.5m longitudinal strip; x is lateral metres, negative=south"
+  },
+  {
+    "station_from_axis_start_m": 275,
+    "center_enu": [
+      242.47777955996492,
+      87.76519322624385
+    ],
+    "unit_tangent": [
+      0.9416901336173151,
+      0.33648134011829434
+    ],
+    "unit_left_normal": [
+      -0.33648134011829434,
+      0.9416901336173151
+    ],
+    "center_pixel": [
+      1112.4411381751293,
+      1225.8074337408632
+    ],
+    "image_sampling": "median not applied; actual 1.5m longitudinal strip; x is lateral metres, negative=south"
+  },
+  {
+    "station_from_axis_start_m": 300,
+    "center_enu": [
+      266.02003290039784,
+      96.17722672920121
+    ],
+    "unit_tangent": [
+      0.9416901336173151,
+      0.33648134011829434
+    ],
+    "unit_left_normal": [
+      -0.33648134011829434,
+      0.9416901336173151
+    ],
+    "center_pixel": [
+      1216.4255314838076,
+      1188.5800146255688
+    ],
+    "image_sampling": "median not applied; actual 1.5m longitudinal strip; x is lateral metres, negative=south"
+  },
+  {
+    "station_from_axis_start_m": 325,
+    "center_enu": [
+      289.540540396203,
+      104.6496563922271
+    ],
+    "unit_tangent": [
+      0.940047112360548,
+      0.34104461078075266
+    ],
+    "unit_left_normal": [
+      -0.34104461078075266,
+      0.940047112360548
+    ],
+    "center_pixel": [
+      1320.31429762808,
+      1151.0857551003887
+    ],
+    "image_sampling": "median not applied; actual 1.5m longitudinal strip; x is lateral metres, negative=south"
+  },
+  {
+    "station_from_axis_start_m": 350,
+    "center_enu": [
+      313.0389002804569,
+      113.1834978700888
+    ],
+    "unit_tangent": [
+      0.9388805021637125,
+      0.34424323182426536
+    ],
+    "unit_left_normal": [
+      -0.34424323182426536,
+      0.9388805021637125
+    ],
+    "center_pixel": [
+      1424.105666152441,
+      1113.3201563685407
+    ],
+    "image_sampling": "median not applied; actual 1.5m longitudinal strip; x is lateral metres, negative=south"
+  },
+  {
+    "station_from_axis_start_m": 375,
+    "center_enu": [
+      336.5109128345498,
+      121.78957866569543
+    ],
+    "unit_tangent": [
+      0.9388805021637125,
+      0.34424323182426536
+    ],
+    "unit_left_normal": [
+      -0.34424323182426536,
+      0.9388805021637125
+    ],
+    "center_pixel": [
+      1527.7810950055975,
+      1075.235288555977
+    ],
+    "image_sampling": "median not applied; actual 1.5m longitudinal strip; x is lateral metres, negative=south"
+  },
+  {
+    "station_from_axis_start_m": 400,
+    "center_enu": [
+      360.106853749044,
+      130.04874272570228
+    ],
+    "unit_tangent": [
+      0.9444871472206466,
+      0.32854836589915404
+    ],
+    "unit_left_normal": [
+      -0.32854836589915404,
+      0.9444871472206466
+    ],
+    "center_pixel": [
+      1632.0041836214768,
+      1038.6864969812675
+    ],
+    "image_sampling": "median not applied; actual 1.5m longitudinal strip; x is lateral metres, negative=south"
+  },
+  {
+    "station_from_axis_start_m": 425,
+    "center_enu": [
+      383.7190324295601,
+      138.26245187318116
+    ],
+    "unit_tangent": [
+      0.9444871472206466,
+      0.32854836589915404
+    ],
+    "unit_left_normal": [
+      -0.32854836589915404,
+      0.9444871472206466
+    ],
+    "center_pixel": [
+      1736.2993713980557,
+      1002.3394061849685
+    ],
+    "image_sampling": "median not applied; actual 1.5m longitudinal strip; x is lateral metres, negative=south"
+  }
+]

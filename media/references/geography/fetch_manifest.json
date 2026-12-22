@@ -1,0 +1,101 @@
+[
+  {
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer?f=pjson",
+    "path": "esri_service.json",
+    "requested_utc": "2026-12-14T20:30:12Z",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 11142,
+    "sha256": "3c41ca79d7ddc2267fa1ac60c43263acbfed04915e3b2433e6b8e5d30378e2dc"
+  },
+  {
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=4180258.38631993%2C7525202.612784274%2C4181082.1505518%2C7525975.690066384&bboxSR=3857&imageSR=3857&size=2048%2C1922&format=jpg&f=pjson",
+    "path": "esri_export.json",
+    "requested_utc": "2026-12-14T20:30:13Z",
+    "status": 200,
+    "content_type": "text/plain;charset=UTF-8",
+    "bytes": 423,
+    "sha256": "ce68e899f64baff39760d85b09b879af2a38c8dfd3e20a944ae7504b5f0467d0"
+  },
+  {
+    "url": "https://services.arcgisonline.com/arcgis/rest/directories/arcgisoutput/World_Imagery_MapServer/_ags_map776692de4c8046ccb1f65fa3e66f9bac.jpg",
+    "path": "teaching_satellite.jpg",
+    "requested_utc": "2026-12-14T20:30:42Z",
+    "status": 200,
+    "content_type": "image/jpeg",
+    "bytes": 957889,
+    "sha256": "45bbbd09552a2ba7c9dd87341d8cc18c3b913461b860ef7987b4890375094f48"
+  },
+  {
+    "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N55_00_E037_00_DEM/Copernicus_DSM_COG_10_N55_00_E037_00_DEM.tif",
+    "path": "copernicus_N55_E037.tif",
+    "requested_utc": "2026-12-14T20:30:12Z",
+    "status": 200,
+    "content_type": "image/tiff",
+    "bytes": 30719198,
+    "sha256": "027a31311fd198c54d08d7f6025835fa34b24c3e08ddc43023b485ee63f21320"
+  },
+  {
+    "url": "https://kalugafoto.net/images/foto/2024mosvka/2024mosvka174.jpg",
+    "path": "kalugafoto_174.jpg",
+    "requested_utc": "2026-12-14T20:30:12Z",
+    "status": 200,
+    "content_type": "image/jpeg",
+    "bytes": 165101,
+    "sha256": "6dc716fc3c62f82cefb225e686a4d496f3c4e08ccbfb91b23229d94955cdda75"
+  },
+  {
+    "url": "https://kalugafoto.net/images/foto/2024mosvka/2024mosvka175.jpg",
+    "path": "kalugafoto_175.jpg",
+    "requested_utc": "2026-12-14T20:30:12Z",
+    "status": 200,
+    "content_type": "image/jpeg",
+    "bytes": 210544,
+    "sha256": "751d3feb8537f08691708392fc82e31b05d18f930ad6f3dc197c3bbb8602c5cb"
+  },
+  {
+    "url": "https://kalugafoto.net/images/foto/2024mosvka/2024mosvka176.jpg",
+    "path": "kalugafoto_176.jpg",
+    "requested_utc": "2026-12-14T20:30:13Z",
+    "status": 200,
+    "content_type": "image/jpeg",
+    "bytes": 271960,
+    "sha256": "04ca9883d29090e9353d1083f79f01846f1068523f6c1d813eaba6422273837c"
+  },
+  {
+    "url": "https://kalugafoto.net/images/foto/2024mosvka/2024mosvka178.jpg",
+    "path": "kalugafoto_178.jpg",
+    "requested_utc": "2026-12-14T20:30:13Z",
+    "status": 200,
+    "content_type": "image/jpeg",
+    "bytes": 149895,
+    "sha256": "2940deae1a8b9dccde1b5feb6a761680ed92c53a25a4c7dd1cf8469258dd003c"
+  },
+  {
+    "url": "https://kalugafoto.net/images/foto/2024mosvka/2024mosvka179.jpg",
+    "path": "kalugafoto_179.jpg",
+    "requested_utc": "2026-12-14T20:30:13Z",
+    "status": 200,
+    "content_type": "image/jpeg",
+    "bytes": 142965,
+    "sha256": "dbbb6f36a3cb4137d7d3d9cd0388c7a6f42158926361498a7f3d4e6ade9da37a"
+  },
+  {
+    "url": "https://kalugafoto.net/images/foto/2024mosvka/2024mosvka180.jpg",
+    "path": "kalugafoto_180.jpg",
+    "requested_utc": "2026-12-14T20:30:13Z",
+    "status": 200,
+    "content_type": "image/jpeg",
+    "bytes": 220822,
+    "sha256": "37fda72c8f66e0acaafab74fdbedf023d8ac402a580b9638dfb49251b7e79175"
+  },
+  {
+    "url": "https://kalugafoto.net/images/foto/2024mosvka/2024mosvka181.jpg",
+    "path": "kalugafoto_181.jpg",
+    "requested_utc": "2026-12-14T20:30:13Z",
+    "status": 200,
+    "content_type": "image/jpeg",
+    "bytes": 143597,
+    "sha256": "83cf679f26eed58ef8e851c2e13a13d594af1b65b7b48028435d9963d325bcec"
+  }
+]

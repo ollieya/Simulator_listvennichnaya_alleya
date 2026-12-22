@@ -1,0 +1,40 @@
+[
+  {
+    "file": "heritage_ensemble_1930.pdf",
+    "url": "https://www.mos.ru/upload/documents/files/596/5_AktGIKEListvenichnayaalleyaECP.pdf",
+    "bytes": 1800684,
+    "license": "Official heritage document, architectural evidence"
+  },
+  {
+    "file": "kaluga_174.jpg",
+    "url": "https://kalugafoto.net/images/foto/2024mosvka/2024mosvka174.jpg",
+    "error": "HTTPSConnectionPool(host='kalugafoto.net', port=443): Max retries exceeded with url: /images/foto/2024mosvka/2024mosvka174.jpg (Caused by ConnectTimeoutError(<urllib3.connection.VerifiedHTTPSConnection object at 0x7a6157c8abe0>, 'Connection to kalugafoto.net timed out. (connect timeout=35)'))"
+  },
+  {
+    "file": "kaluga_175.jpg",
+    "url": "https://kalugafoto.net/images/foto/2024mosvka/2024mosvka175.jpg",
+    "error": "HTTPSConnectionPool(host='kalugafoto.net', port=443): Max retries exceeded with url: /images/foto/2024mosvka/2024mosvka175.jpg (Caused by ConnectTimeoutError(<urllib3.connection.VerifiedHTTPSConnection object at 0x7a6157bdc5e0>, 'Connection to kalugafoto.net timed out. (connect timeout=35)'))"
+  },
+  {
+    "file": "kaluga_176.jpg",
+    "url": "https://kalugafoto.net/images/foto/2024mosvka/2024mosvka176.jpg",
+    "bytes": 271960,
+    "license": "Publisher site limited noncommercial attribution, not an asset texture"
+  },
+  {
+    "file": "kaluga_179.jpg",
+    "url": "https://kalugafoto.net/images/foto/2024mosvka/2024mosvka179.jpg",
+    "error": "HTTPSConnectionPool(host='kalugafoto.net', port=443): Max retries exceeded with url: /images/foto/2024mosvka/2024mosvka179.jpg (Caused by ConnectTimeoutError(<urllib3.connection.VerifiedHTTPSConnection object at 0x7a6157c00cd0>, 'Connection to kalugafoto.net timed out. (connect timeout=35)'))"
+  },
+  {
+    "file": "kaluga_180.jpg",
+    "url": "https://kalugafoto.net/images/foto/2024mosvka/2024mosvka180.jpg",
+    "bytes": 220822,
+    "license": "Publisher site limited noncommercial attribution, not an asset texture"
+  },
+  {
+    "file": "kaluga_181.jpg",
+    "url": "https://kalugafoto.net/images/foto/2024mosvka/2024mosvka181.jpg",
+    "error": "HTTPSConnectionPool(host='kalugafoto.net', port=443): Max retries exceeded with url: /images/foto/2024mosvka/2024mosvka181.jpg (Caused by ConnectTimeoutError(<urllib3.connection.VerifiedHTTPSConnection object at 0x7a6157bdcb80>, 'Connection to kalugafoto.net timed out. (connect timeout=35)'))"
+  }
+]
