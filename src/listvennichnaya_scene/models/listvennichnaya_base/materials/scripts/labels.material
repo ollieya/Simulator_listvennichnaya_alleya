@@ -1,0 +1,171 @@
+material CampusLabel1
+{
+ technique { pass { lighting off
+ cull_hardware none
+ scene_blend alpha_blend
+ depth_write off
+ texture_unit { texture label_001.png }
+ } }
+}
+material CampusLabel2
+{
+ technique { pass { lighting off
+ cull_hardware none
+ scene_blend alpha_blend
+ depth_write off
+ texture_unit { texture label_002.png }
+ } }
+}
+material CampusLabel3
+{
+ technique { pass { lighting off
+ cull_hardware none
+ scene_blend alpha_blend
+ depth_write off
+ texture_unit { texture label_003.png }
+ } }
+}
+material CampusLabel4
+{
+ technique { pass { lighting off
+ cull_hardware none
+ scene_blend alpha_blend
+ depth_write off
+ texture_unit { texture label_004.png }
+ } }
+}
+material CampusLabel5
+{
+ technique { pass { lighting off
+ cull_hardware none
+ scene_blend alpha_blend
+ depth_write off
+ texture_unit { texture label_005.png }
+ } }
+}
+material CampusLabel6
+{
+ technique { pass { lighting off
+ cull_hardware none
+ scene_blend alpha_blend
+ depth_write off
+ texture_unit { texture label_006.png }
+ } }
+}
+material CampusLabel7
+{
+ technique { pass { lighting off
+ cull_hardware none
+ scene_blend alpha_blend
+ depth_write off
+ texture_unit { texture label_007.png }
+ } }
+}
+material CampusLabel8
+{
+ technique { pass { lighting off
+ cull_hardware none
+ scene_blend alpha_blend
+ depth_write off
+ texture_unit { texture label_008.png }
+ } }
+}
+material CampusLabel9
+{
+ technique { pass { lighting off
+ cull_hardware none
+ scene_blend alpha_blend
+ depth_write off
+ texture_unit { texture label_009.png }
+ } }
+}
+material CampusLabel10
+{
+ technique { pass { lighting off
+ cull_hardware none
+ scene_blend alpha_blend
+ depth_write off
+ texture_unit { texture label_010.png }
+ } }
+}
+material CampusLabel11
+{
+ technique { pass { lighting off
+ cull_hardware none
+ scene_blend alpha_blend
+ depth_write off
+ texture_unit { texture label_011.png }
+ } }
+}
+material CampusLabel12
+{
+ technique { pass { lighting off
+ cull_hardware none
+ scene_blend alpha_blend
+ depth_write off
+ texture_unit { texture label_012.png }
+ } }
+}
+material CampusLabel13
+{
+ technique { pass { lighting off
+ cull_hardware none
+ scene_blend alpha_blend
+ depth_write off
+ texture_unit { texture label_013.png }
+ } }
+}
+material CampusLabel14
+{
+ technique { pass { lighting off
+ cull_hardware none
+ scene_blend alpha_blend
+ depth_write off
+ texture_unit { texture label_014.png }
+ } }
+}
+material CampusLabel15
+{
+ technique { pass { lighting off
+ cull_hardware none
+ scene_blend alpha_blend
+ depth_write off
+ texture_unit { texture label_015.png }
+ } }
+}
+material CampusLabel16
+{
+ technique { pass { lighting off
+ cull_hardware none
+ scene_blend alpha_blend
+ depth_write off
+ texture_unit { texture label_016.png }
+ } }
+}
+material CampusLabel17
+{
+ technique { pass { lighting off
+ cull_hardware none
+ scene_blend alpha_blend
+ depth_write off
+ texture_unit { texture label_017.png }
+ } }
+}
+material CampusLabel18
+{
+ technique { pass { lighting off
+ cull_hardware none
+ scene_blend alpha_blend
+ depth_write off
+ texture_unit { texture label_018.png }
+ } }
+}
+material CampusLabel19
+{
+ technique { pass { lighting off
+ cull_hardware none
+ scene_blend alpha_blend
+ depth_write off
+ texture_unit { texture label_019.png }
+ } }
+}

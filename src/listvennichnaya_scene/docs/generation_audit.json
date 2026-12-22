@@ -1,0 +1,2547 @@
+{
+  "source_feature_counts": {
+    "landcover": 44,
+    "buildings": 81,
+    "network": 153,
+    "water": 7,
+    "barriers": 58,
+    "furniture": 11
+  },
+  "records": [
+    {
+      "id": "relation/1818697",
+      "category": "landcover",
+      "geometry_sha256": "8066cde742920bea4e2f635bf7a19b7928a516b4b80be95eaee74171aa3efc92",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "relation/1822358",
+      "category": "buildings",
+      "geometry_sha256": "504df480c4adb337978c79c651aae1debbb94e4340022ee2e9eca608fbbbbec0",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "relation/1906469",
+      "category": "landcover",
+      "geometry_sha256": "09ca3a933d87033cb1ea17dd28e91fb08f122355c3eeafb5d00e6b2cdd33972e",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "relation/15618905",
+      "category": "buildings",
+      "geometry_sha256": "67606e31026381a01bb2c51543198d533aa8dd5b3baa13b8f1a314da23c27ab0",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/5719504",
+      "category": "network",
+      "geometry_sha256": "907e7bff3a12fbe794f1b6e922b2797cbcf2c80234cea4d6a14063baad2e41d4",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/27618913",
+      "category": "network",
+      "geometry_sha256": "91c8a01feff35ad2852d80353d435af347874f26da6d14b2b13a2561af322a83",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/27632034",
+      "category": "water",
+      "geometry_sha256": "a6926f7d33bc0b4f480f41091a1ca9293f34262ce46838d1814b78ce2c199da0",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/27632040",
+      "category": "water",
+      "geometry_sha256": "a27ee2bd9105cb7390d70bce46c0765106e3abd3bd90f57238bf253cfbc09f21",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/27745573",
+      "category": "network",
+      "geometry_sha256": "79e44c68bce4ae00b23cfb937453867baa2740155acb2e2683468512b591c5d3",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/27874394",
+      "category": "buildings",
+      "geometry_sha256": "f75dc60aa05c4de6e2863fc6eee910f73d7602b13d8bf57b408b71f0f7ffd4e4",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/27874463",
+      "category": "buildings",
+      "geometry_sha256": "b6b110199a55cf6459b779153ebf6e9251eb74982882b45dff4ea734c8edad6c",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/27874464",
+      "category": "buildings",
+      "geometry_sha256": "38636afcd77f1b921eb42a18ae8f1f5b8ae0c8f20bfecf3f5014f48a908d9874",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/27874465",
+      "category": "buildings",
+      "geometry_sha256": "fd8d00ae27d9584a014af7874e6aa3cf0611acd179686f842d9e2ee55c6c92f0",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/30475922",
+      "category": "network",
+      "geometry_sha256": "1517bec7226ac5ccf7eea74803240fd68e4f521930265caf81c85a5ac25780b4",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/30475923",
+      "category": "network",
+      "geometry_sha256": "fffce78a4a6d6dc3045f53b366876fb9a793f320e17bf5cff0cd78c7e9cfef8b",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/30475924",
+      "category": "network",
+      "geometry_sha256": "64adf67eed4862e43d2d6f828ad3a82430cde62fc214aaeadacb35cccdbe65c0",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/30630348",
+      "category": "network",
+      "geometry_sha256": "4f9b9bf4ca944b33c5e728a50354b56d2809fdfb2507764135dfa646c24689de",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/32791288",
+      "category": "landcover",
+      "geometry_sha256": "f90c0713359ace281c355b82aef2445001e9ed84af296a435bcbd5d9a3fc3dd2",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/32791290",
+      "category": "buildings",
+      "geometry_sha256": "d372c734bf4dab6dc27ab3e64159df641b1518f7e65cf80d665e20818da40f2e",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/32791292",
+      "category": "buildings",
+      "geometry_sha256": "2c791ab2a8b9366b482b6a21fa4e5a7b3b99b40d2117c023640ea1c305f86460",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/32791293",
+      "category": "buildings",
+      "geometry_sha256": "8e8b3caf12145e64c87fb70233b4e61b6bc0d69d076e58c765b82fb7dbc49e9c",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/32791294",
+      "category": "buildings",
+      "geometry_sha256": "9c4af0e5ec5a12ed689f9391a6734b01867f3c3e28f83dbc97bd1f61d08b8c57",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/32791295",
+      "category": "landcover",
+      "geometry_sha256": "61e241573b2fe38c70f29dc25deae96fe560c66c6c09516798a54c79695fb7e5",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/32791296",
+      "category": "barriers",
+      "geometry_sha256": "0d86d27a5d2c6f53d375e070929b7a92d173d85addc9d1d64734f5b5f4f98897",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/32791298",
+      "category": "buildings",
+      "geometry_sha256": "138c2ca97a8b499dc4d41a570a8b1676c2295fe1b828b3b13351c242603dba23",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/32791299",
+      "category": "buildings",
+      "geometry_sha256": "7bd7ece61c4ac818d8f0d03daaf84f52976f06ab46ee402d94c5249151b8e2a0",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/32791390",
+      "category": "buildings",
+      "geometry_sha256": "a605619b2f6c0367f53007d443b2d3f7ed464d95ea200803cd52d9b67be4e81f",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/32791392",
+      "category": "buildings",
+      "geometry_sha256": "67aa43e57de85b78b998226dca23483411d1378ad37c299454990fcd11835328",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/32791394",
+      "category": "buildings",
+      "geometry_sha256": "3a894695d1a6daae968107966c8a7afc6c75d7d4a16631d4ea675f23898d0a19",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/32791395",
+      "category": "buildings",
+      "geometry_sha256": "83cdc6697032561c6ed4bf5b496fe15c933ad0e236cb2d6173c9ecc827322f8d",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/32791397",
+      "category": "buildings",
+      "geometry_sha256": "b23f8c55d41c68dec3ee8cfa169853a22238c8bd018b35c3004315e3e4ca12b9",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/32791399",
+      "category": "buildings",
+      "geometry_sha256": "3b7a7b5977ad042652d1a583dcdac90ce480d194bd3c2199ecad7a4c383d754a",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/32791401",
+      "category": "buildings",
+      "geometry_sha256": "137535781393332e34cd6b32bf6e8f56bc49abdd87ac400312c768d1951d9ea5",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/32791403",
+      "category": "network",
+      "geometry_sha256": "db5cd117da20db5575ff2faa26f8f7b4ee57a9d3606ec06db452869bd08c6bc4",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/32791585",
+      "category": "buildings",
+      "geometry_sha256": "bedcc6773c8819ba9e022196089cc83b375f20d8216c75c5f98d51edcde71b21",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/32791586",
+      "category": "buildings",
+      "geometry_sha256": "1146b9d149af94d1fa87e89aad34b3194d2a7f14513d26ef80715124d90cda44",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/32791596",
+      "category": "network",
+      "geometry_sha256": "0f546fad44c7a2d3acd993648e4896fd5eda224788c0f74d29bb7df978065432",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/32791597",
+      "category": "network",
+      "geometry_sha256": "eb50c696ec3460850715b17eb77a198e81cc386a9c2ae69db3a87eb7cfbe8229",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/32791721",
+      "category": "buildings",
+      "geometry_sha256": "9d11d65a858af6020b791a914249b7129706c6f80168e561c8d89c9fa7363080",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/32791722",
+      "category": "buildings",
+      "geometry_sha256": "6f73820f7ef98caec58b83d65b2a988901a5cdb3bc880c5e0e439bb339f23c49",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/32791835",
+      "category": "buildings",
+      "geometry_sha256": "7ec8756d7ae2fb3fa78bf8290e2c7adaaad1c1a2aaea7a64b13f71a598e53377",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/32791837",
+      "category": "buildings",
+      "geometry_sha256": "d765ab1a4f8e9288930a6d7e8a00b58c13bf15f598290086463a613e49b5b8ec",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/32791873",
+      "category": "buildings",
+      "geometry_sha256": "f6e53f4cf5f2715ed991659cf86d5c305bdbe454bd2449f7a1678aa4d63e6bb0",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/32791874",
+      "category": "buildings",
+      "geometry_sha256": "3a805fcf401e6d01979adc0dc0670b271b8bac41d5c03cea38ac27d1d80522d1",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/32791973",
+      "category": "buildings",
+      "geometry_sha256": "2e9cf6a7c52842823b2acdf9c43b24492c6120467a5698bcfec047e82d8e7850",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/48371584",
+      "category": "network",
+      "geometry_sha256": "07be22ce3262a183f8ad257d0aceee072de2c5b800f3ad53788912261aa316e1",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/52064103",
+      "category": "network",
+      "geometry_sha256": "e7822675b4204ad7495981596e3934091484986ec7bf9cb17d3aff1925b838c1",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/52064104",
+      "category": "network",
+      "geometry_sha256": "86b2b9300489e5a94fd2b39a7a131dc668dc353e659f667de66579801960ff7b",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/52064106",
+      "category": "network",
+      "geometry_sha256": "2ba21a97d1cd488fa52b7a58817ccf41d6add65268875901218de9bb6d3b2920",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/52064107",
+      "category": "network",
+      "geometry_sha256": "46c25758dd6bdd4f64fc4c33357e82e65efa0e3ee935811d2970f831e7e3de7b",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/52064108",
+      "category": "network",
+      "geometry_sha256": "595cff63f63a55a4da2cc808b5e6e86736408d8643b25786ab9f9f40fdf96496",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/52064308",
+      "category": "network",
+      "geometry_sha256": "a7a380d3f3a03a2396bf8eda8090a665e6b08d4e50bca042531cdb7e16dbb61d",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/52064309",
+      "category": "network",
+      "geometry_sha256": "d2eebaeb30ae02626440463f18fbedd36f6fb03ddc4e3335724debce89dc78b5",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/52064352",
+      "category": "network",
+      "geometry_sha256": "0bdd64b07104d6ed9207175e0090fb95eb3ea0ca2db2ceefb63dd173c46d14b2",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/52064353",
+      "category": "network",
+      "geometry_sha256": "3d7e1a63d1db62cad5cc9132924a0540511daa8aa7b8a818d5eaf6d0dd332a30",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/52064354",
+      "category": "network",
+      "geometry_sha256": "3746f10bb42fad8c6b6108be6417782305a66a13a196a372ed4e06e978f9da6e",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/52064355",
+      "category": "network",
+      "geometry_sha256": "5ddcfef334e75a82bbd341025d27661c380a4fd57f4ea6b29bd54598eb5e6520",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/55502234",
+      "category": "network",
+      "geometry_sha256": "ebf153285e142e2182ad1bf03c15c1425822de9e6f95a2b90882ceb9b433f880",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/55502235",
+      "category": "network",
+      "geometry_sha256": "aef9b23c1895db5b01c76b91ccfe9b7a2ff1cbebe01049e534742b82ea11f749",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/68706090",
+      "category": "network",
+      "geometry_sha256": "176ea395964f0c786969246f5350108caf59ee4d7b57ee763be71f24150a72ed",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/68706091",
+      "category": "network",
+      "geometry_sha256": "495022e8c343011085b0386fbead1e2720db80ab0244d8f0e2e995caff4a3ee3",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/68706092",
+      "category": "network",
+      "geometry_sha256": "96e51241092806b1496381f385374d34adb0dba68a13452382f980ddc66da6ea",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/90940314",
+      "category": "network",
+      "geometry_sha256": "cca10e81998fb79703be6440da5d1d5727c979935224dffae4b3c88470a1f267",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/90940317",
+      "category": "network",
+      "geometry_sha256": "d9ec1a50b1aa610117bd13217696036fd83a843e957f5155cbde73100df7b801",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/90940318",
+      "category": "network",
+      "geometry_sha256": "07f7b8f418bd462c0683f9af289b629b7188970b94361f70310f53779c332987",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/100713585",
+      "category": "barriers",
+      "geometry_sha256": "52cb8ade024ffeac153e50b45b5a3c83d0f5d50d87c7f17adc9cf3b5da107659",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/100713587",
+      "category": "network",
+      "geometry_sha256": "b30f731cc7ed44f4c16dd1ce8159d47d98ccc390f8d11f6a7aec1638ceb39344",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/100713590",
+      "category": "buildings",
+      "geometry_sha256": "77e5f4339b4f1298e173026c62741c02fbd100ee0e495faa5c61041d7fee2a6b",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/100713591",
+      "category": "network",
+      "geometry_sha256": "7c77acac5ec7b2d0f57690c0b4fe0ed7f6a29a1d823245f609a94057a3595ed0",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/100713595",
+      "category": "network",
+      "geometry_sha256": "3e126ba5600b00ceaf57eecb6a8c9a7cce07ab2b0b94f178637ca483e1b7fcbd",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/100713597",
+      "category": "network",
+      "geometry_sha256": "c835150463f6eeb02b0f4a5105b21d6b35a5d5ee848e061e3d67eab0dfc525bd",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/100713600",
+      "category": "network",
+      "geometry_sha256": "6643e145887333bdf30911b6f937673e266cd6c80e81afc44a0823de4d86bd00",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/100718602",
+      "category": "buildings",
+      "geometry_sha256": "7ac1b984b21bdbdb9540994aba95ab007a8c552f083395275538ae8ff14b5bf8",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/100718603",
+      "category": "buildings",
+      "geometry_sha256": "51e8ea2a8531ba94b8a0658b04b8ce7ee2e5e0fb11d44474c0e1728c622e79f8",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/100718605",
+      "category": "buildings",
+      "geometry_sha256": "807d8ab17e6e48fdd7fa239cbe0474fe86498a70f4fb1c075c0d874d5e269036",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/100718607",
+      "category": "buildings",
+      "geometry_sha256": "2da4de6fac2ab45ff2a904980b6afef26e70fa87d8489a48550e5d1e0cf0a69b",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/100718609",
+      "category": "buildings",
+      "geometry_sha256": "977a73549051eb0f407e4756f369410ffcc2ccd8bbf037eb06b4d2d5572b9ddd",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/100718610",
+      "category": "buildings",
+      "geometry_sha256": "cad58791f1714c92b2b7375fbc434aaae069a6b97a0e54539fdc696ce1ff16c1",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/108295808",
+      "category": "buildings",
+      "geometry_sha256": "221b5a0ed08e139c08726f7ec1e2df34cd5eade2898e6482b2876104f0bd3a4d",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/108295809",
+      "category": "buildings",
+      "geometry_sha256": "8ccf4bc357de1e90f79cc2ad049aae8a20e144d2b73c90e8116a4abf79f708a6",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/108295990",
+      "category": "buildings",
+      "geometry_sha256": "947177b42e0ce4a1c6801ca22d9b836b345ba586f94f461e56934bb028c460e4",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/108296051",
+      "category": "buildings",
+      "geometry_sha256": "84b10af44c9d8eee90084b7475c327bef5b283d78b3272ad8fd8415300c5cc02",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/108296052",
+      "category": "buildings",
+      "geometry_sha256": "95e140769feba346f33be7ec14339623955fd53d7429c1b7e09003589b4a7100",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/110775114",
+      "category": "network",
+      "geometry_sha256": "127f58159d72e80e75f6d041ba805352942e5975521c601f96f835b67d03398b",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/110923165",
+      "category": "network",
+      "geometry_sha256": "84174e2861974b81cc6fd377b62fa753a46f38aea46ab819e2b3192d9a52866f",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/135103707",
+      "category": "barriers",
+      "geometry_sha256": "5f14d99c507291bb67aa2a3d50880dc00069278d046ecd968d4f2ea2ee6dea78",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/135385981",
+      "category": "buildings",
+      "geometry_sha256": "75c9830996462a0fe2d97686c8df3b60639ab930e781301e4c488d594865d4fd",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/135385983",
+      "category": "buildings",
+      "geometry_sha256": "225ece58573f78355533d0ee714574120cf8fcbc330174d37adeab59c37a7cbe",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/135385987",
+      "category": "landcover",
+      "geometry_sha256": "7e776285cd5700616f33cc9876a3aa2ad6c3fda366175dc21a2a06481911072b",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/135385989",
+      "category": "buildings",
+      "geometry_sha256": "84abd38f66a4900f37ec50c1f80da84c90ca5a188fbde020e966ab3263c87ec6",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/135411545",
+      "category": "network",
+      "geometry_sha256": "e24ef9aeaef8d5922ff5f734f3b39004af37a6d731a0cafd0975012c97decbdd",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/135411555",
+      "category": "buildings",
+      "geometry_sha256": "802516dfca48aa45c5dc5416ffc34c47d968f3a690c9b5bd4b7698cb0c5abd77",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/135411556",
+      "category": "buildings",
+      "geometry_sha256": "8c5eb0e84a976f3a322afe77f3ce1983c7102956df165626070e79c40f12cfd0",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/135411562",
+      "category": "buildings",
+      "geometry_sha256": "b40ef8571d4b5e6fb4716c81a0c8b8d9887a970d62353524f77fdfb436f2ad55",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/140670273",
+      "category": "buildings",
+      "geometry_sha256": "4312a8aa00af1c5c60cce0664febc885906835a9084ed9f1bbdbbaedbac63df6",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/140683641",
+      "category": "barriers",
+      "geometry_sha256": "b8e33c3cfad48145b67ad5f9b6511ace79b3f5cebddb271c28578007d07fde05",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/221665014",
+      "category": "barriers",
+      "geometry_sha256": "264ddeb805e5aefeb171901d9b3a8a478e271f42fb62ef93f193f4bda1db4478",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/221694904",
+      "category": "network",
+      "geometry_sha256": "faceea80710eea07391a3c4438e9142af1679c8c149737cc15ecdc5ea2ff9da5",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/235498729",
+      "category": "network",
+      "geometry_sha256": "fdb25251b2295bb44f9ec943b338c85369eaf5e743cf2bbbd162daf9ed4d7829",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/235498742",
+      "category": "network",
+      "geometry_sha256": "356e0daef99d90c28dd865e103b68580b061d890bf00639a2a93347f7b37133f",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/243181932",
+      "category": "buildings",
+      "geometry_sha256": "d0d795a0726a1244b33e10d1ae4b22e465ab31aaf0a70569a2bf06d5762f71f4",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/243181934",
+      "category": "buildings",
+      "geometry_sha256": "4167a25c4659eb237bff60e1b552abe57e1c3f9dc4561175dbe7035b7b9b30c6",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/273077341",
+      "category": "network",
+      "geometry_sha256": "4eecc671e77f392a58196917b826fc9bf5e7e46646578342e2edddf273bcbd6b",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/277905207",
+      "category": "buildings",
+      "geometry_sha256": "f1a38829f63ef47a5915743f6c56e767cafef282f4ec62bb9203865fb14c1451",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/277905209",
+      "category": "network",
+      "geometry_sha256": "595c2380b5f9071ecc1e1b283ce75154fbadd211b6c79e772c7ba5485739728b",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/277905211",
+      "category": "network",
+      "geometry_sha256": "6ba1085175af5b0f8a8463db988b356032f7f99e73d9ce27b60e40a8e3bb7c1e",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/277905215",
+      "category": "network",
+      "geometry_sha256": "b69f969b15650ff9c9c2cbc5d73f3adf9d0eddb9c174ad6eb2679ce7d68c6d9f",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/277905219",
+      "category": "barriers",
+      "geometry_sha256": "809d3f4cef5eb899f30320fcb039805e5c34fb6fff24ee851ad594ca9882c8a3",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/277905221",
+      "category": "barriers",
+      "geometry_sha256": "48a8d16eac0c30af097c065234959fbdff02ffacae3272450c28453e83300245",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/279461101",
+      "category": "buildings",
+      "geometry_sha256": "93cbc2937c16538e1f2b003d4f061464c11e141722a77de272d1577a293cc5cc",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/279461106",
+      "category": "buildings",
+      "geometry_sha256": "129794e5c9017acedca45770c5b95dcbf4d5bb267acfc6c63ba8556c68b2ca43",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/367416166",
+      "category": "buildings",
+      "geometry_sha256": "2d62d2cf1fc3dd514bdb827f15e66bc873e31e4cf558a87961fb1d2a395fc44c",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/367416175",
+      "category": "buildings",
+      "geometry_sha256": "4dc2b8e90444f6bace86559eebaa90c5913e7c739416a0c7c263e87abeeb8a40",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/367416180",
+      "category": "buildings",
+      "geometry_sha256": "95fb9b3d040ead9d8e937936c01b5705d4b60863981799d89cb3cbd1d185430a",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/487080143",
+      "category": "water",
+      "geometry_sha256": "7f702fd5a51631df752d2d0134a730e6329b1f671b4e945665a228be772207cc",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/487080144",
+      "category": "water",
+      "geometry_sha256": "f6498248fa56638888c4305896e60662902883ab9e954c90a8ee7cc5aef3d731",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/487080145",
+      "category": "water",
+      "geometry_sha256": "73c585b0a4dc16cdd9ef2ad96d7f8c9fb7ba9681ebdff99422146f9fa11180e4",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/487080146",
+      "category": "water",
+      "geometry_sha256": "8606683a41ededcf266a294a04863f13361d08a74b976481fc7a54d67bf154ae",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/487080147",
+      "category": "water",
+      "geometry_sha256": "7287fd95d6a168cd82bfb596c9530b3f2165322f2e2b240c161bb5bde1a77283",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/495590710",
+      "category": "network",
+      "geometry_sha256": "e6107dae605dce5a96d983e7ee9ad1fa24561b5ab7422546bbfa3e688f5b2673",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/497375892",
+      "category": "network",
+      "geometry_sha256": "cab9de3234265727166e109bb519d97cd8da226bf2f48b4703abfea9a154598b",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/497376156",
+      "category": "network",
+      "geometry_sha256": "b50a962f9f16ed69c73b8da99c71943b4a3725d33939b0ea8056aed84bc68c35",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/509339121",
+      "category": "network",
+      "geometry_sha256": "fe3184ecf302f7065ce239a29a132fd83729837d38e019c4f5cc461e1d0543b9",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/605629449",
+      "category": "buildings",
+      "geometry_sha256": "2677ab0d4e6de3bd2013b4a80f206652d9fa6855690b4d37222a01e3d96a63ff",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/605629454",
+      "category": "network",
+      "geometry_sha256": "ae85cfb8ae4a00e18365dfba2da8e0018b984cadd4bf817b6fe676ae264dc910",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/605629455",
+      "category": "network",
+      "geometry_sha256": "c27f5b27cde39b86365d58ff07f547104eb6590dc4d5e2e466d669876905708b",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/623079521",
+      "category": "network",
+      "geometry_sha256": "ca09c7e04cab6ed780f615e50d6c8a11f8b775baa51991e9cd877976b63a16db",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/623580786",
+      "category": "network",
+      "geometry_sha256": "231ca98d63da29ed41a8dcb410b7f0889b10c430549e62dbd4e96b3d7f887460",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/623581820",
+      "category": "network",
+      "geometry_sha256": "2ab9d5c9b019a4111d81c1cd1b547b27f82813f6f50da4770d2d33e5cbe32af6",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/623581823",
+      "category": "network",
+      "geometry_sha256": "eef1a124390d8d2a741d63e585eae8bf1ddfd0fd76e03ba9dfd18a3ab9531d9b",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/623581824",
+      "category": "network",
+      "geometry_sha256": "b793aa0d44d854269af526e6f626b58318ecbd7bdc581b9c83caa96448bac536",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/623583754",
+      "category": "network",
+      "geometry_sha256": "a42cd25734c1d0efc23ff5b2f3b4d208bd1472b22bd49c7fa0b017448ebad6e6",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/623583755",
+      "category": "network",
+      "geometry_sha256": "80fe938a077cc3742ad05d5a5731783415a2cf9aba2b11c6ae6d1cb82acbf8fe",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/623583756",
+      "category": "network",
+      "geometry_sha256": "907821a58b1c6f5dc4b8f4de107c1b15b4cda8dcc989304f36cc768f1b1e3afe",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/623583757",
+      "category": "network",
+      "geometry_sha256": "21bc66e2d5c76bb597e175b6afb446f29b34bfcc2772378d2556c5c128476aff",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/623583758",
+      "category": "network",
+      "geometry_sha256": "83d8428d65bd418cc48540c005e75e4505b66b658c702a2ec9f6dbd9d6266f90",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/623583759",
+      "category": "network",
+      "geometry_sha256": "d72eb9499ce2109dfd6d26f1734896b46134d349c23eefd7e31c7152ab2e544c",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/623583760",
+      "category": "network",
+      "geometry_sha256": "b8505685bca99a073e3ddaa037fa113f13e54a19e224a63801d02f26df594720",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/623583761",
+      "category": "network",
+      "geometry_sha256": "3fc191271c0d1d6b16fcd91db3850221a167d294b31099456ca29ede2d0b9995",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/623583762",
+      "category": "network",
+      "geometry_sha256": "cbc36716bb9a89b0c12dae31cd32e0bb50d4929b43c3b8c8e2fb766952902bff",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/623583770",
+      "category": "network",
+      "geometry_sha256": "4d05b4996fa6250ec9dddec57e3c5664c0b92658ef2fa912dda734e5e3538cf3",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/623583772",
+      "category": "network",
+      "geometry_sha256": "c914681953c7748430472d88c17bbc9fb16eafac851e4589dec9544681badfdb",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/623583773",
+      "category": "network",
+      "geometry_sha256": "99eed047a25a586794472b8b5c6f3006276669af4af40e0d49f814feab6d588d",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/623583774",
+      "category": "network",
+      "geometry_sha256": "9b3779b0bd1e812719d2ec3dd0b3302a46b90ce40d5014a0db118532f38b6184",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/623583775",
+      "category": "network",
+      "geometry_sha256": "4c68a5a5793e41095aead02e14afd394bd105073c0eff3d1bdfc7b19c7f7412e",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/623583776",
+      "category": "network",
+      "geometry_sha256": "462fcd557bae029247139feb3ae83600c4d6b2f080adaff8ee39c916c687de70",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/623583779",
+      "category": "network",
+      "geometry_sha256": "7e988d3774cf0c210b7d603e06370b24e98ecfec46aafbad39ec6e088bb121a8",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/623583780",
+      "category": "network",
+      "geometry_sha256": "772b8523122eba7250f6781834e33d96e8e7ed4ae2443964e1ceb14b1a50a40d",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/623583781",
+      "category": "network",
+      "geometry_sha256": "c8916312a163158d64c3123a88e64f0bbbb0e8dde3de28ad68157fb9c3202ae6",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/623583782",
+      "category": "network",
+      "geometry_sha256": "258ea19dcfbdf7cf7c4ea08af596a0d99cb84bc6a1cf226642630854fe0fde11",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/629490235",
+      "category": "barriers",
+      "geometry_sha256": "3e52d9e4603b41d82694c3c7e8e23e7d97f721becb90dd95b17298e7309d7b39",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/654286821",
+      "category": "buildings",
+      "geometry_sha256": "d872818f02a1c0fe34620e814d8caf4e8bacc82a4d64792e2efb782a3338ce14",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/654417050",
+      "category": "network",
+      "geometry_sha256": "8182231aeb33f22a97099efb14d17131c0a3387e0f8452bb5d6d288fc927ddb3",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/654425034",
+      "category": "buildings",
+      "geometry_sha256": "fb8376103068afdf498c8c0636a969bddfc23a06e26397006557cf1af2e3858d",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/654425035",
+      "category": "buildings",
+      "geometry_sha256": "0d930f0ae3e93116d4171272a1a740443d4789a983a76bd70818aa77045720af",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/654425036",
+      "category": "buildings",
+      "geometry_sha256": "30c3c5f5ff37d863a75cb3ada0184e26093e010d91c5151095dd09c4ce7f1755",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/654425037",
+      "category": "buildings",
+      "geometry_sha256": "8d4cca7e48043c001f4be680104668215721febc9b7f28b5321a8b9c96ec1257",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/654425056",
+      "category": "buildings",
+      "geometry_sha256": "52c6fcdc93b393a57cdbf7baea6dce9366c114fddd54dc1f50cbf0d7507f4f2a",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/654425057",
+      "category": "buildings",
+      "geometry_sha256": "1e8703be22f93355fa4df4b9d37aeaaf943f5f4cc7ac546d07b158443ed4b83c",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/654425058",
+      "category": "buildings",
+      "geometry_sha256": "edc79c62414b1d8e5aade948759851833c7a390f4015c5c8611677fc2588aae9",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/654425059",
+      "category": "buildings",
+      "geometry_sha256": "e5c5bc7097e615efa1892dfb7acfbdc8f80bf3a89094708a1b5f7ea34d944fe5",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/654425060",
+      "category": "buildings",
+      "geometry_sha256": "a264eb860eb7ff7497c0b56a618bc6dedf3da0428636e4250b08eb5b3f645e74",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/654425061",
+      "category": "buildings",
+      "geometry_sha256": "58c908460a5a8a809521b2aef201fb2bb56bffa2255abcdffafbc37988bb4e1c",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/654425062",
+      "category": "buildings",
+      "geometry_sha256": "8b4dcebb78192d1efd6fcbdd07bd5df408741eaabec39def5fc4ef9153347a0d",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/654425063",
+      "category": "buildings",
+      "geometry_sha256": "0f1c9922ef4922afdb80104b023507d7c8ed1a5c111f3142c9189cc3e33f6f4f",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/654425064",
+      "category": "buildings",
+      "geometry_sha256": "bf92e5ab9cb514a04ef03ccff734566fba7adf2f6b5a1b23782abeff6939b997",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/654425065",
+      "category": "barriers",
+      "geometry_sha256": "f90e97509e1560f2587012a9e05e6b1b4ce0a13dea20b3694dfd0c60714cd97d",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/686456194",
+      "category": "network",
+      "geometry_sha256": "d9ea98abd11906c1cf1378cf118c6265a97c087bae57fe45307c6c23e1d0d7b6",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/686456195",
+      "category": "network",
+      "geometry_sha256": "f100b4814e01cd284d7237e6fc3a291204c2ba737213f253e936fed230d01bb2",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/717053332",
+      "category": "network",
+      "geometry_sha256": "076fc552d4e2a0c03207f2ff0385e95a27d0683055da98586887237858c69943",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/722290181",
+      "category": "network",
+      "geometry_sha256": "b7690c144e1351d07879fe426f036f70a09bd8d89ebceca347473afa489a1059",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/722290182",
+      "category": "network",
+      "geometry_sha256": "79a84f8e9f1f0521f5f8d15112a9a67c73534465a5568a93942e7b42476b53b1",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/722290184",
+      "category": "network",
+      "geometry_sha256": "546ca4739bffd3ffe165794832ec58e521bcbd5fb8d63f20ed7b9edd082b083f",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/722290185",
+      "category": "network",
+      "geometry_sha256": "2b9557256bd4b6abedca46bd588745751ae72798ae799e69ec84c69c172244f0",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/722290186",
+      "category": "network",
+      "geometry_sha256": "ca15d2a81c8752642bb69fc7e51482710b36d324fc9d6ca8d023c1c7e3883f7e",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/722290187",
+      "category": "network",
+      "geometry_sha256": "2555c200e9527fb3501cd07d87b96c139210deeb43ebf3229ad69ad96d4b0ba4",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/722290188",
+      "category": "network",
+      "geometry_sha256": "7583e2a3723d1005e8b82c686a621ea1bb539452c2608a4f6143a85098adc74a",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/760835690",
+      "category": "network",
+      "geometry_sha256": "6e4ed7cf9d0df952cfae0c37a784608e8f2fca28b0fc77203ae95ff52bc22e9d",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/760835692",
+      "category": "network",
+      "geometry_sha256": "7fe650bf5146f0e9fcf02c91dfdb4a8fc83db0c81b4dfeae80937e4de7f6706a",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/822306939",
+      "category": "network",
+      "geometry_sha256": "02df185a3f64c630d6eaa25a4f2ece4daa24f2f2f2cd5e3bdf49a0db1d9af727",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/822308335",
+      "category": "network",
+      "geometry_sha256": "cd6de50fc16efa044324c456fe1dec4e4332d20558218c61db7a5afda5ba2aaa",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839537533",
+      "category": "landcover",
+      "geometry_sha256": "2717ad3cf947d32dae3a282208f7c6ae00fe91e6cc249669667d97cea5420ff1",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839537559",
+      "category": "landcover",
+      "geometry_sha256": "db63549733e65dee0643d4c2e977f30d46a4be20a55ee461fdeeb940a8f39c84",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839537560",
+      "category": "buildings",
+      "geometry_sha256": "7f435cfa6fc2ed92332f805fa0444031f9960ba2183c7b720704c1c532f9c866",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839537561",
+      "category": "landcover",
+      "geometry_sha256": "5fa4ff60e329718a41981feca151af6f4cdddf3a2c92e8746b06b62cfb33589d",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839537562",
+      "category": "landcover",
+      "geometry_sha256": "44985906758b47580865462ffd4e49898b49be9b143eb380633fd8160fde06e4",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839537563",
+      "category": "landcover",
+      "geometry_sha256": "7ae2ce62483f4e4e8c3b7eaea475bc267ce5977d763925700db0838c588f7117",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839537564",
+      "category": "landcover",
+      "geometry_sha256": "407e7d6ebe136ae5e14fe26b6a0c1ffd180b5b0c1753a0d1d52889b0245371f3",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839537565",
+      "category": "landcover",
+      "geometry_sha256": "5cbb2f7f96f86737fa79ce64f2565226e1737d4fb2945cbbce2cd5c098bfc95c",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839537566",
+      "category": "landcover",
+      "geometry_sha256": "22764ebac6cb525346252beacc43a21b182224c3f844333c27706155b2d919d5",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839537567",
+      "category": "landcover",
+      "geometry_sha256": "31451b88e10eb4235bba137f78c863ea1692b99bed223caaa7e8dfed0034f1c8",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839537569",
+      "category": "landcover",
+      "geometry_sha256": "44891b417ae2d7fb3fbb579fe0a8d3c6e55b7688cace775f520973be608e0350",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839537584",
+      "category": "landcover",
+      "geometry_sha256": "79719804015d3ee53fbd106021c7bb43670cc3779f6e360937f79fd0b0496d8d",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839537585",
+      "category": "landcover",
+      "geometry_sha256": "2b320db6f0ee090f76cd18ce82eb563c5a9ec7b8e7dd9c5c3fc745414d2d27b5",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839537586",
+      "category": "landcover",
+      "geometry_sha256": "05d8c9e57035af5e66e44e1a3d5dea8b85f26ea91e362eceb9e63329fbf68c9b",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839537587",
+      "category": "landcover",
+      "geometry_sha256": "fb5b8a839a5738f39040c19947ec0449a301d5fd33cf79429e5c1608b2e0a5bb",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839537588",
+      "category": "landcover",
+      "geometry_sha256": "8e197935e16b690be9d1d1dc3961ebe03d7a99742e760459a4a91d088d4375dd",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839537589",
+      "category": "landcover",
+      "geometry_sha256": "acede33676620e33714ad72c76a3d402daed8ba467ddd531a568b11be9800feb",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839537590",
+      "category": "landcover",
+      "geometry_sha256": "be390436afbafcc60ef01683d27442c9cbc0ab6fe82db58f80452c2887105555",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839537591",
+      "category": "landcover",
+      "geometry_sha256": "f436554c535da26c7fad5b8817d5f425b8b0ce31c120454bf4bb1515a74dea83",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839537604",
+      "category": "landcover",
+      "geometry_sha256": "ed408b23f49d674f9fc5191691be306a43dd7805b2504f8ee87b2f32907ffbca",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839537605",
+      "category": "landcover",
+      "geometry_sha256": "6084b6d4396803a6acd48669563205058c00423e8635e64d3867b7e0b9bce00e",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839537606",
+      "category": "landcover",
+      "geometry_sha256": "6ca45adf2c6ddc8ccc5c9af1d9145674a772047e9cf52b14950196ab74110533",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839537607",
+      "category": "landcover",
+      "geometry_sha256": "4ab08b01600586ce61907e12f1bad219c2a1ebb9d7ddb10da314c19047e418bd",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839537612",
+      "category": "landcover",
+      "geometry_sha256": "c9ed43ae2360368c30985f733e052a74043c1b89030c2dfeb5c0d2040efc0d7b",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839537613",
+      "category": "landcover",
+      "geometry_sha256": "ae1978075243d85e67503e72665ee31c568536349d71f16ea4440a39d9da657f",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839537614",
+      "category": "landcover",
+      "geometry_sha256": "b9cbb116ddb16c0fda1bcacfc85d6231a98aee05d99be35cf9682509c4b52298",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839537615",
+      "category": "landcover",
+      "geometry_sha256": "3bfde9e0ee673c315e05d29c4f599055031962b551e1a959519e8d4b82a146bf",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839537616",
+      "category": "landcover",
+      "geometry_sha256": "f4b9edf9d39ac79998c9abecdcb350c88c1d15ab0b0822691217961bf1adc6bf",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839550198",
+      "category": "network",
+      "geometry_sha256": "6fe546fad95a149761166d4c8765b007b3c68312acd64caff02a6832650927eb",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839550199",
+      "category": "network",
+      "geometry_sha256": "a96102bc3315407182ca16bf87d8c0ff54b12b6424d15c625a98c4fcf2aefbbd",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839550200",
+      "category": "barriers",
+      "geometry_sha256": "cdb6931f5092330383fb29500c16eee1998f3831075739ca26c9d686f9c4a395",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839550204",
+      "category": "network",
+      "geometry_sha256": "c37e2724a1b691f2f7b21dc21b0774edda38211846a444642ea7ada1a933a31e",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839550207",
+      "category": "barriers",
+      "geometry_sha256": "df3352a5712b4fc3211409645a9f74a9ca74c0661b6a01f143e32b6d76da32dc",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839550210",
+      "category": "barriers",
+      "geometry_sha256": "f99047d32069c828cbbc80dea9dc8465710e60b52d3e705515582d5cdd1ec1ea",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839550211",
+      "category": "barriers",
+      "geometry_sha256": "d0d8a8d1ce4a23425756302cd32e0c4bbecbcf4cb48b6ab9231aef3198236f02",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839550212",
+      "category": "network",
+      "geometry_sha256": "b00ecbfffcfb22837bf3fb07b8e6036ceeb74d92884e607e070f301163b14a0b",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839550213",
+      "category": "buildings",
+      "geometry_sha256": "64019ca579d5ee2935e9282b9545f3a953463adb20af25f3f9fd10ad36a12570",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839550217",
+      "category": "barriers",
+      "geometry_sha256": "d8e51c8e05db04cdcb58cdc1ec5b062b08db775cc30061b357621ba973c4578e",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839552471",
+      "category": "buildings",
+      "geometry_sha256": "6aa83b3cb098d7b3c2962fdb7c2908c00f42de8c51b3dd684e8404cdfec05d05",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839559336",
+      "category": "network",
+      "geometry_sha256": "f43a381646ffe4f9add79ee376a0f8c104b8abd73ec9854e01d21f8f07695b1f",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839559337",
+      "category": "network",
+      "geometry_sha256": "1d6bb3ec505c70f316ff4d5b139a7ff7c4b39ee83490324fc079424b6def845f",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839559338",
+      "category": "network",
+      "geometry_sha256": "89abb370947c5760a41c725442cd1ee163f46734985c6205b190fbe40fff59cc",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839559339",
+      "category": "network",
+      "geometry_sha256": "390c35a55c2c4b9d7e5c213b36e202ce669bc95a882f68ed48e8c7971b149080",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839561519",
+      "category": "landcover",
+      "geometry_sha256": "86baaca2a930604c3f42ebc2ae7a78a534051d99659b985d25fdfe4b54996a60",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839561520",
+      "category": "landcover",
+      "geometry_sha256": "f5988a95b7ad4d8d8db81286204b0c8340f518626eb8cadb164f1a13b8e6ebf7",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839891689",
+      "category": "barriers",
+      "geometry_sha256": "eb03042d2fb026a412d77bdc602b76797cd6fd463b27349dcfe5c8ca6cc0853e",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839891690",
+      "category": "barriers",
+      "geometry_sha256": "1732b1e68b9716765ded5ed5b9f9014c44431248f06bf800a0c36c1cda681c98",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839891691",
+      "category": "network",
+      "geometry_sha256": "59e26391a32e65a99e6e1d4d5fc3f8740604ba676b9d88c10295982a2c718545",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839891693",
+      "category": "network",
+      "geometry_sha256": "8b91b801a95509bedbd014d221fb105e911a56d2641cc809bed18fc2abef2ed7",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839891694",
+      "category": "network",
+      "geometry_sha256": "de38bb36b691257bbef0fb90f4e3598c9a4e2cc292da62a5f3d4b13ee23bb090",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839891695",
+      "category": "network",
+      "geometry_sha256": "192e24db16271c0744799fcd48a44d44a866848bd28e2f39ff734377c619fa57",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839891696",
+      "category": "network",
+      "geometry_sha256": "e2ed3306580639ca00e84b3c3e1951e8f1647582ed11b30d428c3f0e3f10d821",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839891697",
+      "category": "network",
+      "geometry_sha256": "5abca2e9d15fe5c9ef6a7fc57598dd5e8f228abc3270a0577020bb08ba87f894",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839891698",
+      "category": "network",
+      "geometry_sha256": "30589bba2e6238ebe022642d001388c9d375c904de8eb5aa668043cd8fc3b717",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839891699",
+      "category": "landcover",
+      "geometry_sha256": "af8e445f63d9091a9760eb3af32b728ea0bf0c8a7b5dec308b6f5b1a0cb81301",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839891700",
+      "category": "network",
+      "geometry_sha256": "9e802e033e8575b8cc3f31810461f55b98c5a87204739db68672c09d0461b552",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839891701",
+      "category": "network",
+      "geometry_sha256": "4721b7aaa24be66cd8504e52db2cda82caeb1a1a9c2e35b30a88a107dcedd2d8",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839891702",
+      "category": "network",
+      "geometry_sha256": "209e4a0e3526b25e740ee6ae4dc6d8d9f3457feff909070d1aae42a8f71fa573",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839891704",
+      "category": "buildings",
+      "geometry_sha256": "74bc9b3e7282ca5376cdb3f41aa8156f9fe977eec530814540e3fa775c8fa679",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839891705",
+      "category": "landcover",
+      "geometry_sha256": "fe84e54246242878e11e152ec2c8c3f9a1fa0fd82e90fc52b6fea4b15aa211ab",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839891706",
+      "category": "landcover",
+      "geometry_sha256": "b3a3449065583e81bca31aa3e78cef577d061dca6d6193453b7545c8adb52880",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839891707",
+      "category": "landcover",
+      "geometry_sha256": "edcca3b8177791f7b10234de46471c1bef315b125052e784a78cd02556c23934",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839891709",
+      "category": "network",
+      "geometry_sha256": "ec5079ef30582aab6f1de51e647a949f8411abd767391d6c6f5aa2e2cd177f1c",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839891710",
+      "category": "landcover",
+      "geometry_sha256": "31723ad1fa57350a93d4f8963c935f6befc21b08b1d3cb65307c4aad679e68b3",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839891711",
+      "category": "landcover",
+      "geometry_sha256": "aa706a37139f8a05d9b8fbd0866fc38752cee726bfa73f696e60ccfc5e4c672d",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839891712",
+      "category": "network",
+      "geometry_sha256": "a9f20fb70b424b9266d0a25e3bbf3ef4f5cbab2504fc7d0b37a2ecc32f3b6b69",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839891713",
+      "category": "landcover",
+      "geometry_sha256": "e74dfa060aa39d94e9ee39f095c0d6553cc7740eb05ab64d6a43291204f7d600",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839891714",
+      "category": "barriers",
+      "geometry_sha256": "0afd5a487599b894213f4ddf2243cbbed5c3b0b592e3adaab951f10406ff96cc",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839891715",
+      "category": "network",
+      "geometry_sha256": "a67c1c8191dfd56c0d7521aa8042668fe68671e0c57db4cb7414916ba07634aa",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839891716",
+      "category": "barriers",
+      "geometry_sha256": "50c9c393e6556773cd452de5a7fa753988a737d681f840cd6a01b5604dc08353",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839891717",
+      "category": "landcover",
+      "geometry_sha256": "eb8829d507f6aad8ec56fc8e16115439987ccaf6b1b4996de0d13e13ca8d58cf",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839891718",
+      "category": "barriers",
+      "geometry_sha256": "c2e0c2db96331f06c36f464a83abd5a3c48bfdc48febb1b430f10a8b53fa33b1",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839891722",
+      "category": "network",
+      "geometry_sha256": "eaea1964dd596b3380fe309be7159d8f4eaaf418cf47a75424057fc0992cdd0d",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839891723",
+      "category": "barriers",
+      "geometry_sha256": "cc3a23528c37356ad77913b6156fa16eebdfcdd77e5c1f16912629701dba3750",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839891724",
+      "category": "network",
+      "geometry_sha256": "83f0b77b30cf05b438968053d490f4a5434f82bf4d32c701d94af35040670f6d",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839891725",
+      "category": "network",
+      "geometry_sha256": "cbca36da8cfbd94d883cd6ed3e760735ffc1c6fd3a51790f7114998aa2ca20e7",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839891726",
+      "category": "network",
+      "geometry_sha256": "2931446d1690004840b6ac091831122bf26ec2b147663b44b5eb1cfd4c141d0e",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839895861",
+      "category": "landcover",
+      "geometry_sha256": "a9ee95cc5744ac83cdcb00c6da71adb2f25a51900d0a59d49d33b0098b1a4348",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/839895862",
+      "category": "network",
+      "geometry_sha256": "b53950c47c4595534e985d8124ec3473bb4adcab9b2b61470255d2acb3f06f67",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/843868933",
+      "category": "barriers",
+      "geometry_sha256": "e0b1c54da1fb3e7f2764451906920c1de6bde9842d994e9ec61c42481699d773",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/843982734",
+      "category": "network",
+      "geometry_sha256": "37fc99a66849241942cf6a3c937cc54ea3995c09a528c920508cad0f8cd58977",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/843982736",
+      "category": "network",
+      "geometry_sha256": "8144406fef74f70e15580a4479f756f0bbb17fecc9ac74c9e01b3715d77dd4a6",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/843982737",
+      "category": "network",
+      "geometry_sha256": "937cc43a9320ede03e5142382b3f31b08197e2677e73f9505f4e0bf329932c2c",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/843982738",
+      "category": "network",
+      "geometry_sha256": "7e029870cd7363235bfd6d88e4b4181d3d886f7e93771f842d0cff3687b6b4b1",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/843982739",
+      "category": "network",
+      "geometry_sha256": "ac539b9af9dd31ee67b6c866a1c9530b867bbae0fc10e1fa1eb84eb7a3da61f6",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/843982740",
+      "category": "network",
+      "geometry_sha256": "887e2381c82784b9d273bc48edecfa5b418eb1b2f54910bcecb2b966c056f066",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/843982741",
+      "category": "barriers",
+      "geometry_sha256": "0b8d3a114bc86ca507e069620198c05e820487bdb00787904d0d852261321735",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/843982742",
+      "category": "barriers",
+      "geometry_sha256": "d8da111b998cd69126315c8c1e6d1cd1009c88913b8aa6223e34de07d3e6220f",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/844472567",
+      "category": "network",
+      "geometry_sha256": "0b08fe551b56e403d82a504de18155959e1e0af7e7f3e633371e3f0efae5b94c",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/844476450",
+      "category": "buildings",
+      "geometry_sha256": "5e228552fdcc9af08f0c786f5d02edd787acf826569ce22d865221a16f474155",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/844476451",
+      "category": "buildings",
+      "geometry_sha256": "59a671afcf9be68131cd18a2db860d8334d7a97d17718cf1c7f08384eb0fb16e",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/844476452",
+      "category": "buildings",
+      "geometry_sha256": "5d41440f52b4ddb321a4386c5156f0685c20255c118f55230adae368bbf009fe",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/858862425",
+      "category": "network",
+      "geometry_sha256": "d51508850623cdb3f9be19967737a6d0a2f7423e841489eafd1c218b1944a14e",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/858862426",
+      "category": "network",
+      "geometry_sha256": "70a88a452f5de2d22abed5e0a35f065972d38e5edabce8c8b172a5e1f63eda30",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/858862427",
+      "category": "network",
+      "geometry_sha256": "032a374620d2607bafc9fead6adf4e12e78caedc0648a1d3e59ffd0f2cf036ec",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/858862428",
+      "category": "network",
+      "geometry_sha256": "4762ea0461c4513dd725948636b2f0a29a2d1026348d8fa1d2beaf7b916ac650",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/860306046",
+      "category": "network",
+      "geometry_sha256": "f64c209f462246a58050e83340c64b6bb538fa6418f6ae29eb8975f270999486",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/860306047",
+      "category": "network",
+      "geometry_sha256": "2e2439c0376af2f57999a6998bb342d10e2f6107796554cdb896310f3119a0d4",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/899557449",
+      "category": "barriers",
+      "geometry_sha256": "db5e993681b3e32994ad0c74602f55f8cd8e6777c3c9f60d52cc835ec243ccc5",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/900013384",
+      "category": "network",
+      "geometry_sha256": "2371a61751158a3c48c337a3919777b8f621ad32ce9faf828563b060d3f49c68",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/900013387",
+      "category": "network",
+      "geometry_sha256": "49d6b15f25f59a9b6c2c2ef79ed5f3d351fd5cf898c85a799fa531d2cf83940e",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/900013388",
+      "category": "network",
+      "geometry_sha256": "90e5183a8570cdb8056243d6c16e1da30804c4474da505ec861ad174852a1308",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/900013389",
+      "category": "network",
+      "geometry_sha256": "c02bf584ccd6c5082839328f25da6c6f5d3f31d98c1daa408e9fbf1cebccadfd",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/900013391",
+      "category": "barriers",
+      "geometry_sha256": "82404320ca5926e9f604615373fee76e7a9344e730a05cc43f114e8358cbf684",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/900013392",
+      "category": "barriers",
+      "geometry_sha256": "cec6baa096dcf8b96d79268eeeb7416dd71db7461e456ce59782a3178c7d35e1",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/900328358",
+      "category": "network",
+      "geometry_sha256": "f776bf98c0bb7d61634529c80b7c782efa3331fc462a0ba5abed7e0be6de3cd3",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/934531691",
+      "category": "barriers",
+      "geometry_sha256": "4ca1a4e996ed7f8f7715afe4afaae96384070663896cf2c5cfa8cde7941c34d9",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/936203966",
+      "category": "network",
+      "geometry_sha256": "55a7f26ca0ce74f159e02ea70dbabed78d014b224a24d5fae31d581a6b0d6a0d",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/936203967",
+      "category": "network",
+      "geometry_sha256": "f089f9dfc80bf543240f4f10affb880e81859c64eb558484638d45b6390419bd",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/980894583",
+      "category": "network",
+      "geometry_sha256": "62f9ebb4504c7b00217735c7f70ecc48f316a2d3b3ac79d81ee0c44e5de69eb2",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/980894584",
+      "category": "network",
+      "geometry_sha256": "1f106ea7577f0638fa51a51766c9f9f44b6b713c2320a6207d60ef58722a0cc1",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/1155449233",
+      "category": "buildings",
+      "geometry_sha256": "b314249479fc876fd809c24cc2cdf34545579b38f259b7d127b3cc6d7a4d1344",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/1155449234",
+      "category": "buildings",
+      "geometry_sha256": "cafc580130f66ab5392dad2029bb9b0401a5049cca139f1a603f6702f4386fc0",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/1155449235",
+      "category": "buildings",
+      "geometry_sha256": "96331fd598e194445a04b2924c4b59a64d564b91caff275d75ff5a709ba29906",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/1157162313",
+      "category": "network",
+      "geometry_sha256": "028f44c6f06ef934802d09d112c8fec5745dd0dfa86f6abd7b4d7c15e512b936",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/1157162315",
+      "category": "network",
+      "geometry_sha256": "6aa5103ccf6168ca3862e8a9c89d98bfe961219752051ad5cdf40db0c17861d0",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/1157162322",
+      "category": "network",
+      "geometry_sha256": "9e073b66f9ba145ebf794cf51e1a1bbfe0d7d133dc55b18e924caf4c87c1fb6d",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/1160379103",
+      "category": "network",
+      "geometry_sha256": "87aebcd30e252d40130304c9ce8f18ac14b8fe3bc70821df55f03f9962f053c7",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/1160379104",
+      "category": "network",
+      "geometry_sha256": "58698968cc125ca6dbbe78602c1d4c46ed706e7558a50137d4ee8294a070957f",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/1373201645",
+      "category": "network",
+      "geometry_sha256": "8b606b3ab13f331222249922746517599b3e9f48bc8f27eb2ca1a6e0f103f9cd",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/1373201646",
+      "category": "network",
+      "geometry_sha256": "2461468ba7e7d6a9b165641248f95bbbdb01b3f54a1a60fbb4ab4d26dcbbd2e3",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/1373201647",
+      "category": "network",
+      "geometry_sha256": "91a17ac65454434b9b92dd5db7567dcb79d21bdac76daead02068624c0702051",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/1373385598",
+      "category": "network",
+      "geometry_sha256": "a22bd91c4e1fb002e4fe1018790420db9604f4e2af3846c9094ffa6f4defca7f",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/1373385599",
+      "category": "network",
+      "geometry_sha256": "9d1e577839054f98e4c9415e47f21440cc2ff8004d80acd5457799e61cdaa524",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/1373385600",
+      "category": "network",
+      "geometry_sha256": "41a35da8d6f5447fa64694152e0cb5c2dde5f6b6a0e7fcc52f18a4c0689517e8",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/1419296921",
+      "category": "network",
+      "geometry_sha256": "790841d3546469c4b2f4dd20083eae1230a7f7a66ddd82808e6e4a33b47fd4f1",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/1455964652",
+      "category": "network",
+      "geometry_sha256": "5e2236517e649cb4b3f9bc7517c5a7f5e21c7510dfde949f08a8b0ba6de319eb",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/1513425881",
+      "category": "landcover",
+      "geometry_sha256": "e4dd1ec64ecbfc4bca18868e4fe829dfa510cbfc911931535a5213f1c507ff38",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/1513425882",
+      "category": "barriers",
+      "geometry_sha256": "5615798294e14d14104fe1bd2263ddfc8dd108cbbb70db1474e13dd44e68455f",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/1513425883",
+      "category": "network",
+      "geometry_sha256": "3bc419ce2172917a25baf4181a9dd679f697dc7f8c03fcc4590f4aeda2d39372",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/1562782467",
+      "category": "network",
+      "geometry_sha256": "2bd40454c3113fa94269043e2be5f3f07e94f28ca592b2bb6acbc09b551cd6c9",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "way/1562782470",
+      "category": "buildings",
+      "geometry_sha256": "66bc4c56edac918e96e753713187ffdf8a0c57e5810158ba6c44cfc0aaee5b39",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/336250783",
+      "category": "barriers",
+      "geometry_sha256": "cdf3bace005a9ab6e35fecc8b424181427b7f7f4427acefa63f0211d3668391d",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/369512189",
+      "category": "barriers",
+      "geometry_sha256": "dddedb43e8b51737ff6211716caf9cb0996b9ae37d38302a39b2d876184abe55",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/1164262511",
+      "category": "barriers",
+      "geometry_sha256": "c64279e711ce4ca3428a5626271d77d1f0b1de9ba8166ce3f6684b8fbcfa190e",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/1250318677",
+      "category": "barriers",
+      "geometry_sha256": "8b1987f46f1b84d6d46d1949c677c5435a6bb92d4fefd7650803db87206dd3cd",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/1250318679",
+      "category": "barriers",
+      "geometry_sha256": "cb61bbe413175531e659563e8b733489e6dcc0e4ab4c15d68e7ec67efaf6bef0",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/1250318688",
+      "category": "barriers",
+      "geometry_sha256": "803100c99312b51364399ef65ff202e9ead1b5fab77b15369704b75250e946ca",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/1250318689",
+      "category": "barriers",
+      "geometry_sha256": "94afb207cffc23159904761324a529b754291d8a3effe039ca41342c63de0386",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/1264096836",
+      "category": "furniture",
+      "geometry_sha256": "62a9060013da4470654bd4447f58458ce492f8a51ae0b41b0d18df9a97eebbab",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/2823459712",
+      "category": "barriers",
+      "geometry_sha256": "f3a65bacf1645b62c9c583733587745855ee2fd5a9af1d1cc99c40333c96e2ea",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/2823459720",
+      "category": "barriers",
+      "geometry_sha256": "05d38ed7493cafea244265ad6279e572b2ec49a8a629c25680782e0cbd77e4cd",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/5720824621",
+      "category": "barriers",
+      "geometry_sha256": "7bb9e6159493fcb1287b83d7faa753079ffdf419fef05595fbd01e5bb97c90d5",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/5743698755",
+      "category": "barriers",
+      "geometry_sha256": "d73fb21bc474b816a4803fecbd3f518bfb9be1a5b26eb4fd72d2ecfb44c0fb12",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/5743698799",
+      "category": "furniture",
+      "geometry_sha256": "d0dc84c585baff1d5dadae32f59ad9b1e3f4372b5fd0d709e155488997d2d734",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/6775178254",
+      "category": "furniture",
+      "geometry_sha256": "15d3e01296e366afb30acc88199b7b2ee0dcb22e35a3082ace4dd335e4c66a42",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/7834237763",
+      "category": "barriers",
+      "geometry_sha256": "d9654ebcaef640f768fca6cf78f59421429756d4f71284d6ac9e7a8ad469e886",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/7834237764",
+      "category": "barriers",
+      "geometry_sha256": "919a7b746eb5820a0cc0d389d130fe973fb330696ec39f6ecafcdaa11163e990",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/7834237765",
+      "category": "barriers",
+      "geometry_sha256": "7e21eb3a9b0c66b93747a2b0848217b4086223962499bc4e5d50b3f66e3f5c32",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/7834237767",
+      "category": "barriers",
+      "geometry_sha256": "af9ca6c5d38d4607ec4724341f69d1eb5dcb15dd219d5855d2219b25ba65ace4",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/7834237776",
+      "category": "barriers",
+      "geometry_sha256": "2e4092d26c56b2821d11368fa783075e6d175ec0461520f6e4e729eb7fd2edf3",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/7837512883",
+      "category": "barriers",
+      "geometry_sha256": "2ecc672c3cc81a07321ab485e991a446f212429ad84d0095500ebe46b58d40b0",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/7837512887",
+      "category": "barriers",
+      "geometry_sha256": "d88a8e1091d57bbde359c592aca139a4cea001717c27cf10269faa3b8b11c1a0",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/7837512893",
+      "category": "barriers",
+      "geometry_sha256": "c1564c28ee77a5374bd4f495c630d4e4a51cc5c84899c5a3d78713feb519e620",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/7837512906",
+      "category": "barriers",
+      "geometry_sha256": "9ee6615dc1a26cfda33c02256a988034795f652c3493155c5ba0ff158a036f5c",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/7837512918",
+      "category": "barriers",
+      "geometry_sha256": "8c53caa2fa3104b6fec60ff5be864c5de1285c430e52b7e465964d491d3380ef",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/7837513113",
+      "category": "barriers",
+      "geometry_sha256": "9cffbb95aef578ecb415ea94107a96773779da69cd24b144d8e021215ed9dc6c",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/7837513114",
+      "category": "barriers",
+      "geometry_sha256": "23103566633a669f4e66714b78dbd94701299eeba4254c74b67e5d1eec96ea5e",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/7837513120",
+      "category": "furniture",
+      "geometry_sha256": "42d7d27fda25892251d36b8c73edfe17a96e6315c19f40442811c2e86c718b33",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/7872938398",
+      "category": "barriers",
+      "geometry_sha256": "9528217aa65e8b6a759471053ee82b689c293f4a28c28f3b82ebc413c5c56c46",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/7872938410",
+      "category": "barriers",
+      "geometry_sha256": "e8f0e217e567431e8e4b95d0496a00122b331e1c563aa9a78f560f131fdfc075",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/7872938413",
+      "category": "barriers",
+      "geometry_sha256": "77f36a1952cdec3bc2f2b158844ae4e835d4a7303f195de10607eaf5481f1d17",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/7877352932",
+      "category": "barriers",
+      "geometry_sha256": "ef23c5fb04bdf57bc7ad2e2e0b9cf0f41311b77806818b5d91bbfb72392ad14e",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/7877352933",
+      "category": "barriers",
+      "geometry_sha256": "1f0a4b5727e9898bc99b07727617a32c7e8afedcb3599d20adfd070b62bfd4bd",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/8006259869",
+      "category": "barriers",
+      "geometry_sha256": "ceec748503cdc71d0b400d363fd2ca9771bb2b3e389417436e9e2a1a140768cf",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/8006259870",
+      "category": "furniture",
+      "geometry_sha256": "18c016a23fd1a867e56d83e22a9b1b2ce17e3e8dbf156bf7f219c2b5f4d7af8e",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/8006259871",
+      "category": "furniture",
+      "geometry_sha256": "ed18268ed33dc9792befd9c3e7475c14bd132f5ba27e1a60a74d6de9bd5875c7",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/8361963702",
+      "category": "furniture",
+      "geometry_sha256": "156c932c13626f913c902d25da8df64594519bbc66b4f64c4d57f585f3b0871a",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/8361963704",
+      "category": "barriers",
+      "geometry_sha256": "a62544d231b051d703c6183ff651e66303b6b25e33fed8137f5e343450e539df",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/10760941258",
+      "category": "furniture",
+      "geometry_sha256": "603b8932b1bb6139beff8304daf4ec53ab4c67965c314055df640de7b5bb6c36",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/10760941262",
+      "category": "furniture",
+      "geometry_sha256": "eb77849d5cf2b30b659c30994be0a45fba1d893d22c3b64d0fffeb1fc31c7efb",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/12945913521",
+      "category": "furniture",
+      "geometry_sha256": "ebe53f4cea9ff7c246d2597a5fc652f9e0ffe35646f7272916532adb4625aa4f",
+      "height_m": null,
+      "collision": false
+    },
+    {
+      "id": "node/13352949834",
+      "category": "furniture",
+      "geometry_sha256": "4338a1c56c223ff4db100a29a248e34f12e504cca02394689f331c45ab2c1d34",
+      "height_m": null,
+      "collision": false
+    }
+  ],
+  "issues": [],
+  "building_height_policy": "all unknown: footprint only; levels not converted to metres",
+  "physical_coverings": 0,
+  "collision_elements": 0,
+  "ground_plane": false,
+  "vehicle_spawn": false,
+  "active_stops": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+  ],
+  "return_candidates": [
+    "R1",
+    "R2",
+    "R3"
+  ],
+  "turn_destination": null,
+  "evidence_cards": [
+    {
+      "id": "V01",
+      "object": "way/32791722",
+      "file": "IMG_6012 · 00:04.000",
+      "camera_coordinates": null,
+      "size_and_z": "diagnostic card only; not facade geometry"
+    },
+    {
+      "id": "V05",
+      "object": "way/32791874",
+      "file": "IMG_6013 · 01:05.000",
+      "camera_coordinates": null,
+      "size_and_z": "diagnostic card only; not facade geometry"
+    },
+    {
+      "id": "V06",
+      "object": "way/32791585",
+      "file": "IMG_6013 · 01:34.967",
+      "camera_coordinates": null,
+      "size_and_z": "diagnostic card only; not facade geometry"
+    },
+    {
+      "id": "V09",
+      "object": "way/32791586",
+      "file": "IMG_6013 · 02:50.000",
+      "camera_coordinates": null,
+      "size_and_z": "diagnostic card only; not facade geometry"
+    },
+    {
+      "id": "V10",
+      "object": "way/32791835",
+      "file": "IMG_6013 · 03:00.000",
+      "camera_coordinates": null,
+      "size_and_z": "diagnostic card only; not facade geometry"
+    }
+  ],
+  "visual_z_offsets_are_elevations": false,
+  "line_widths_are_road_widths": false
+}

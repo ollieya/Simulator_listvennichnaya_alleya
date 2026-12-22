@@ -1,0 +1,17 @@
+cmake_minimum_required(VERSION 3.0.2)
+project(listvennichnaya_preview)
+find_package(catkin REQUIRED)
+find_package(gazebo REQUIRED)
+find_package(Qt5Widgets REQUIRED)
+catkin_package()
+set(CMAKE_CXX_STANDARD 14)
+include_directories(${GAZEBO_INCLUDE_DIRS})
+link_directories(${GAZEBO_LIBRARY_DIRS})
+add_library(campus_preview_metrics SHARED src/gui_metrics.cpp)
+target_link_libraries(campus_preview_metrics ${GAZEBO_LIBRARIES} gazebo_gui Qt5::Widgets)
+install(TARGETS campus_preview_metrics LIBRARY DESTINATION ${CATKIN_PACKAGE_LIB_DESTINATION})
+catkin_install_python(PROGRAMS scripts/preview_camera.py scripts/preview_layers.py scripts/spawn_visual_shuttle.py
+  scripts/training_sensors.py scripts/training_runtime.py scripts/sensor_dashboard.py scripts/shuttle_autopilot.py
+  DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION})
+install(FILES scripts/autopilot_core.py DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION})
+install(DIRECTORY config data models worlds launch docs scripts DESTINATION ${CATKIN_PACKAGE_SHARE_DESTINATION})

@@ -1,0 +1,94 @@
+{
+  "status": "photo_guided_AI_reconstruction_not_measured",
+  "method": "Built-in imagegen: rectify and clean user-video facade references; hidden details reconstructed. No claim of pixel-exact restoration.",
+  "buildings": {
+    "way/32791722": {
+      "name": "corpus12",
+      "texture": "corpus12.png",
+      "tile_width_m": 23.4,
+      "outer_edges": [
+        0,
+        1,
+        2,
+        3,
+        17,
+        18
+      ],
+      "source_frames": [
+        "IMG_6012.MOV 00:04",
+        "IMG_6013.MOV 00:05"
+      ],
+      "supporting_reference": "reference_sasin_corpus12.jpg",
+      "basis": "Three rows of windows, cream facade, vertical pilasters and blue-grey plinth visible in references. Repeated bays are approximate; no doors inferred. Уличный торец и западный протяжённый фасад дополнены по Commons 20.04.2024 p1/p12 и видео; повторение окон остаётся оценочным. Венки художественной текстуры перекрыты простыми филёнками."
+    },
+    "way/32791586": {
+      "name": "corpus24",
+      "texture": "corpus24.png",
+      "tile_width_m": 22.8,
+      "outer_edges": [
+        5,
+        7,
+        9
+      ],
+      "source_frames": [
+        "IMG_6013.MOV 02:50"
+      ],
+      "basis": "Regular three-storey pale brick wall and blue-grey plinth visible in video. Repeated window bays approximate; exact entrance and stair geometry still not reconstructed."
+    },
+    "way/32791835": {
+      "name": "corpus26",
+      "texture": "corpus26.png",
+      "tile_width_m": 22.8,
+      "outer_edges": [
+        5,
+        13
+      ],
+      "source_frames": [
+        "IMG_6013.MOV 03:00"
+      ],
+      "basis": "Four window rows of sandy brick straight wings from video. Central recessed entrance excluded from texture selection. Hidden repetitive bays are approximate."
+    },
+    "way/32791874": {
+      "name": "corpus3",
+      "texture": "corpus3.png",
+      "tile_width_m": 22.8,
+      "outer_edges": [
+        0,
+        1,
+        2
+      ],
+      "additional_facades": [
+        {
+          "name": "corpus3_courtyard",
+          "texture": "corpus3_courtyard.png",
+          "tile_width_m": 22.8,
+          "outer_edges": [
+            18,
+            19,
+            20,
+            21,
+            23,
+            24,
+            25,
+            26,
+            36,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43
+          ],
+          "basis": "Separate three-storey courtyard wall supported by reference_sasin_corpus3.jpg, distinct from the four-storey alley wing. Repeated bays approximate. Remaining courtyard wings use the same three-storey treatment, supported by IMG_6013 frame090 and corpus3 reference; repeated bays remain approximate."
+        }
+      ],
+      "source_frames": [
+        "IMG_6012.MOV 00:06"
+      ],
+      "supporting_reference": "reference_sasin_corpus3.jpg",
+      "basis": "Four window rows on the straight west wing in user's video. Courtyard and rounded towers excluded: they differ from this wing. Existing estimated building height retained. Scale revision: four-storey alley wing shown at 13.3m (four estimated 3.2m floors + .5m roof), courtyard remains 10.1m. Upper wing follows selected alley edges, depth 9m estimated from footprint; original collision unchanged.",
+      "visual_height_m": 13.3,
+      "upper_wing_depth_m": 9.0
+    }
+  }
+}

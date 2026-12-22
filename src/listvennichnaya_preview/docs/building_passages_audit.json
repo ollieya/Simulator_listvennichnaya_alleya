@@ -1,0 +1,161 @@
+{
+  "status": "Mapped axes and photo-confirmed arch type; clear dimensions NOT measured; no shuttle access approval",
+  "passages": [
+    {
+      "way": "way/858862426",
+      "building": "way/27874464",
+      "visual": "completed_architecture_dorm2",
+      "lining_material": "red_brick",
+      "replace_red_plaster_with_brick": true,
+      "source": "https://commons.wikimedia.org/wiki/File:Moscow_-_Listvennichnaya_14_-_2026-09_-_p04.jpg",
+      "interior_source": "https://commons.wikimedia.org/wiki/File:Moscow_-_Listvennichnaya_14_-_2026-09_-_p08.jpg",
+      "photo_date": "2026-09-20",
+      "limits": "Plain barrel approximation; photographed cross ribs, side doors and windows not yet reconstructed",
+      "length_from_mapped_axis_m": 14.435706202692119,
+      "floor_area_m2": 50.525319604451454,
+      "cuts": [
+        {
+          "source": "completed_architecture_dorm2.dae",
+          "target": "completed_architecture_dorm2_passage_cut.dae",
+          "source_triangles": 29615,
+          "output_triangles": 31221,
+          "intersected_triangles": 405,
+          "candidates": 430,
+          "uv_interpolated": true,
+          "kind": "visual"
+        },
+        {
+          "source": "physics_building_way_27874464.dae",
+          "target": "physics_building_way_27874464_passage_cut.dae",
+          "source_triangles": 467,
+          "output_triangles": 556,
+          "intersected_triangles": 6,
+          "candidates": 8,
+          "uv_interpolated": false,
+          "kind": "collision"
+        }
+      ],
+      "arch_width_assumed_m": 3.5,
+      "spring_z_assumed_m": 2.72,
+      "crown_z_assumed_m": 4.470000000000001,
+      "barriers_modified": false
+    },
+    {
+      "way": "way/858862427",
+      "building": "way/27874463",
+      "visual": "completed_architecture_dorm3",
+      "lining_material": "red_plaster",
+      "source": "https://commons.wikimedia.org/wiki/File:Moscow_-_Listvennichnaya_16_-_2026-09_-_p05.jpg",
+      "interior_source": "https://commons.wikimedia.org/wiki/File:Moscow_-_Listvennichnaya_16_-_2026-09_-_p06.jpg",
+      "photo_date": "2026-09-20",
+      "limits": "Mapped block node8006259869 retained; barrel approximation, no measured swept clearance",
+      "length_from_mapped_axis_m": 14.438342359101975,
+      "floor_area_m2": 50.53471366112284,
+      "cuts": [
+        {
+          "source": "completed_architecture_dorm3.dae",
+          "target": "completed_architecture_dorm3_passage_cut.dae",
+          "source_triangles": 32524,
+          "output_triangles": 34162,
+          "intersected_triangles": 427,
+          "candidates": 434,
+          "uv_interpolated": true,
+          "kind": "visual"
+        },
+        {
+          "source": "physics_building_way_27874463.dae",
+          "target": "physics_building_way_27874463_passage_cut.dae",
+          "source_triangles": 552,
+          "output_triangles": 640,
+          "intersected_triangles": 6,
+          "candidates": 8,
+          "uv_interpolated": false,
+          "kind": "collision"
+        }
+      ],
+      "arch_width_assumed_m": 3.5,
+      "spring_z_assumed_m": 2.72,
+      "crown_z_assumed_m": 4.470000000000001,
+      "barriers_modified": false
+    },
+    {
+      "way": "way/68706090",
+      "building": "way/27874465",
+      "visual": "completed_architecture_dorm1",
+      "lining_material": "cream_plaster",
+      "source": "https://commons.wikimedia.org/wiki/File:Moscow_-_Listvennichnaya_12_-_2026-009_-_p11.jpg",
+      "photo_date": "2026-09",
+      "limits": "Cross ribs and inner doors remain simplified; measured clearance and access not established; mapped gates preserved",
+      "length_from_mapped_axis_m": 14.41891893243878,
+      "floor_area_m2": 50.46781822440693,
+      "cuts": [
+        {
+          "source": "completed_architecture_dorm1.dae",
+          "target": "completed_architecture_dorm1_passage_cut.dae",
+          "source_triangles": 30536,
+          "output_triangles": 32165,
+          "intersected_triangles": 392,
+          "candidates": 446,
+          "uv_interpolated": true,
+          "kind": "visual"
+        },
+        {
+          "source": "physics_building_way_27874465.dae",
+          "target": "physics_building_way_27874465_passage_cut.dae",
+          "source_triangles": 492,
+          "output_triangles": 581,
+          "intersected_triangles": 6,
+          "candidates": 8,
+          "uv_interpolated": false,
+          "kind": "collision"
+        }
+      ],
+      "arch_width_assumed_m": 3.5,
+      "spring_z_assumed_m": 2.72,
+      "crown_z_assumed_m": 4.470000000000001,
+      "barriers_modified": false
+    },
+    {
+      "way": "way/839891693",
+      "building": "way/27874394",
+      "visual": "completed_architecture_dorm13",
+      "lining_material": "cream_plaster",
+      "source": "https://commons.wikimedia.org/wiki/File:Moscow_-_Listvennichnaya_18_-_2026-09_-_p06.jpg",
+      "photo_date": "2026-09",
+      "limits": "Cross ribs and inner doors remain simplified; measured clearance and access not established; mapped gates preserved",
+      "length_from_mapped_axis_m": 14.832736611172386,
+      "floor_area_m2": 51.913686842305154,
+      "cuts": [
+        {
+          "source": "completed_architecture_dorm13.dae",
+          "target": "completed_architecture_dorm13_passage_cut.dae",
+          "source_triangles": 32360,
+          "output_triangles": 33956,
+          "intersected_triangles": 391,
+          "candidates": 454,
+          "uv_interpolated": true,
+          "kind": "visual"
+        },
+        {
+          "source": "physics_building_way_27874394.dae",
+          "target": "physics_building_way_27874394_passage_cut.dae",
+          "source_triangles": 472,
+          "output_triangles": 562,
+          "intersected_triangles": 6,
+          "candidates": 8,
+          "uv_interpolated": false,
+          "kind": "collision"
+        }
+      ],
+      "arch_width_assumed_m": 3.5,
+      "spring_z_assumed_m": 2.72,
+      "crown_z_assumed_m": 4.470000000000001,
+      "barriers_modified": false
+    }
+  ],
+  "deferred": [],
+  "raw_geodata_changed": false,
+  "vehicle_changed": false,
+  "route_authorized": false,
+  "dimensions_measured": false
+}

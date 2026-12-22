@@ -1,0 +1,66 @@
+{
+  "config": {
+    "status": "Современная форма подтверждена официальными фотографиями 19.12.2024; размеры оценочные внутри сохранённого плана",
+    "building": "way/32791835",
+    "academic_corpus_number": 26,
+    "address": "Москва, Лиственничная аллея, 7",
+    "front_edges": [
+      2,
+      3
+    ],
+    "columns": 4,
+    "column_width_m": 0.72,
+    "column_depth_m": 0.85,
+    "platform_z_m": 0.64,
+    "ceiling_z_m": 3.24,
+    "glazing_recess_m": 2.15,
+    "paving_depth_m": 9.0,
+    "paving_z_m": 0.125,
+    "steps": 4,
+    "dimensions_confidence": "Плановая длина фронта из двух коллинеарных отрезков OSM; глубина портика, толщина колонн, высоты и граница мощения оценены по фотографиям. Это не натурный обмер.",
+    "source_page": "https://www.timacad.ru/stati/rektorskaia-elka-vozvestila-o-priblizhenii-novogo-goda",
+    "source_date": "2024-12-19",
+    "source_photo": "outputs/final_completion/references/architecture/corpus26_event20241219_01.jpg",
+    "source_side_photo": "outputs/final_completion/references/architecture/corpus26_event20241219_02.jpg",
+    "institutional_text": "Газета Тимирязевка, декабрь2024, стр.3: обновлённая входная группа26, гранитная облицовка колонн и ступеней; асфальт и тротуарная плитка на площади свыше1500м². Вся эта площадь по тексту не достраивается прямоугольником.",
+    "rights": "Официальная публикация РГАУ-МСХА; открытая лицензия снимков не установлена. Фото используются для анализа, не в качестве текстуры. Материалы гранита/мощения процедурные.",
+    "publication_date": "2024-12-19",
+    "source_photo_author": "Ivan Skorokhodov",
+    "source_photo_date_basis": "EXIF фото00:18.12.2024; публикация19.12.2024; фото01/02 той же галереи не содержат своей EXIF-даты"
+  },
+  "front_length_m": 18.522313330047968,
+  "column_centers_xyz": [
+    [
+      320.8651895557272,
+      148.16153537136162,
+      0.64
+    ],
+    [
+      326.4477100804744,
+      150.1737630263139,
+      0.64
+    ],
+    [
+      332.0302306052215,
+      152.1859906812662,
+      0.64
+    ],
+    [
+      337.61275112996873,
+      154.19821833621847,
+      0.64
+    ]
+  ],
+  "paving_area_m2": 142.00065597634523,
+  "road_overlap_m2": 0.0,
+  "old_ground_facade": {
+    "cut_triangles": 509,
+    "clipped_boundary_triangles": 120,
+    "retained_triangles": 17217,
+    "upper_facade_retained": true,
+    "method": "Six-plane triangle clipping with interpolated original UV coordinates"
+  },
+  "physics_changed": false,
+  "existing_building_footprint_changed": false,
+  "source_photo_used_as_texture": false
+}

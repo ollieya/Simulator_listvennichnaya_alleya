@@ -1,0 +1,63 @@
+material CampusMarkerS1
+{
+ technique { pass { lighting off
+ cull_hardware none
+ scene_blend alpha_blend
+ depth_write off
+ texture_unit { texture S1.png }
+ } }
+}
+material CampusMarkerS2
+{
+ technique { pass { lighting off
+ cull_hardware none
+ scene_blend alpha_blend
+ depth_write off
+ texture_unit { texture S2.png }
+ } }
+}
+material CampusMarkerS3
+{
+ technique { pass { lighting off
+ cull_hardware none
+ scene_blend alpha_blend
+ depth_write off
+ texture_unit { texture S3.png }
+ } }
+}
+material CampusMarkerS4
+{
+ technique { pass { lighting off
+ cull_hardware none
+ scene_blend alpha_blend
+ depth_write off
+ texture_unit { texture S4.png }
+ } }
+}
+material CampusMarkerR1
+{
+ technique { pass { lighting off
+ cull_hardware none
+ scene_blend alpha_blend
+ depth_write off
+ texture_unit { texture R1.png }
+ } }
+}
+material CampusMarkerR2
+{
+ technique { pass { lighting off
+ cull_hardware none
+ scene_blend alpha_blend
+ depth_write off
+ texture_unit { texture R2.png }
+ } }
+}
+material CampusMarkerR3
+{
+ technique { pass { lighting off
+ cull_hardware none
+ scene_blend alpha_blend
+ depth_write off
+ texture_unit { texture R3.png }
+ } }
+}

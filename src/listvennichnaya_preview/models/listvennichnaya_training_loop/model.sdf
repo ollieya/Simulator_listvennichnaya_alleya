@@ -1,0 +1,287 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.6">
+  <model name="listvennichnaya_training_loop">
+    <static>true</static>
+    <link name="route">
+      <visual name="terminal_east">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_training_loop/meshes/terminal_east.dae</uri>
+          </mesh>
+        </geometry>
+        <cast_shadows>false</cast_shadows>
+        <material>
+          <script>
+            <uri>model://listvennichnaya_preview_environment/materials/scripts</uri>
+            <uri>model://listvennichnaya_preview_environment/materials/textures</uri>
+            <name>campus/alley_asphalt</name>
+          </script>
+        </material>
+      </visual>
+      <collision name="terminal_east_collision">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_training_loop/meshes/terminal_east.dae</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="terminal_west">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_training_loop/meshes/terminal_west.dae</uri>
+          </mesh>
+        </geometry>
+        <cast_shadows>false</cast_shadows>
+        <material>
+          <script>
+            <uri>model://listvennichnaya_preview_environment/materials/scripts</uri>
+            <uri>model://listvennichnaya_preview_environment/materials/textures</uri>
+            <name>campus/alley_asphalt</name>
+          </script>
+        </material>
+      </visual>
+      <collision name="terminal_west_collision">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_training_loop/meshes/terminal_west.dae</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="terminal_divider_west">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_training_loop/meshes/terminal_divider_west.dae</uri>
+          </mesh>
+        </geometry>
+        <cast_shadows>false</cast_shadows>
+        <material>
+          <ambient>.96 .96 .90 1</ambient>
+          <diffuse>.96 .96 .90 1</diffuse>
+        </material>
+      </visual>
+      <visual name="terminal_approach_divider_west">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_training_loop/meshes/terminal_approach_divider_west.dae</uri>
+          </mesh>
+        </geometry>
+        <cast_shadows>false</cast_shadows>
+        <material>
+          <ambient>.96 .96 .90 1</ambient>
+          <diffuse>.96 .96 .90 1</diffuse>
+        </material>
+      </visual>
+      <visual name="center_dashes">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_training_loop/meshes/center_dashes.dae</uri>
+          </mesh>
+        </geometry>
+        <cast_shadows>false</cast_shadows>
+        <material>
+          <ambient>.96 .96 .90 1</ambient>
+          <diffuse>.96 .96 .90 1</diffuse>
+        </material>
+      </visual>
+      <visual name="route_sign_A">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_project_route/meshes/route_sign_A.dae</uri>
+          </mesh>
+        </geometry>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <collision name="stop_route_sign_A">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_project_route/meshes/route_sign_A.dae</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="route_sign_02">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_project_route/meshes/route_sign_02.dae</uri>
+          </mesh>
+        </geometry>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <collision name="stop_route_sign_02">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_project_route/meshes/route_sign_02.dae</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="route_sign_03">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_project_route/meshes/route_sign_03.dae</uri>
+          </mesh>
+        </geometry>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <collision name="stop_route_sign_03">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_project_route/meshes/route_sign_03.dae</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="route_sign_B">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_project_route/meshes/route_sign_B.dae</uri>
+          </mesh>
+        </geometry>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <collision name="stop_route_sign_B">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_project_route/meshes/route_sign_B.dae</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="route_sign_A_return">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_project_route/meshes/route_sign_A_return.dae</uri>
+          </mesh>
+        </geometry>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <collision name="stop_route_sign_A_return">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_project_route/meshes/route_sign_A_return.dae</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="route_sign_02_return">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_project_route/meshes/route_sign_02_return.dae</uri>
+          </mesh>
+        </geometry>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <collision name="stop_route_sign_02_return">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_project_route/meshes/route_sign_02_return.dae</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="route_sign_03_return">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_project_route/meshes/route_sign_03_return.dae</uri>
+          </mesh>
+        </geometry>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <collision name="stop_route_sign_03_return">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_project_route/meshes/route_sign_03_return.dae</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="route_sign_B_return">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_project_route/meshes/route_sign_B_return.dae</uri>
+          </mesh>
+        </geometry>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <collision name="stop_route_sign_B_return">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_project_route/meshes/route_sign_B_return.dae</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="PROPOSED_stop_frames">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_project_route/meshes/PROPOSED_stop_frames.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.078 0.11050000000000001 0.10400000000000001 1</ambient>
+          <diffuse>0.12 0.17 0.16 1</diffuse>
+        </material>
+        <cast_shadows>true</cast_shadows>
+      </visual>
+      <collision name="stop_PROPOSED_stop_frames">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_project_route/meshes/PROPOSED_stop_frames.dae</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="PROPOSED_stop_canopies">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_project_route/meshes/PROPOSED_stop_canopies.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.045500000000000006 0.169 0.14950000000000002 1</ambient>
+          <diffuse>0.07 0.26 0.23 1</diffuse>
+        </material>
+        <cast_shadows>true</cast_shadows>
+      </visual>
+      <collision name="stop_PROPOSED_stop_canopies">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_project_route/meshes/PROPOSED_stop_canopies.dae</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="PROPOSED_stop_benches">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_project_route/meshes/PROPOSED_stop_benches.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1885 0.07475000000000001 0.04875 1</ambient>
+          <diffuse>0.29 0.115 0.075 1</diffuse>
+        </material>
+        <cast_shadows>true</cast_shadows>
+      </visual>
+      <collision name="stop_PROPOSED_stop_benches">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_project_route/meshes/PROPOSED_stop_benches.dae</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="training_west_lawn">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_training_environment/meshes/training_west_lawn.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://listvennichnaya_preview_environment/materials/scripts</uri>
+            <uri>model://listvennichnaya_preview_environment/materials/textures</uri>
+            <name>campus/autumn_lawn</name>
+          </script>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <collision name="training_west_lawn">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_training_environment/meshes/training_west_lawn.dae</uri>
+          </mesh>
+        </geometry>
+      </collision>
+    </link>
+  </model>
+</sdf>

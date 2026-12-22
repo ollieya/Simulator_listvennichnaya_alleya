@@ -1,0 +1,13 @@
+{
+  "source": "listvennichnaya_scene/data; validated 2026-11-01 OSM snapshot",
+  "attribution": "© OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/copyright",
+  "sha256": {
+    "additional_furniture.json": "48c63fa5e6fdc372e29970fa223b19abf39bc9f2300b33ac017be12c9496e4fe",
+    "axis_reference.json": "57881dac69036b180e7d9e324e3c45bbd772db2726727ad37b900654220500bf",
+    "boundary.enu.json": "c34a3028f7dd2220f84f36f6788b6a712216d389c13fbdccef227a77386d1347",
+    "crs.json": "f9b6bf2a5f6754159f5abfec1c8ac2946110d0feb03cc8fb49b6f70dbed3ecc3",
+    "existing.enu.json": "e55dd10ecd3d5922f9112270eddca320138ba5778f1d6adb13d53e5ddac6e4b1",
+    "return_candidates.geojson": "2dc598176652f26792efa9b9c1973188ea1ac74402617d1aa0dcb97284e1b66b",
+    "stops_active.geojson": "d0e4ccb3324dacc95b8154c04cce07539a3f111f7bc8f22b1b8f01bb2af32118"
+  }
+}

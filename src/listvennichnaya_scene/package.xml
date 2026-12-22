@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>listvennichnaya_scene</name>
+  <version>0.1.0</version>
+  <description>Evidence based ENU geographic scaffold of Listvennichnaya Alley; not a driving track.</description>
+  <maintainer email="local@example.com">Simulator project</maintainer>
+  <license>MIT</license>
+  <buildtool_depend>catkin</buildtool_depend>
+  <exec_depend>gazebo_ros</exec_depend>
+  <exec_depend>gazebo_msgs</exec_depend>
+  <exec_depend>rospy</exec_depend>
+  <exec_depend>python3-pil</exec_depend>
+  <export><gazebo_ros gazebo_model_path="${prefix}/models"/></export>
+</package>

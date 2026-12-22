@@ -1,0 +1,1819 @@
+{
+  "accepted_row_trees": 93,
+  "photo_trees": 0,
+  "tree_rows": [
+    {
+      "id": "north_main",
+      "side": 1,
+      "from_S1_m": 10,
+      "to_S1_m": 380,
+      "step_m": 10,
+      "position": "grass_verge",
+      "planes": 2
+    },
+    {
+      "id": "south_main",
+      "side": -1,
+      "from_S1_m": 15,
+      "to_S1_m": 380,
+      "step_m": 10,
+      "position": "grass_verge",
+      "planes": 2
+    },
+    {
+      "id": "north_outer",
+      "side": 1,
+      "from_S1_m": 32,
+      "to_S1_m": 180,
+      "step_m": 14,
+      "position": "behind_sidewalk",
+      "planes": 2
+    },
+    {
+      "id": "south_outer",
+      "side": -1,
+      "from_S1_m": 25,
+      "to_S1_m": 180,
+      "step_m": 14,
+      "position": "behind_sidewalk",
+      "planes": 2
+    }
+  ],
+  "tree_candidates": [
+    {
+      "kind": "tree",
+      "xy": [
+        29.083809630823275,
+        16.929691386895573
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_main",
+        "station_from_S1_m": 10.380196175379647,
+        "nominal_station_from_S1_m": 10,
+        "side": 1,
+        "offset_m": 5.614118167850556,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        38.015193082942574,
+        20.155417700756168
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_main",
+        "station_from_S1_m": 19.87594192210678,
+        "nominal_station_from_S1_m": 20,
+        "side": 1,
+        "offset_m": 5.538399383942099,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        47.018349452753135,
+        23.412714185440272
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_main",
+        "station_from_S1_m": 29.44995673728614,
+        "nominal_station_from_S1_m": 30,
+        "side": 1,
+        "offset_m": 5.467368917787823,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        56.34722000845559,
+        26.78975167837148
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_main",
+        "station_from_S1_m": 39.37099751411303,
+        "nominal_station_from_S1_m": 40,
+        "side": 1,
+        "offset_m": 5.395549851703518,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        66.04924560350835,
+        30.301870749617866
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_main",
+        "station_from_S1_m": 49.68888015291753,
+        "nominal_station_from_S1_m": 50,
+        "side": 1,
+        "offset_m": 5.320858021304309,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        75.99239157519925,
+        33.90680723942459
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_main",
+        "station_from_S1_m": 60.20305037751797,
+        "nominal_station_from_S1_m": 60,
+        "side": 1,
+        "offset_m": 5.266599916074586,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        85.77399027123334,
+        37.39831999061588
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_main",
+        "station_from_S1_m": 70.58911476518223,
+        "nominal_station_from_S1_m": 70,
+        "side": 1,
+        "offset_m": 5.267536548012712,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        95.20554398611203,
+        40.76488522012135
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_main",
+        "station_from_S1_m": 80.60350271979749,
+        "nominal_station_from_S1_m": 80,
+        "side": 1,
+        "offset_m": 5.268439661574208,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        104.2785035684648,
+        44.00345133362095
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_main",
+        "station_from_S1_m": 90.23713678487086,
+        "nominal_station_from_S1_m": 90,
+        "side": 1,
+        "offset_m": 5.269308438139495,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        113.21019366351058,
+        47.19160105278776
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "omitted_conflict_to_review",
+      "layout": {
+        "row": "north_main",
+        "station_from_S1_m": 99.72115967135112,
+        "nominal_station_from_S1_m": 100,
+        "side": 1,
+        "offset_m": 5.270163722528829,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        122.30717578614505,
+        50.4411335749527
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_main",
+        "station_from_S1_m": 109.38110478023633,
+        "nominal_station_from_S1_m": 110,
+        "side": 1,
+        "offset_m": 5.272581461876642,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        131.7716786023491,
+        53.8225447727798
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_main",
+        "station_from_S1_m": 119.43151500951566,
+        "nominal_station_from_S1_m": 120,
+        "side": 1,
+        "offset_m": 5.275658785864537,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        141.57393357884814,
+        57.324625694002854
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_main",
+        "station_from_S1_m": 129.84058620944603,
+        "nominal_station_from_S1_m": 130,
+        "side": 1,
+        "offset_m": 5.278845927858198,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        151.4709005583756,
+        60.86054465551481
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_main",
+        "station_from_S1_m": 140.35023263266686,
+        "nominal_station_from_S1_m": 140,
+        "side": 1,
+        "offset_m": 5.2820638648681975,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        161.15978494949874,
+        64.32212132898827
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_main",
+        "station_from_S1_m": 150.63891495289715,
+        "nominal_station_from_S1_m": 150,
+        "side": 1,
+        "offset_m": 5.2852141451239865,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        170.46658354736218,
+        67.6496291367816
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_main",
+        "station_from_S1_m": 160.52450156962556,
+        "nominal_station_from_S1_m": 160,
+        "side": 1,
+        "offset_m": 5.287795502648379,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        179.4635759990617,
+        70.86614050458667
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_main",
+        "station_from_S1_m": 170.07917664916525,
+        "nominal_station_from_S1_m": 170,
+        "side": 1,
+        "offset_m": 5.2894324451962955,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        188.41353101175744,
+        74.06583553536794
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_main",
+        "station_from_S1_m": 179.5838986528668,
+        "nominal_station_from_S1_m": 180,
+        "side": 1,
+        "offset_m": 5.29106082959707,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        197.61068443385193,
+        77.35390637597712
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_main",
+        "station_from_S1_m": 189.35114177066995,
+        "nominal_station_from_S1_m": 190,
+        "side": 1,
+        "offset_m": 5.2927341900936105,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        207.19331298915796,
+        80.77978828563381
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_main",
+        "station_from_S1_m": 199.5277538713695,
+        "nominal_station_from_S1_m": 200,
+        "side": 1,
+        "offset_m": 5.294477685210149,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        217.05649456993834,
+        84.30597060129337
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_main",
+        "station_from_S1_m": 210.00230920314095,
+        "nominal_station_from_S1_m": 210,
+        "side": 1,
+        "offset_m": 5.296272225071562,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        226.918304294205,
+        87.83166246504969
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_main",
+        "station_from_S1_m": 220.47540764325507,
+        "nominal_station_from_S1_m": 220,
+        "side": 1,
+        "offset_m": 5.298066515332867,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        236.49768279339074,
+        91.25638244837234
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_main",
+        "station_from_S1_m": 230.64856823164243,
+        "nominal_station_from_S1_m": 230,
+        "side": 1,
+        "offset_m": 5.299809419123451,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        245.6917584418332,
+        94.5433529552875
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_main",
+        "station_from_S1_m": 240.412542798608,
+        "nominal_station_from_S1_m": 240,
+        "side": 1,
+        "offset_m": 5.30148221963968,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        254.640749751262,
+        97.7427034528784
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_main",
+        "station_from_S1_m": 249.91624136346172,
+        "nominal_station_from_S1_m": 250,
+        "side": 1,
+        "offset_m": 5.303110428701095,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        263.64056558388495,
+        100.95686288513703
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_main",
+        "station_from_S1_m": 259.4727838105359,
+        "nominal_station_from_S1_m": 260,
+        "side": 1,
+        "offset_m": 5.301582561753276,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        272.9572037962872,
+        104.27288740086247
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_main",
+        "station_from_S1_m": 269.3619504665536,
+        "nominal_station_from_S1_m": 270,
+        "side": 1,
+        "offset_m": 5.289375219938634,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        282.6162186345368,
+        107.75074388669461
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_main",
+        "station_from_S1_m": 279.65366682717183,
+        "nominal_station_from_S1_m": 280,
+        "side": 1,
+        "offset_m": 5.276670964479762,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        292.5007455541102,
+        111.32300171482524
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_main",
+        "station_from_S1_m": 290.16388709557026,
+        "nominal_station_from_S1_m": 290,
+        "side": 1,
+        "offset_m": 5.263696984383528,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        302.28241985240436,
+        114.87558132079702
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_main",
+        "station_from_S1_m": 300.5707099027194,
+        "nominal_station_from_S1_m": 300,
+        "side": 1,
+        "offset_m": 5.267301880562449,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        311.70403705884627,
+        118.31213538313604
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_main",
+        "station_from_S1_m": 310.61746802725463,
+        "nominal_station_from_S1_m": 310,
+        "side": 1,
+        "offset_m": 5.274695393116058,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        320.76854119794194,
+        121.64323132176735
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_main",
+        "station_from_S1_m": 320.27466145666494,
+        "nominal_station_from_S1_m": 320,
+        "side": 1,
+        "offset_m": 5.281802221006997,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        329.67158506182915,
+        124.91130833094269
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_main",
+        "station_from_S1_m": 329.758569141866,
+        "nominal_station_from_S1_m": 330,
+        "side": 1,
+        "offset_m": 5.285323411713501,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        338.8116012917398,
+        128.2305723103805
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "omitted_conflict_to_review",
+      "layout": {
+        "row": "north_main",
+        "station_from_S1_m": 339.39479716511096,
+        "nominal_station_from_S1_m": 340,
+        "side": 1,
+        "offset_m": 5.279281807528947,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        348.27558864372406,
+        131.51605543360623
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_main",
+        "station_from_S1_m": 349.4128516918439,
+        "nominal_station_from_S1_m": 350,
+        "side": 1,
+        "offset_m": 5.273000810441312,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        358.0895241366486,
+        134.9230252693879
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_main",
+        "station_from_S1_m": 359.8013420007775,
+        "nominal_station_from_S1_m": 360,
+        "side": 1,
+        "offset_m": 5.266487562065469,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        368.0218624190306,
+        138.37109938310624
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_main",
+        "station_from_S1_m": 370.31516696589614,
+        "nominal_station_from_S1_m": 370,
+        "side": 1,
+        "offset_m": 5.259895732902471,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        377.7648308675548,
+        141.75834967920053
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_main",
+        "station_from_S1_m": 380.63015099097674,
+        "nominal_station_from_S1_m": 380,
+        "side": 1,
+        "offset_m": 5.258073739213194,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        37.408966055457554,
+        8.604410197880028
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_main",
+        "station_from_S1_m": 15.297141635722852,
+        "nominal_station_from_S1_m": 15,
+        "side": -1,
+        "offset_m": 5.0836471927663895,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        46.31938516009376,
+        11.855364618220069
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_main",
+        "station_from_S1_m": 24.781985750456936,
+        "nominal_station_from_S1_m": 25,
+        "side": -1,
+        "offset_m": 5.128428691050245,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        55.35902075218657,
+        15.153463500133105
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_main",
+        "station_from_S1_m": 34.40437650875368,
+        "nominal_station_from_S1_m": 35,
+        "side": -1,
+        "offset_m": 5.173859598508162,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        64.75168086238675,
+        18.58036290244282
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_main",
+        "station_from_S1_m": 44.402550098767676,
+        "nominal_station_from_S1_m": 45,
+        "side": -1,
+        "offset_m": 5.221064717332138,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        74.49844799921634,
+        22.13645777692682
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_main",
+        "station_from_S1_m": 54.77765881473597,
+        "nominal_station_from_S1_m": 55,
+        "side": -1,
+        "offset_m": 5.270049487934451,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        84.32583805333373,
+        25.698533844960004
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_main",
+        "station_from_S1_m": 65.29304406686147,
+        "nominal_station_from_S1_m": 65,
+        "side": -1,
+        "offset_m": 5.264973877269433,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        94.04827541148843,
+        29.190514832575406
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_main",
+        "station_from_S1_m": 75.62354586344574,
+        "nominal_station_from_S1_m": 75,
+        "side": -1,
+        "offset_m": 5.243712835930148,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        103.40046942936205,
+        32.5495165417007
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_main",
+        "station_from_S1_m": 85.5606484175305,
+        "nominal_station_from_S1_m": 85,
+        "side": -1,
+        "offset_m": 5.2232614433109665,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        112.41976677515656,
+        35.78895267206033
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_main",
+        "station_from_S1_m": 95.14403414708814,
+        "nominal_station_from_S1_m": 95,
+        "side": -1,
+        "offset_m": 5.203538029658998,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        121.35362978966566,
+        38.99854933389819
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_main",
+        "station_from_S1_m": 104.63654777295574,
+        "nominal_station_from_S1_m": 105,
+        "side": -1,
+        "offset_m": 5.183572844831701,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        130.5023908649326,
+        42.28707324870746
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_main",
+        "station_from_S1_m": 114.35836583204313,
+        "nominal_station_from_S1_m": 115,
+        "side": -1,
+        "offset_m": 5.161838618501596,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        140.0321014300649,
+        45.712529530364
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_main",
+        "station_from_S1_m": 124.4849951655429,
+        "nominal_station_from_S1_m": 125,
+        "side": -1,
+        "offset_m": 5.139199390678398,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        149.86757942274764,
+        49.247893972218066
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_main",
+        "station_from_S1_m": 134.9365444826978,
+        "nominal_station_from_S1_m": 135,
+        "side": -1,
+        "offset_m": 5.115833767399019,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        159.74073207203784,
+        52.79680057658099
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_main",
+        "station_from_S1_m": 145.42812830878384,
+        "nominal_station_from_S1_m": 145,
+        "side": -1,
+        "offset_m": 5.092378642436639,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        169.3609856673358,
+        56.25592801079662
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_main",
+        "station_from_S1_m": 155.64960313047777,
+        "nominal_station_from_S1_m": 155,
+        "side": -1,
+        "offset_m": 5.069527376772959,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        178.59367465358852,
+        59.576479902895244
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_main",
+        "station_from_S1_m": 165.46123900617488,
+        "nominal_station_from_S1_m": 165,
+        "side": -1,
+        "offset_m": 5.049223984809112,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        187.55263720003396,
+        62.79826472386719
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_main",
+        "station_from_S1_m": 174.98187611774304,
+        "nominal_station_from_S1_m": 175,
+        "side": -1,
+        "offset_m": 5.029824729959374,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        196.52235964209174,
+        66.02391897371322
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_main",
+        "station_from_S1_m": 184.5139477074611,
+        "nominal_station_from_S1_m": 185,
+        "side": -1,
+        "offset_m": 5.010402176211348,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        205.78064453758506,
+        69.3533448519773
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_main",
+        "station_from_S1_m": 194.35267292910822,
+        "nominal_station_from_S1_m": 195,
+        "side": -1,
+        "offset_m": 4.990354784872446,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        215.42323846858577,
+        72.82097434597716
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_main",
+        "station_from_S1_m": 204.59980111558457,
+        "nominal_station_from_S1_m": 205,
+        "side": -1,
+        "offset_m": 4.969475231452028,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        225.3034248844318,
+        76.37404586044347
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_main",
+        "station_from_S1_m": 215.09941744641037,
+        "nominal_station_from_S1_m": 215,
+        "side": -1,
+        "offset_m": 4.948081208064805,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        235.12438964091862,
+        79.90644853945409
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_main",
+        "station_from_S1_m": 225.53631064746835,
+        "nominal_station_from_S1_m": 225,
+        "side": -1,
+        "offset_m": 4.926223839794364,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        244.62691159851366,
+        83.32446888367981
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_main",
+        "station_from_S1_m": 235.63484188539414,
+        "nominal_station_from_S1_m": 235,
+        "side": -1,
+        "offset_m": 4.904929127928834,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        253.75254638198226,
+        86.60692437108221
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_main",
+        "station_from_S1_m": 245.3328471452613,
+        "nominal_station_from_S1_m": 245,
+        "side": -1,
+        "offset_m": 4.884479002775615,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        262.68057949032556,
+        89.81830330126692
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_main",
+        "station_from_S1_m": 254.8208569220531,
+        "nominal_station_from_S1_m": 255,
+        "side": -1,
+        "offset_m": 4.864471693830001,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        271.71846786479733,
+        93.05813237374382
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_main",
+        "station_from_S1_m": 264.421889261089,
+        "nominal_station_from_S1_m": 265,
+        "side": -1,
+        "offset_m": 4.854637413753788,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        281.1188952985068,
+        96.43710130955677
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_main",
+        "station_from_S1_m": 274.3876555196343,
+        "nominal_station_from_S1_m": 275,
+        "side": -1,
+        "offset_m": 4.8480320160887524,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        290.84801551099673,
+        99.9740788019072
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_main",
+        "station_from_S1_m": 284.739753993413,
+        "nominal_station_from_S1_m": 285,
+        "side": -1,
+        "offset_m": 4.841170554028242,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        300.7335232751144,
+        103.56142880795721
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_main",
+        "station_from_S1_m": 295.2560434078373,
+        "nominal_station_from_S1_m": 295,
+        "side": -1,
+        "offset_m": 4.840291687597961,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        310.4722235473703,
+        107.07977454437923
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_main",
+        "station_from_S1_m": 305.61079332918644,
+        "nominal_station_from_S1_m": 305,
+        "side": -1,
+        "offset_m": 4.8542121816503006,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        319.85486122190576,
+        110.49810159854043
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_main",
+        "station_from_S1_m": 315.5801896669228,
+        "nominal_station_from_S1_m": 315,
+        "side": -1,
+        "offset_m": 4.867614622412172,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        328.8757043503025,
+        113.79186884661658
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_main",
+        "station_from_S1_m": 325.1835404756067,
+        "nominal_station_from_S1_m": 325,
+        "side": -1,
+        "offset_m": 4.880524966827076,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        337.7733526881548,
+        117.08525344973991
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_main",
+        "station_from_S1_m": 334.671094374545,
+        "nominal_station_from_S1_m": 335,
+        "side": -1,
+        "offset_m": 4.851385596286478,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        346.8217708373456,
+        120.33480233611796
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_main",
+        "station_from_S1_m": 344.3661570254343,
+        "nominal_station_from_S1_m": 345,
+        "side": -1,
+        "offset_m": 4.809899565356648,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        356.34213693066533,
+        123.69228364469708
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_main",
+        "station_from_S1_m": 354.4611154348807,
+        "nominal_station_from_S1_m": 355,
+        "side": -1,
+        "offset_m": 4.766702345092042,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        366.18313732176915,
+        127.1628408214883
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_main",
+        "station_from_S1_m": 364.8960597092659,
+        "nominal_station_from_S1_m": 365,
+        "side": -1,
+        "offset_m": 4.722050295228447,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        376.0890401264587,
+        130.64641625493357
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_main",
+        "station_from_S1_m": 375.39658060605706,
+        "nominal_station_from_S1_m": 375,
+        "side": -1,
+        "offset_m": 4.6864262512023895,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        47.05772733292248,
+        29.427092060147096
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_outer",
+        "station_from_S1_m": 31.57495839422921,
+        "nominal_station_from_S1_m": 32,
+        "side": 1,
+        "offset_m": 11.093971782323305,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        60.77827774122782,
+        34.28187689568054
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "omitted_conflict_to_review",
+      "layout": {
+        "row": "north_outer",
+        "station_from_S1_m": 46.12755428560741,
+        "nominal_station_from_S1_m": 46,
+        "side": 1,
+        "offset_m": 10.883277386537271,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        74.15849435080457,
+        39.04600013466239
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_outer",
+        "station_from_S1_m": 60.20305037751797,
+        "nominal_station_from_S1_m": 60,
+        "side": 1,
+        "offset_m": 10.723199832149172,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        86.69911618688784,
+        43.523613111116475
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_outer",
+        "station_from_S1_m": 73.51906360349162,
+        "nominal_station_from_S1_m": 74,
+        "side": 1,
+        "offset_m": 10.72560155099289,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        100.93386780924634,
+        48.60611295952749
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "omitted_obstacle_or_spacing",
+      "layout": {
+        "row": "north_outer",
+        "station_from_S1_m": 88.63395530099744,
+        "nominal_station_from_S1_m": 88,
+        "side": 1,
+        "offset_m": 10.728327721325899,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        112.93468848894523,
+        52.891128575166434
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "omitted_conflict_to_review",
+      "layout": {
+        "row": "north_outer",
+        "station_from_S1_m": 101.37762171558141,
+        "nominal_station_from_S1_m": 102,
+        "side": 1,
+        "offset_m": 10.73062620986346,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        127.12622270817755,
+        57.965893835893894
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_outer",
+        "station_from_S1_m": 116.44921112604995,
+        "nominal_station_from_S1_m": 116,
+        "side": 1,
+        "offset_m": 10.739491275076416,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        139.73554425969868,
+        62.47521794090887
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_outer",
+        "station_from_S1_m": 129.84058620944603,
+        "nominal_station_from_S1_m": 130,
+        "side": 1,
+        "offset_m": 10.747691855716395,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        152.90631002866448,
+        67.1853247710689
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_outer",
+        "station_from_S1_m": 143.82822732297586,
+        "nominal_station_from_S1_m": 144,
+        "side": 1,
+        "offset_m": 10.75625757642844,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        166.67798182135255,
+        72.11213076970932
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_outer",
+        "station_from_S1_m": 158.45836123376438,
+        "nominal_station_from_S1_m": 158,
+        "side": 1,
+        "offset_m": 10.764883047569763,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        178.8390750992992,
+        76.46218855112451
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "north_outer",
+        "station_from_S1_m": 171.3740560594892,
+        "nominal_station_from_S1_m": 172,
+        "side": 1,
+        "offset_m": 10.769308577526596,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        48.16583849977216,
+        6.867750578804335
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_outer",
+        "station_from_S1_m": 24.781985750456936,
+        "nominal_station_from_S1_m": 25,
+        "side": -1,
+        "offset_m": 10.446857382100491,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        62.00855772545453,
+        11.844322122200579
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_outer",
+        "station_from_S1_m": 39.491433304356065,
+        "nominal_station_from_S1_m": 39,
+        "side": -1,
+        "offset_m": 10.585754994422476,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        74.12144540665088,
+        16.199004981819513
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_outer",
+        "station_from_S1_m": 52.36274010239198,
+        "nominal_station_from_S1_m": 53,
+        "side": -1,
+        "offset_m": 10.707295506067117,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        88.34534161539507,
+        21.351150293754163
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_outer",
+        "station_from_S1_m": 67.61763258639476,
+        "nominal_station_from_S1_m": 67,
+        "side": -1,
+        "offset_m": 10.710379357265662,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        100.5191677883629,
+        25.75189736945012
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_outer",
+        "station_from_S1_m": 80.5623527252631,
+        "nominal_station_from_S1_m": 81,
+        "side": -1,
+        "offset_m": 10.65709671225631,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        114.23246966237399,
+        30.709153392556125
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_outer",
+        "station_from_S1_m": 95.14403414708814,
+        "nominal_station_from_S1_m": 95,
+        "side": -1,
+        "offset_m": 10.597076059317997,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        127.438772968728,
+        35.48650454720439
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_outer",
+        "station_from_S1_m": 109.18697504471199,
+        "nominal_station_from_S1_m": 109,
+        "side": -1,
+        "offset_m": 10.536799697664387,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        139.9857869936317,
+        40.02823078199471
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_outer",
+        "station_from_S1_m": 122.53056071555731,
+        "nominal_station_from_S1_m": 123,
+        "side": -1,
+        "offset_m": 10.477137500889535,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        154.18385565298757,
+        45.16760025951034
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_outer",
+        "station_from_S1_m": 137.63002144307595,
+        "nominal_station_from_S1_m": 137,
+        "side": -1,
+        "offset_m": 10.409624388646572,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        166.16608968182305,
+        49.5048893174603
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_outer",
+        "station_from_S1_m": 150.37297095875658,
+        "nominal_station_from_S1_m": 151,
+        "side": -1,
+        "offset_m": 10.352647772296914,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        180.356575761177,
+        54.64275436858931
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_outer",
+        "station_from_S1_m": 165.46123900617488,
+        "nominal_station_from_S1_m": 165,
+        "side": -1,
+        "offset_m": 10.288447969618225,
+        "planes": 2
+      }
+    },
+    {
+      "kind": "tree",
+      "xy": [
+        192.92211843917607,
+        59.19045818588785
+      ],
+      "source": "IMG_6012/6013 rows",
+      "status": "estimated_row_tree",
+      "layout": {
+        "row": "south_outer",
+        "station_from_S1_m": 178.8243040444996,
+        "nominal_station_from_S1_m": 179,
+        "side": -1,
+        "offset_m": 10.23399079386113,
+        "planes": 2
+      }
+    }
+  ],
+  "sampled_parallel_paths": [
+    {
+      "station_from_S1_m": 45,
+      "side": -1,
+      "nominal_width_m": 2.2,
+      "actual_width_m": 2.200098079860749
+    },
+    {
+      "station_from_S1_m": 45,
+      "side": 1,
+      "nominal_width_m": 2.2,
+      "actual_width_m": 2.233620303582301
+    },
+    {
+      "station_from_S1_m": 125,
+      "side": -1,
+      "nominal_width_m": 2.2,
+      "actual_width_m": 2.201013204283237
+    },
+    {
+      "station_from_S1_m": 125,
+      "side": 1,
+      "nominal_width_m": 2.2,
+      "actual_width_m": 2.2005682178337334
+    },
+    {
+      "station_from_S1_m": 240,
+      "side": -1,
+      "nominal_width_m": 2.2,
+      "actual_width_m": 2.2005810587227455
+    },
+    {
+      "station_from_S1_m": 240,
+      "side": 1,
+      "nominal_width_m": 2.2,
+      "actual_width_m": 2.2000001291030964
+    },
+    {
+      "station_from_S1_m": 315,
+      "side": -1,
+      "nominal_width_m": 2.2,
+      "actual_width_m": 2.218377807427601
+    },
+    {
+      "station_from_S1_m": 315,
+      "side": 1,
+      "nominal_width_m": 2.2,
+      "actual_width_m": 4.388823560533454
+    }
+  ],
+  "width_overrides": {
+    "way/52064309": {
+      "value": 2.2,
+      "basis": "filmed corpus3 area; provisional"
+    },
+    "way/623583780": {
+      "value": 2.2,
+      "basis": "corpus12 approaches; provisional"
+    },
+    "way/623583781": {
+      "value": 2.4,
+      "basis": "corpus2 approach; provisional"
+    },
+    "way/221694904": {
+      "value": 2.4,
+      "basis": "filmed cross-approach; provisional"
+    },
+    "way/822306939": {
+      "value": 2.2,
+      "basis": "short filmed approach; provisional"
+    },
+    "way/52064352": {
+      "value": 2.8,
+      "basis": "corpus24/26 junction; provisional"
+    },
+    "way/52064354": {
+      "value": 2.8,
+      "basis": "corpus24 approach; provisional"
+    },
+    "way/623583782": {
+      "value": 2.8,
+      "basis": "corpus26 approach; provisional"
+    },
+    "way/839891725": {
+      "value": 2.6,
+      "basis": "filmed east approach; provisional"
+    },
+    "way/839891726": {
+      "value": 2.6,
+      "basis": "corpus26 forecourt path; provisional"
+    },
+    "way/722290181": {
+      "value": 4.0,
+      "basis": "broad lateral asphalt approach visible in IMG_6012 00:18; provisional, not a vehicle-access permission",
+      "station_range_from_S1_m": [
+        80,
+        120
+      ],
+      "corridor_radius_m": 25
+    },
+    "way/623581824": {
+      "value": 2.2,
+      "basis": "Mapped parallel footway width estimate1.8–2.6m, centreline preserved"
+    },
+    "way/623581820": {
+      "value": 2.2,
+      "basis": "Mapped parallel footway width estimate1.8–2.6m, centreline preserved"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1">
+  <asset>
+    <created>2026-11-02T00:00:00Z</created>
+    <modified>2026-11-02T00:00:00Z</modified>
+    <unit name="meter" meter="1" />
+    <up_axis>Z_UP</up_axis>
+  </asset>
+  <library_geometries>
+    <geometry id="geo">
+      <mesh>
+        <source id="pos">
+          <float_array id="pos-arr" count="12">319.7703360 150.1373379 0.6400000 337.1952391 156.4181696 0.6400000 337.1952391 156.4181696 3.2400000 319.7703360 150.1373379 3.2400000</float_array>
+          <technique_common>
+            <accessor source="#pos-arr" count="4" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="norm">
+          <float_array id="norm-arr" count="12">0.3390954 -0.9407520 0.0000000 0.3390954 -0.9407520 0.0000000 0.3390954 -0.9407520 0.0000000 0.3390954 -0.9407520 0.0000000</float_array>
+          <technique_common>
+            <accessor source="#norm-arr" count="4" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="vertices">
+          <input semantic="POSITION" source="#pos" />
+        </vertices>
+        <triangles count="2">
+          <input semantic="VERTEX" source="#vertices" offset="0" />
+          <input semantic="NORMAL" source="#norm" offset="1" />
+          <p>0 0 1 1 2 2 0 0 2 2 3 3</p>
+        </triangles>
+      </mesh>
+    </geometry>
+  </library_geometries>
+  <library_visual_scenes>
+    <visual_scene id="Scene">
+      <node id="mesh">
+        <instance_geometry url="#geo" />
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <scene>
+    <instance_visual_scene url="#Scene" />
+  </scene>
+</COLLADA>

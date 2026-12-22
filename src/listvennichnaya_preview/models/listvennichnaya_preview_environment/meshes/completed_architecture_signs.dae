@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='utf-8'?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1">
+  <asset>
+    <created>2026-11-02T00:00:00Z</created>
+    <modified>2026-11-02T00:00:00Z</modified>
+    <unit name="meter" meter="1" />
+    <up_axis>Z_UP</up_axis>
+  </asset>
+  <library_images>
+    <image id="facade-image">
+      <init_from>../materials/textures/architecture_signs.png</init_from>
+    </image>
+  </library_images>
+  <library_effects>
+    <effect id="facade-effect">
+      <profile_COMMON>
+        <newparam sid="facade-surface">
+          <surface type="2D">
+            <init_from>facade-image</init_from>
+          </surface>
+        </newparam>
+        <newparam sid="facade-sampler">
+          <sampler2D>
+            <source>facade-surface</source>
+            <wrap_s>WRAP</wrap_s>
+            <wrap_t>CLAMP</wrap_t>
+          </sampler2D>
+        </newparam>
+        <technique sid="common">
+          <lambert>
+            <ambient>
+              <color>0.65 0.65 0.65 1</color>
+            </ambient>
+            <diffuse>
+              <texture texture="facade-sampler" texcoord="UVMap" />
+            </diffuse>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+  </library_effects>
+  <library_materials>
+    <material id="facade-material">
+      <instance_effect url="#facade-effect" />
+    </material>
+  </library_materials>
+  <library_geometries>
+    <geometry id="geo">
+      <mesh>
+        <source id="pos">
+          <float_array id="pos-arr" count="48">109.2978970 83.8078344 2.8500000 109.9747608 84.0533041 2.8500000 109.9747608 84.0533041 3.1500000 109.2978970 83.8078344 3.1500000 106.8808297 22.3479782 2.9500000 106.2078518 22.0920470 2.9500000 106.2078518 22.0920470 3.2500000 106.8808297 22.3479782 3.2500000 353.8538504 104.0645265 4.0300000 353.1789826 103.8136215 4.0300000 353.1789826 103.8136215 4.3300000 353.8538504 104.0645265 4.3300000 324.7947124 149.5146376 3.7000000 325.4720295 149.7588539 3.7000000 325.4720295 149.7588539 4.0000000 324.7947124 149.5146376 4.0000000</float_array>
+          <technique_common>
+            <accessor source="#pos-arr" count="16" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="norm">
+          <float_array id="norm-arr" count="48">0.3409302 -0.9400886 0.0000000 0.3409302 -0.9400886 0.0000000 0.3409302 -0.9400886 0.0000000 0.3409302 -0.9400886 0.0000000 -0.3554601 0.9346915 0.0000000 -0.3554601 0.9346915 0.0000000 -0.3554601 0.9346915 0.0000000 -0.3554601 0.9346915 0.0000000 -0.3484792 0.9373165 0.0000000 -0.3484792 0.9373165 0.0000000 -0.3484792 0.9373165 0.0000000 -0.3484792 0.9373165 0.0000000 0.3391893 -0.9407182 0.0000000 0.3391893 -0.9407182 0.0000000 0.3391893 -0.9407182 0.0000000 0.3391893 -0.9407182 0.0000000</float_array>
+          <technique_common>
+            <accessor source="#norm-arr" count="16" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="uv">
+          <float_array id="uv-arr" count="32">0.0000000 0.7500000 0.2500000 0.7500000 0.2500000 1.0000000 0.0000000 1.0000000 0.2500000 0.7500000 0.5000000 0.7500000 0.5000000 1.0000000 0.2500000 1.0000000 0.5000000 0.7500000 0.7500000 0.7500000 0.7500000 1.0000000 0.5000000 1.0000000 0.7500000 0.7500000 1.0000000 0.7500000 1.0000000 1.0000000 0.7500000 1.0000000</float_array>
+          <technique_common>
+            <accessor source="#uv-arr" count="16" stride="2">
+              <param name="S" type="float" />
+              <param name="T" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="vertices">
+          <input semantic="POSITION" source="#pos" />
+        </vertices>
+        <triangles count="8" material="facade">
+          <input semantic="VERTEX" source="#vertices" offset="0" />
+          <input semantic="NORMAL" source="#norm" offset="1" />
+          <input semantic="TEXCOORD" source="#uv" offset="2" set="0" />
+          <p>0 0 0 1 1 1 2 2 2 0 0 0 2 2 2 3 3 3 4 4 4 5 5 5 6 6 6 4 4 4 6 6 6 7 7 7 8 8 8 9 9 9 10 10 10 8 8 8 10 10 10 11 11 11 12 12 12 13 13 13 14 14 14 12 12 12 14 14 14 15 15 15</p>
+        </triangles>
+      </mesh>
+    </geometry>
+  </library_geometries>
+  <library_visual_scenes>
+    <visual_scene id="Scene">
+      <node id="mesh">
+        <instance_geometry url="#geo">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="facade" target="#facade-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0" />
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <scene>
+    <instance_visual_scene url="#Scene" />
+  </scene>
+</COLLADA>

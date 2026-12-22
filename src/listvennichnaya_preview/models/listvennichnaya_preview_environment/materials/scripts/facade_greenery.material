@@ -1,0 +1,24 @@
+material campus/facade_spruce
+{
+  technique
+  {
+    pass
+    {
+      ambient 0.8 0.8 0.8 1
+      diffuse 1 1 1 1
+      specular 0 0 0 1 0
+      cull_hardware none
+      cull_software none
+      alpha_rejection greater 96
+      depth_write on
+      scene_blend one zero
+      alpha_to_coverage on
+      texture_unit
+      {
+        texture facade_spruce.png
+        filtering anisotropic
+        max_anisotropy 4
+      }
+    }
+  }
+}

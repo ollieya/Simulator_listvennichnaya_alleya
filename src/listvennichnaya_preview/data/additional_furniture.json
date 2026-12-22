@@ -1,0 +1,170 @@
+[
+  {
+    "id": "node/825860614",
+    "xy": [
+      810.9466178142854,
+      189.32949731969654
+    ],
+    "tags": {
+      "amenity": "waste_basket"
+    },
+    "version": "1",
+    "timestamp": "2010-07-20T10:17:06Z",
+    "source": "raw/corridor_context.osm; additional existing object subset, no refetch"
+  },
+  {
+    "id": "node/3713408869",
+    "xy": [
+      222.56881836643387,
+      416.7135525545409
+    ],
+    "tags": {
+      "description": "Груша (родит. линия с. Кафедральная)",
+      "genus": "Pyrus",
+      "genus:ru": "Груша",
+      "natural": "tree",
+      "produce": "pear",
+      "species": "Communis"
+    },
+    "version": "4",
+    "timestamp": "2022-10-30T07:55:03Z",
+    "source": "raw/corridor_context.osm; additional existing object subset, no refetch"
+  },
+  {
+    "id": "node/4516565447",
+    "xy": [
+      1293.0554878786456,
+      615.2062186465972
+    ],
+    "tags": {
+      "natural": "tree"
+    },
+    "version": "1",
+    "timestamp": "2016-11-23T07:22:15Z",
+    "source": "raw/corridor_context.osm; additional existing object subset, no refetch"
+  },
+  {
+    "id": "node/4516565448",
+    "xy": [
+      1299.1051215424386,
+      602.7937384178103
+    ],
+    "tags": {
+      "natural": "tree"
+    },
+    "version": "1",
+    "timestamp": "2016-11-23T07:22:15Z",
+    "source": "raw/corridor_context.osm; additional existing object subset, no refetch"
+  },
+  {
+    "id": "node/4589601722",
+    "xy": [
+      -152.7824923920577,
+      -78.61363046157834
+    ],
+    "tags": {
+      "natural": "tree"
+    },
+    "version": "1",
+    "timestamp": "2017-01-04T18:55:34Z",
+    "source": "raw/corridor_context.osm; additional existing object subset, no refetch"
+  },
+  {
+    "id": "node/4589601723",
+    "xy": [
+      -159.75604761742744,
+      -58.90641418318238
+    ],
+    "tags": {
+      "natural": "tree"
+    },
+    "version": "1",
+    "timestamp": "2017-01-04T18:55:34Z",
+    "source": "raw/corridor_context.osm; additional existing object subset, no refetch"
+  },
+  {
+    "id": "node/8361963710",
+    "xy": [
+      359.99129256088906,
+      321.98454432836866
+    ],
+    "tags": {
+      "genus": "Castanea",
+      "natural": "tree",
+      "ref": "3",
+      "start_date": "2018-06-05",
+      "wood:age": "sapling"
+    },
+    "version": "2",
+    "timestamp": "2024-05-25T21:18:47Z",
+    "source": "raw/corridor_context.osm; additional existing object subset, no refetch"
+  },
+  {
+    "id": "node/8361963711",
+    "xy": [
+      362.34791576818,
+      313.0108292325246
+    ],
+    "tags": {
+      "genus": "Castanea",
+      "natural": "tree",
+      "ref": "2",
+      "start_date": "2018-06-05",
+      "wood:age": "sapling"
+    },
+    "version": "2",
+    "timestamp": "2024-05-25T21:18:47Z",
+    "source": "raw/corridor_context.osm; additional existing object subset, no refetch"
+  },
+  {
+    "id": "node/8361963713",
+    "xy": [
+      364.69828213630643,
+      304.04824889275966
+    ],
+    "tags": {
+      "genus": "Castanea",
+      "natural": "tree",
+      "ref": "1",
+      "start_date": "2018-06-05",
+      "wood:age": "sapling"
+    },
+    "version": "2",
+    "timestamp": "2024-05-25T21:18:47Z",
+    "source": "raw/corridor_context.osm; additional existing object subset, no refetch"
+  },
+  {
+    "id": "node/10792260541",
+    "xy": [
+      -50.94342134331522,
+      -11.668006800801926
+    ],
+    "tags": {
+      "genus": "Populus",
+      "leaf_type": "broadleaved",
+      "name": "Тополь Разумовский",
+      "natural": "tree",
+      "start_date": "1902"
+    },
+    "version": "28",
+    "timestamp": "2026-09-27T15:02:49Z",
+    "source": "raw/corridor_context.osm; additional existing object subset, no refetch"
+  },
+  {
+    "id": "node/14222511307",
+    "xy": [
+      -47.19642164389106,
+      -23.636969569873006
+    ],
+    "tags": {
+      "genus": "Populus",
+      "leaf_type": "broadleaved",
+      "name": "Тополь Петровский",
+      "natural": "tree",
+      "start_date": "1902"
+    },
+    "version": "1",
+    "timestamp": "2026-09-27T15:02:49Z",
+    "source": "raw/corridor_context.osm; additional existing object subset, no refetch"
+  }
+]

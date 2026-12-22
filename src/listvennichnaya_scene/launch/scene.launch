@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<launch>
+  <!-- overview | teaching | returns | dormitories; diagnostic scaffold, no vehicle. -->
+  <arg name="view" default="overview"/>
+  <arg name="gui" default="true"/>
+  <arg name="paused" default="true"/>
+  <arg name="diagnostics" default="true"/>
+  <arg name="evidence" default="false"/>
+  <env name="GAZEBO_IP" value="$(optenv GAZEBO_IP 127.0.0.1)"/>
+  <env name="GAZEBO_MODEL_DATABASE_URI" value=""/>
+  <env name="GAZEBO_MODEL_PATH" value="$(find listvennichnaya_scene)/models:$(optenv GAZEBO_MODEL_PATH)"/>
+  <include file="$(find gazebo_ros)/launch/empty_world.launch">
+    <arg name="world_name" value="$(eval find('listvennichnaya_scene') + '/worlds/listvennichnaya_' + {'overview':'overview','teaching':'teaching','returns':'returns','dormitories':'dormitories'}[arg('view')] + '_d' + ('1' if arg('diagnostics') else '0') + '_e' + ('1' if arg('evidence') else '0') + '.world')"/>
+    <arg name="gui" value="$(arg gui)"/>
+    <arg name="paused" value="$(arg paused)"/>
+    <arg name="use_sim_time" value="true"/>
+    <arg name="server_required" value="true"/>
+  </include>
+  <!-- Restore the requested preset even when Gazebo remembers a prior GUI pose. -->
+  <node if="$(arg gui)" pkg="listvennichnaya_scene" type="scene_camera.py"
+        name="listvennichnaya_camera" args="$(arg view) --wait" output="screen"/>
+</launch>

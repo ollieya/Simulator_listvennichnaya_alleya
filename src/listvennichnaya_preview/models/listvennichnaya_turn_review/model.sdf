@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.6">
+  <model name="listvennichnaya_turn_review">
+    <static>true</static>
+    <link name="diagnostic_only">
+      <visual name="CONDITIONAL_existing_court_loop">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_turn_review/meshes/CONDITIONAL_existing_court_loop.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.98 0.65 0.13 0.94</ambient>
+          <diffuse>0.98 0.65 0.13 0.94</diffuse>
+        </material>
+        <transparency>0.06000000000000005</transparency>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="HYPOTHETICAL_vehicle_envelope">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_turn_review/meshes/HYPOTHETICAL_vehicle_envelope.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1 0.65 0.85 0.25</ambient>
+          <diffuse>0.1 0.65 0.85 0.25</diffuse>
+        </material>
+        <transparency>0.75</transparency>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="OUTSIDE_assumed_5m_4m_corridor_NOT_SURVEY">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_turn_review/meshes/OUTSIDE_assumed_5m_4m_corridor_NOT_SURVEY.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.9 0.12 0.1 0.65</ambient>
+          <diffuse>0.9 0.12 0.1 0.65</diffuse>
+        </material>
+        <transparency>0.35</transparency>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="REJECTED_single_U_illustration">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_turn_review/meshes/REJECTED_single_U_illustration.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.95 0.12 0.12 0.9</ambient>
+          <diffuse>0.95 0.12 0.12 0.9</diffuse>
+        </material>
+        <transparency>0.09999999999999998</transparency>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="REJECTED_single_U_envelope">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_turn_review/meshes/REJECTED_single_U_envelope.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.95 0.2 0.16 0.18</ambient>
+          <diffuse>0.95 0.2 0.16 0.18</diffuse>
+        </material>
+        <transparency>0.8200000000000001</transparency>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="MAPPED_barriers_unknown_actual_clearance">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_turn_review/meshes/MAPPED_barriers_unknown_actual_clearance.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.9 0.1 0.3 0.95</ambient>
+          <diffuse>0.9 0.1 0.3 0.95</diffuse>
+        </material>
+        <transparency>0.050000000000000044</transparency>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+    </link>
+  </model>
+</sdf>

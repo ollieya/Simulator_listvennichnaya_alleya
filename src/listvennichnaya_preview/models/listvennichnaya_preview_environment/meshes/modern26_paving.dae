@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='utf-8'?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1">
+  <asset>
+    <created>2026-11-02T00:00:00Z</created>
+    <modified>2026-11-02T00:00:00Z</modified>
+    <unit name="meter" meter="1" />
+    <up_axis>Z_UP</up_axis>
+  </asset>
+  <library_images>
+    <image id="facade-image">
+      <init_from>../materials/textures/modern26_pavers.png</init_from>
+    </image>
+  </library_images>
+  <library_effects>
+    <effect id="facade-effect">
+      <profile_COMMON>
+        <newparam sid="facade-surface">
+          <surface type="2D">
+            <init_from>facade-image</init_from>
+          </surface>
+        </newparam>
+        <newparam sid="facade-sampler">
+          <sampler2D>
+            <source>facade-surface</source>
+            <wrap_s>WRAP</wrap_s>
+            <wrap_t>WRAP</wrap_t>
+          </sampler2D>
+        </newparam>
+        <technique sid="common">
+          <lambert>
+            <ambient>
+              <color>0.65 0.65 0.65 1</color>
+            </ambient>
+            <diffuse>
+              <texture texture="facade-sampler" texcoord="UVMap" />
+            </diffuse>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+  </library_effects>
+  <library_materials>
+    <material id="facade-material">
+      <instance_effect url="#facade-effect" />
+    </material>
+  </library_materials>
+  <library_geometries>
+    <geometry id="geo">
+      <mesh>
+        <source id="pos">
+          <float_array id="pos-arr" count="90">324.0000000 140.0000000 0.1250000 322.7865666 140.0000000 0.1250000 322.9867988 139.4444961 0.1250000 324.0000000 139.8097059 0.1250000 324.0000000 144.0000000 0.1250000 321.3447608 144.0000000 0.1250000 320.5453118 146.2179104 0.1250000 324.0000000 147.4631578 0.1250000 324.5279326 140.0000000 0.1250000 328.0000000 144.0000000 0.1250000 328.0000000 141.2515117 0.1250000 328.0000000 148.0000000 0.1250000 325.4893607 148.0000000 0.1250000 328.0000000 148.9049636 0.1250000 332.0000000 144.0000000 0.1250000 332.0000000 142.6933176 0.1250000 332.0000000 148.0000000 0.1250000 332.0000000 150.3467694 0.1250000 335.6251273 144.0000000 0.1250000 336.0000000 148.0000000 0.1250000 336.0000000 144.1351234 0.1250000 336.0000000 151.7885752 0.1250000 340.0000000 148.0000000 0.1250000 340.0000000 145.5769292 0.1250000 340.0000000 150.4063385 0.1250000 339.4255624 152.0000000 0.1250000 336.5865554 152.0000000 0.1250000 339.0991172 152.9056565 0.1250000 340.8673682 148.0000000 0.1250000 341.5406042 146.1322423 0.1250000</float_array>
+          <technique_common>
+            <accessor source="#pos-arr" count="30" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="norm">
+          <float_array id="norm-arr" count="90">0.0000000 0.0000000 1.0000000 0.0000000 0.0000000 1.0000000 0.0000000 0.0000000 1.0000000 0.0000000 0.0000000 1.0000000 0.0000000 0.0000000 1.0000000 0.0000000 0.0000000 1.0000000 0.0000000 0.0000000 1.0000000 0.0000000 -0.0000000 1.0000000 -0.0000000 0.0000000 1.0000000 0.0000000 0.0000000 1.0000000 0.0000000 0.0000000 1.0000000 -0.0000000 0.0000000 1.0000000 0.0000000 0.0000000 1.0000000 0.0000000 -0.0000000 1.0000000 0.0000000 0.0000000 1.0000000 0.0000000 0.0000000 1.0000000 0.0000000 0.0000000 1.0000000 0.0000000 -0.0000000 1.0000000 -0.0000000 0.0000000 1.0000000 0.0000000 0.0000000 1.0000000 0.0000000 0.0000000 1.0000000 0.0000000 -0.0000000 1.0000000 0.0000000 0.0000000 1.0000000 0.0000000 0.0000000 1.0000000 0.0000000 0.0000000 1.0000000 -0.0000000 0.0000000 1.0000000 0.0000000 0.0000000 1.0000000 0.0000000 0.0000000 1.0000000 0.0000000 0.0000000 1.0000000 0.0000000 0.0000000 1.0000000</float_array>
+          <technique_common>
+            <accessor source="#norm-arr" count="30" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="uv">
+          <float_array id="uv-arr" count="60">0.3384624 5.5131128 -0.3750000 5.2559442 -0.3750000 5.6250000 0.2981325 5.6250000 1.1862010 3.1612328 -0.3750000 2.5984957 -0.3750000 1.1250000 1.9201641 1.1250000 0.6488710 5.6250000 3.5380809 4.0089714 2.9555811 5.6250000 4.3858195 1.6570914 2.9096389 1.1250000 4.5776126 1.1250000 5.8899609 4.8567099 5.6130296 5.6250000 6.7376994 2.5048300 7.2350612 1.1250000 8.0214270 5.6250000 9.0895794 3.3525685 8.2704782 5.6250000 9.8925097 1.1250000 11.4414594 4.2003071 10.9279267 5.6250000 11.9514458 2.7854523 11.9514458 1.7266839 10.2821950 1.1250000 11.9514458 1.1250000 11.9514458 4.3841325 11.9514458 5.6250000</float_array>
+          <technique_common>
+            <accessor source="#uv-arr" count="30" stride="2">
+              <param name="S" type="float" />
+              <param name="T" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="vertices">
+          <input semantic="POSITION" source="#pos" />
+        </vertices>
+        <triangles count="36" material="facade">
+          <input semantic="VERTEX" source="#vertices" offset="0" />
+          <input semantic="NORMAL" source="#norm" offset="1" />
+          <input semantic="TEXCOORD" source="#uv" offset="2" set="0" />
+          <p>0 0 0 1 1 1 2 2 2 2 2 2 3 3 3 0 0 0 4 4 4 5 5 5 1 1 1 1 1 1 0 0 0 4 4 4 6 6 6 5 5 5 4 4 4 4 4 4 7 7 7 6 6 6 0 0 0 3 3 3 8 8 8 9 9 9 4 4 4 0 0 0 9 9 9 0 0 0 8 8 8 8 8 8 10 10 10 9 9 9 7 7 7 4 4 4 9 9 9 7 7 7 9 9 9 11 11 11 11 11 11 12 12 12 7 7 7 11 11 11 13 13 13 12 12 12 14 14 14 9 9 9 10 10 10 10 10 10 15 15 15 14 14 14 16 16 16 11 11 11 9 9 9 9 9 9 14 14 14 16 16 16 13 13 13 11 11 11 16 16 16 16 16 16 17 17 17 13 13 13 14 14 14 15 15 15 18 18 18 19 19 19 16 16 16 14 14 14 19 19 19 14 14 14 18 18 18 18 18 18 20 20 20 19 19 19 17 17 17 16 16 16 19 19 19 19 19 19 21 21 21 17 17 17 22 22 22 19 19 19 20 20 20 20 20 20 23 23 23 22 22 22 21 21 21 19 19 19 22 22 22 21 21 21 22 22 22 24 24 24 21 21 21 24 24 24 25 25 25 25 25 25 26 26 26 21 21 21 25 25 25 27 27 27 26 26 26 28 28 28 22 22 22 23 23 23 23 23 23 29 29 29 28 28 28 22 22 22 28 28 28 24 24 24</p>
+        </triangles>
+      </mesh>
+    </geometry>
+  </library_geometries>
+  <library_visual_scenes>
+    <visual_scene id="Scene">
+      <node id="mesh">
+        <instance_geometry url="#geo">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="facade" target="#facade-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0" />
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <scene>
+    <instance_visual_scene url="#Scene" />
+  </scene>
+</COLLADA>

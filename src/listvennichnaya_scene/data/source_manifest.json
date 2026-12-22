@@ -1,0 +1,19 @@
+{
+  "created": "2026-11-02",
+  "scope": "Only IMG_6012.MOV and IMG_6013.MOV; IMG_6014-6016 intentionally excluded by user",
+  "source_geodata": "Previously validated 2026-11-01 snapshot; no refetch or reconversion",
+  "attribution": "© OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/copyright",
+  "sha256": {
+    "boundary.enu.json": "c34a3028f7dd2220f84f36f6788b6a712216d389c13fbdccef227a77386d1347",
+    "crs.json": "f9b6bf2a5f6754159f5abfec1c8ac2946110d0feb03cc8fb49b6f70dbed3ecc3",
+    "existing.enu.json": "e55dd10ecd3d5922f9112270eddca320138ba5778f1d6adb13d53e5ddac6e4b1",
+    "frames/V01.jpg": "949cce81363a4d43cbc933c95ca26d9df67fae4891f3e2a25b4b723ab4b518e5",
+    "frames/V05.jpg": "e24ee6b715aba36aa8db8389fceb1dd3069ec55b6c31f356ea1b5b7e69418992",
+    "frames/V06.jpg": "8efcaedec42e3d5aff081db52f8718b7398489b1608f4397952aa7f3e804222c",
+    "frames/V09.jpg": "b81aad98e1b283a17c7214c0be4b1cfdc871acaa7fe227bc25cbcd9e310e6910",
+    "frames/V10.jpg": "f589430fc8e96676af0ed1eea4f71fa1f6f96a160328eabb76ad2dbbd5cbd496",
+    "return_candidates.geojson": "2dc598176652f26792efa9b9c1973188ea1ac74402617d1aa0dcb97284e1b66b",
+    "stops_active.geojson": "d0e4ccb3324dacc95b8154c04cce07539a3f111f7bc8f22b1b8f01bb2af32118",
+    "video_alignment.json": "b0f27419217bb37b1fa2833fa681d8b1d04c34c880c2cd98881b22c95a4b9a24"
+  }
+}

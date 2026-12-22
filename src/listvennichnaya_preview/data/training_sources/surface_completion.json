@@ -1,0 +1,73 @@
+{
+  "removed_straight_paving_m2": 452.9717535933168,
+  "cut_rectangle": [
+    [
+      47.956825587944515,
+      22.462031685060104
+    ],
+    [
+      -136.65182699173266,
+      -54.94530254572225
+    ]
+  ],
+  "files": [
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/road.dae",
+      "clipped_triangles": 183,
+      "sha256": "7bfeea92a52dbafb8b6926badf63be75b1dde3f50560a8d372bb04423d5b77cf"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/road_visual.dae",
+      "clipped_triangles": 183,
+      "sha256": "3395fc3294965f9a07e256ec830cc1245adf156217fb10c761e491ae453d1823"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/speed_bumps.dae",
+      "clipped_triangles": 0,
+      "sha256": "1bb01ccbe37214ef453bcda240070eba671fa40335a340cc086c0a8a699d7de8"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/speed_bumps_visual.dae",
+      "clipped_triangles": 0,
+      "sha256": "3cd69cac9fe765e7522a5c63e15a29f45d1206b7f2f9cac621101ca05f9d6604"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/curbs.dae",
+      "clipped_triangles": 51,
+      "sha256": "30d76bbedc567f534443920f901d477dded0779294bf4ff616a381118e7df4eb"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/curbs_visual.dae",
+      "clipped_triangles": 51,
+      "sha256": "7053cce26250aba78c27dd00d263a3b40ca92080e532ce62a0c9723213ad7b62"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/ramp.dae",
+      "clipped_triangles": 52,
+      "sha256": "dce34bcec0c9e1b72aff5b06f80069f1e273d0a9ffe784e2b7c255a2004dfd70"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/ramp_visual.dae",
+      "clipped_triangles": 52,
+      "sha256": "d413582255417335154c991e7a2963ba6b6256a6c716c34ff92522ec9a81c139"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/walkways.dae",
+      "clipped_triangles": 139,
+      "sha256": "5b0d5ecf87e15afc32ea2c85c66897140c2c4f4032e03929d508ca3ef8b06443"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/walkways_visual.dae",
+      "clipped_triangles": 139,
+      "sha256": "3aee318630c25889dc147c00dae998c80b7df9faefe4dd85a68939b7b5b85442"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/training_west_lawn.dae",
+      "sha256": "a76fa82368cfef09e152893fccd40d7770bbcc8e5cb70472de541fe6c4a05c24"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/model.sdf",
+      "sha256": "4ecc308a5dc380f5f19c5592ce8b89cdf28e9cc7077f624419fb6e05bf09e18c"
+    }
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "status": "Mapped woodland boundaries; estimated interior planting, not surveyed trees",
+  "sources_reviewed": [
+    "outputs/visual_plan/yandex_S4_verges_2012.jpg",
+    "campus_geodata/evidence/media/IMG_6013/frame_210.000s.jpg"
+  ],
+  "limitations": "2012 summer panorama supports mature branching form but not current autumn density; video210 shows open late-autumn branching near buildings, pond identification unconfirmed. Neither supplies surveyed woodland interior coordinates.",
+  "groups": [
+    {
+      "source": "relation/1906469",
+      "seed": 1906469,
+      "area_per_tree_m2": 115,
+      "minimum_spacing_m": 6.8,
+      "confidence": "boundary=mapped; interior_positions=low; density=low",
+      "enabled": true
+    },
+    {
+      "source": "way/839537533",
+      "seed": 839537533,
+      "area_per_tree_m2": 115,
+      "minimum_spacing_m": 6.8,
+      "confidence": "boundary=mapped; interior_positions=low; density=low",
+      "enabled": true
+    },
+    {
+      "source": "way/839537559",
+      "seed": 839537559,
+      "area_per_tree_m2": 115,
+      "minimum_spacing_m": 6.8,
+      "confidence": "boundary=mapped; interior_positions=low; density=low",
+      "enabled": true
+    },
+    {
+      "source": "way/839537561",
+      "seed": 839537561,
+      "area_per_tree_m2": 115,
+      "minimum_spacing_m": 6.8,
+      "confidence": "boundary=mapped; interior_positions=low; density=low",
+      "enabled": true
+    },
+    {
+      "source": "way/839537562",
+      "seed": 839537562,
+      "area_per_tree_m2": 115,
+      "minimum_spacing_m": 6.8,
+      "confidence": "boundary=mapped; interior_positions=low; density=low",
+      "enabled": true
+    },
+    {
+      "source": "way/839537563",
+      "seed": 839537563,
+      "area_per_tree_m2": 115,
+      "minimum_spacing_m": 6.8,
+      "confidence": "boundary=mapped; interior_positions=low; density=low",
+      "enabled": true
+    },
+    {
+      "source": "way/839537564",
+      "seed": 839537564,
+      "area_per_tree_m2": 115,
+      "minimum_spacing_m": 6.8,
+      "confidence": "boundary=mapped; interior_positions=low; density=low",
+      "enabled": true
+    },
+    {
+      "source": "way/839537565",
+      "seed": 839537565,
+      "area_per_tree_m2": 115,
+      "minimum_spacing_m": 6.8,
+      "confidence": "boundary=mapped; interior_positions=low; density=low",
+      "enabled": true
+    },
+    {
+      "source": "way/839537566",
+      "seed": 839537566,
+      "area_per_tree_m2": 115,
+      "minimum_spacing_m": 6.8,
+      "confidence": "boundary=mapped; interior_positions=low; density=low",
+      "enabled": true
+    },
+    {
+      "source": "way/839537567",
+      "seed": 839537567,
+      "area_per_tree_m2": 115,
+      "minimum_spacing_m": 6.8,
+      "confidence": "boundary=mapped; interior_positions=low; density=low",
+      "enabled": true
+    },
+    {
+      "source": "way/839537569",
+      "seed": 839537569,
+      "area_per_tree_m2": 115,
+      "minimum_spacing_m": 6.8,
+      "confidence": "boundary=mapped; interior_positions=low; density=low",
+      "enabled": true
+    },
+    {
+      "source": "way/839537584",
+      "seed": 839537584,
+      "area_per_tree_m2": 115,
+      "minimum_spacing_m": 6.8,
+      "confidence": "boundary=mapped; interior_positions=low; density=low",
+      "enabled": true
+    },
+    {
+      "source": "way/839537585",
+      "seed": 839537585,
+      "area_per_tree_m2": 115,
+      "minimum_spacing_m": 6.8,
+      "confidence": "boundary=mapped; interior_positions=low; density=low",
+      "enabled": true
+    },
+    {
+      "source": "way/839537586",
+      "seed": 839537586,
+      "area_per_tree_m2": 115,
+      "minimum_spacing_m": 6.8,
+      "confidence": "boundary=mapped; interior_positions=low; density=low",
+      "enabled": true
+    },
+    {
+      "source": "way/839537587",
+      "seed": 839537587,
+      "area_per_tree_m2": 115,
+      "minimum_spacing_m": 6.8,
+      "confidence": "boundary=mapped; interior_positions=low; density=low",
+      "enabled": true
+    },
+    {
+      "source": "way/839537588",
+      "seed": 839537588,
+      "area_per_tree_m2": 115,
+      "minimum_spacing_m": 6.8,
+      "confidence": "boundary=mapped; interior_positions=low; density=low",
+      "enabled": true
+    },
+    {
+      "source": "way/839537589",
+      "seed": 839537589,
+      "area_per_tree_m2": 115,
+      "minimum_spacing_m": 6.8,
+      "confidence": "boundary=mapped; interior_positions=low; density=low",
+      "enabled": true
+    },
+    {
+      "source": "way/839537590",
+      "seed": 839537590,
+      "area_per_tree_m2": 115,
+      "minimum_spacing_m": 6.8,
+      "confidence": "boundary=mapped; interior_positions=low; density=low",
+      "enabled": true
+    },
+    {
+      "source": "way/839537591",
+      "seed": 839537591,
+      "area_per_tree_m2": 115,
+      "minimum_spacing_m": 6.8,
+      "confidence": "boundary=mapped; interior_positions=low; density=low",
+      "enabled": true
+    },
+    {
+      "source": "way/839537604",
+      "seed": 839537604,
+      "area_per_tree_m2": 115,
+      "minimum_spacing_m": 6.8,
+      "confidence": "boundary=mapped; interior_positions=low; density=low",
+      "enabled": true
+    },
+    {
+      "source": "way/839537605",
+      "seed": 839537605,
+      "area_per_tree_m2": 115,
+      "minimum_spacing_m": 6.8,
+      "confidence": "boundary=mapped; interior_positions=low; density=low",
+      "enabled": true
+    },
+    {
+      "source": "way/839537606",
+      "seed": 839537606,
+      "area_per_tree_m2": 115,
+      "minimum_spacing_m": 6.8,
+      "confidence": "boundary=mapped; interior_positions=low; density=low",
+      "enabled": true
+    },
+    {
+      "source": "way/839537607",
+      "seed": 839537607,
+      "area_per_tree_m2": 115,
+      "minimum_spacing_m": 6.8,
+      "confidence": "boundary=mapped; interior_positions=low; density=low",
+      "enabled": true
+    },
+    {
+      "source": "way/839537612",
+      "seed": 839537612,
+      "area_per_tree_m2": 115,
+      "minimum_spacing_m": 6.8,
+      "confidence": "boundary=mapped; interior_positions=low; density=low",
+      "enabled": true
+    },
+    {
+      "source": "way/839537613",
+      "seed": 839537613,
+      "area_per_tree_m2": 115,
+      "minimum_spacing_m": 6.8,
+      "confidence": "boundary=mapped; interior_positions=low; density=low",
+      "enabled": true
+    },
+    {
+      "source": "way/839537614",
+      "seed": 839537614,
+      "area_per_tree_m2": 115,
+      "minimum_spacing_m": 6.8,
+      "confidence": "boundary=mapped; interior_positions=low; density=low",
+      "enabled": true
+    },
+    {
+      "source": "way/839537615",
+      "seed": 839537615,
+      "area_per_tree_m2": 115,
+      "minimum_spacing_m": 6.8,
+      "confidence": "boundary=mapped; interior_positions=low; density=low",
+      "enabled": true
+    },
+    {
+      "source": "way/839537616",
+      "seed": 839537616,
+      "area_per_tree_m2": 115,
+      "minimum_spacing_m": 6.8,
+      "confidence": "boundary=mapped; interior_positions=low; density=low",
+      "enabled": true
+    },
+    {
+      "source": "way/839561519",
+      "seed": 839561519,
+      "area_per_tree_m2": 115,
+      "minimum_spacing_m": 6.8,
+      "confidence": "boundary=mapped; interior_positions=low; density=low",
+      "enabled": true
+    },
+    {
+      "source": "way/839561520",
+      "seed": 839561520,
+      "area_per_tree_m2": 115,
+      "minimum_spacing_m": 6.8,
+      "confidence": "boundary=mapped; interior_positions=low; density=low",
+      "enabled": true
+    },
+    {
+      "source": "way/839891706",
+      "seed": 839891706,
+      "area_per_tree_m2": 115,
+      "minimum_spacing_m": 6.8,
+      "confidence": "boundary=mapped; interior_positions=low; density=low",
+      "enabled": true
+    },
+    {
+      "source": "way/839891707",
+      "seed": 839891707,
+      "area_per_tree_m2": 115,
+      "minimum_spacing_m": 6.8,
+      "confidence": "boundary=mapped; interior_positions=low; density=low",
+      "enabled": true
+    },
+    {
+      "source": "way/839891710",
+      "seed": 839891710,
+      "area_per_tree_m2": 115,
+      "minimum_spacing_m": 6.8,
+      "confidence": "boundary=mapped; interior_positions=low; density=low",
+      "enabled": true
+    },
+    {
+      "source": "way/839891711",
+      "seed": 839891711,
+      "area_per_tree_m2": 115,
+      "minimum_spacing_m": 6.8,
+      "confidence": "boundary=mapped; interior_positions=low; density=low",
+      "enabled": true
+    },
+    {
+      "source": "way/839891713",
+      "seed": 839891713,
+      "area_per_tree_m2": 115,
+      "minimum_spacing_m": 6.8,
+      "confidence": "boundary=mapped; interior_positions=low; density=low",
+      "enabled": true
+    },
+    {
+      "source": "way/839895861",
+      "seed": 839895861,
+      "area_per_tree_m2": 115,
+      "minimum_spacing_m": 6.8,
+      "confidence": "boundary=mapped; interior_positions=low; density=low",
+      "enabled": true
+    },
+    {
+      "source": "way/1513425881",
+      "seed": 1513425881,
+      "area_per_tree_m2": 115,
+      "minimum_spacing_m": 6.8,
+      "confidence": "boundary=mapped; interior_positions=low; density=low",
+      "enabled": true
+    }
+  ],
+  "individual_overrides": {},
+  "individual_override_help": "Keys are source:index; set xy, height_m, radius_m or enabled=false. Coordinates ENU metres; overrides still checked against real obstacles."
+}

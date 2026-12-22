@@ -1,0 +1,17 @@
+{
+  "source": "EPSG:4326 lon,lat; h=0 for 2D calculation only",
+  "metric": "WGS84 ellipsoid ECEF -> local tangent ENU",
+  "origin_lon_lat_h": [
+    37.5520498,
+    55.8334245,
+    0.0
+  ],
+  "semi_major_axis_m": 6378137.0,
+  "eccentricity_squared": 0.0066943799901413165,
+  "X": "East",
+  "Y": "North",
+  "Z": "Up",
+  "height_data": "ABSENT; h=0 is computational, not site elevation",
+  "scale": "1 unit = 1 metre; no Web Mercator scale",
+  "projected_file_extension": ".enu.json; GeoJSON files remain WGS84"
+}

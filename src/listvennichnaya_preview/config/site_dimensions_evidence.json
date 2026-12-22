@@ -1,0 +1,133 @@
+{
+  "status": "No ground-measured widths obtained; no turnaround approved",
+  "source_date": "2025-06-16",
+  "widths": [
+    {
+      "object": "teaching carriageway",
+      "confirmed_width_m": null,
+      "model_value_m": 6.5,
+      "status": "unconfirmed; two local visual intervals cannot establish a uniform width"
+    },
+    {
+      "object": "east carriageway near dormitories",
+      "confirmed_width_m": null,
+      "model_value_m": 5.0,
+      "status": "unconfirmed; selected strips do not expose both curb edges reliably"
+    },
+    {
+      "object": "north and south sidewalks",
+      "confirmed_width_m": null,
+      "model_value_m": 2.2,
+      "status": "unconfirmed; centreline separations do not determine widths; crown occlusion prevents reliable edge pairing"
+    }
+  ],
+  "image_estimates": [
+    {
+      "id": "W1",
+      "object": "main road local visible fragment",
+      "station_from_axis_start_m": 225,
+      "station_from_S1_m": 185.1052463267338,
+      "center_enu": [
+        195.39327287909916,
+        70.94112622032914
+      ],
+      "endpoints_enu": [
+        [
+          196.73919823957235,
+          67.17436568585988
+        ],
+        [
+          194.21558818868513,
+          74.23704168798974
+        ]
+      ],
+      "endpoints_image_px": [
+        [
+          910.4175060844857,
+          1316.9364513263665
+        ],
+        [
+          899.2726002979309,
+          1285.67513094985
+        ]
+      ],
+      "image_width_estimate_m": 7.500000000000002,
+      "visual_bracket_m": [
+        6.0,
+        9.0
+      ],
+      "status": "previous visual estimate re-attributed to actual imagery metadata; not an independent new measurement",
+      "surveyed_width_m": null,
+      "imagery_date_yyyymmdd": 20250616,
+      "native_source_resolution_m": 0.34,
+      "provider_accuracy_metadata_m": 8.47,
+      "image": "sources/teaching.jpg",
+      "metadata": "sources/teaching_export.json"
+    },
+    {
+      "id": "W2",
+      "object": "main road local visible fragment",
+      "station_from_axis_start_m": 425,
+      "station_from_S1_m": 385.1052463267338,
+      "center_enu": [
+        383.7190324295601,
+        138.26245187318116
+      ],
+      "endpoints_enu": [
+        [
+          384.70467752725756,
+          135.42899043151922
+        ],
+        [
+          382.4048389659635,
+          142.04040046206376
+        ]
+      ],
+      "endpoints_image_px": [
+        [
+          1740.6517386055675,
+          1014.8814500678097
+        ],
+        [
+          1730.4962062769082,
+          985.6166698815496
+        ]
+      ],
+      "image_width_estimate_m": 6.999999999999998,
+      "visual_bracket_m": [
+        5.5,
+        8.5
+      ],
+      "status": "previous visual estimate re-attributed to actual imagery metadata; not an independent new measurement",
+      "surveyed_width_m": null,
+      "imagery_date_yyyymmdd": 20250616,
+      "native_source_resolution_m": 0.34,
+      "provider_accuracy_metadata_m": 8.47,
+      "image": "sources/teaching.jpg",
+      "metadata": "sources/teaching_export.json"
+    }
+  ],
+  "turn_model": {
+    "inside_front_joint_limit_rad": 0.55,
+    "rear_axle_radius_m": 6.139332556052046,
+    "virtual_bicycle_angle_rad": 0.48048645165746423,
+    "full_circle_outer_radius_m": 8.204262664923288,
+    "full_circle_outer_diameter_m": 16.408525329846576,
+    "u_turn_bounds_m": [
+      -4.342227599999999,
+      -1.1787765555611012,
+      8.204262664923288,
+      14.343595220975335
+    ],
+    "u_turn_rectangle_longitudinal_m": 12.546490264923287,
+    "u_turn_rectangle_transverse_m": 15.522371776536435,
+    "note": "Analytic extrema over theta in [0,pi], preset steering; no approach, steering-rate transient or clearance allowance"
+  },
+  "candidate_layer": "listvennichnaya_turn_review",
+  "default_visible": false,
+  "selected_loop_id": "C2_+1",
+  "selected_loop_osm_detour_m": 797.0554485594823,
+  "existing_base_geometry_changed": false,
+  "motion_implemented": false,
+  "report": "outputs/width_turn_review/REPORT.md"
+}

@@ -1,0 +1,117 @@
+{
+  "status": "metric_consistency_checked_not_field_survey",
+  "max_axis_enu_error_m": 0.0,
+  "max_footprint_enu_error_m": 0.0,
+  "footprint_vertices_checked": 782,
+  "axis_nodes_checked": 27,
+  "axis_length_m": 1262.9535993769634,
+  "road_cross_sections": [
+    {
+      "station_from_S1_m": 45,
+      "road_actual_width_m": 7.500000000000003
+    },
+    {
+      "station_from_S1_m": 125,
+      "road_actual_width_m": 7.499999893171148
+    },
+    {
+      "station_from_S1_m": 240,
+      "road_actual_width_m": 7.500000000000002
+    },
+    {
+      "station_from_S1_m": 315,
+      "road_actual_width_m": 7.499999999999975
+    }
+  ],
+  "parallel_paths": [
+    {
+      "station_from_S1_m": 45,
+      "side": -1,
+      "nominal_width_m": 2.2,
+      "actual_width_m": 2.199999999999994
+    },
+    {
+      "station_from_S1_m": 45,
+      "side": 1,
+      "nominal_width_m": 2.2,
+      "actual_width_m": 2.206217208608218
+    },
+    {
+      "station_from_S1_m": 125,
+      "side": -1,
+      "nominal_width_m": 2.2,
+      "actual_width_m": 2.1999999999999993
+    },
+    {
+      "station_from_S1_m": 125,
+      "side": 1,
+      "nominal_width_m": 2.2,
+      "actual_width_m": 2.1999999999999993
+    },
+    {
+      "station_from_S1_m": 240,
+      "side": -1,
+      "nominal_width_m": 2.5999999999999996,
+      "actual_width_m": 2.599999999999991
+    },
+    {
+      "station_from_S1_m": 240,
+      "side": 1,
+      "nominal_width_m": 2.5999999999999996,
+      "actual_width_m": 2.599999999999991
+    },
+    {
+      "station_from_S1_m": 315,
+      "side": -1,
+      "nominal_width_m": 2.6,
+      "actual_width_m": 2.6000000000000307
+    },
+    {
+      "station_from_S1_m": 315,
+      "side": 1,
+      "nominal_width_m": 2.6,
+      "actual_width_m": 2.6000000000000307
+    }
+  ],
+  "min_cross_section_width_m": 2.199999999999994,
+  "building_metrics": [
+    {
+      "id": "way/32791586",
+      "footprint_perimeter_m": 406.2395648756055,
+      "base_height_m": 10.1,
+      "visual_alley_height_m": 10.1,
+      "height_confidence": "estimated_not_surveyed"
+    },
+    {
+      "id": "way/32791722",
+      "footprint_perimeter_m": 415.6273105868928,
+      "base_height_m": 12.0,
+      "visual_alley_height_m": 12.0,
+      "height_confidence": "estimated_not_surveyed"
+    },
+    {
+      "id": "way/32791835",
+      "footprint_perimeter_m": 297.2296268691257,
+      "base_height_m": 12.0,
+      "visual_alley_height_m": 12.0,
+      "height_confidence": "estimated_not_surveyed"
+    },
+    {
+      "id": "way/32791874",
+      "footprint_perimeter_m": 255.36701390218397,
+      "base_height_m": 10.1,
+      "visual_alley_height_m": 13.3,
+      "height_confidence": "estimated_not_surveyed"
+    }
+  ],
+  "min_tree_spacing_m": 4.799999999999997,
+  "tree_visual_height_m": 15.0,
+  "not_measured": [
+    "road edges and widths",
+    "building heights",
+    "individual tree positions and heights",
+    "bench positions",
+    "hedge extent"
+  ],
+  "vehicle_dynamics": "unchanged"
+}

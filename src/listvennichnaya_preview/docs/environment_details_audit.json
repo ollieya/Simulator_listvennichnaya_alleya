@@ -1,0 +1,834 @@
+{
+  "status": "photo_guided_preliminary_not_surveyed",
+  "entrances": [
+    {
+      "id": "corpus12_entrance",
+      "building": "way/32791722",
+      "outer_edge": 1,
+      "edge_fraction": 0.64,
+      "door_width_m": 1.5,
+      "door_height_m": 2.35,
+      "landing_width_m": 2.2,
+      "landing_depth_m": 1.1,
+      "landing_height_m": 0.12,
+      "canopy_width_m": 2.15,
+      "canopy_depth_m": 0.85,
+      "door_color": [
+        0.28,
+        0.16,
+        0.1,
+        1
+      ],
+      "frame_color": [
+        0.68,
+        0.63,
+        0.51,
+        1
+      ],
+      "approach_width_m": 1.8,
+      "max_connector_m": 14.0,
+      "source": "IMG_6012 00:18 and 00:04: brown doorway and small hood visible; camera pose unknown",
+      "basis": "Facade anchor, dimensions and threshold are visual/technical estimates; not surveyed. No multi-step stair invented where video does not resolve one.",
+      "xy": [
+        106.59410518464132,
+        22.08915581104282
+      ],
+      "tangent": [
+        -0.9346914673868302,
+        -0.35546006919800976
+      ],
+      "outward": [
+        -0.35546006919800976,
+        0.9346914673868302
+      ],
+      "connector_target": [
+        104.2280304957913,
+        28.57197956452138
+      ],
+      "connector_length_m": 5.801227972491411,
+      "road_overlap_m2": 0.0,
+      "pond_overlap_m2": 0.0
+    },
+    {
+      "id": "corpus3_entrance",
+      "building": "way/32791874",
+      "outer_edge": 26,
+      "edge_fraction": 0.5,
+      "door_width_m": 1.6,
+      "door_height_m": 2.25,
+      "landing_width_m": 2.5,
+      "landing_depth_m": 1.3,
+      "landing_height_m": 0.12,
+      "canopy_width_m": 2.8,
+      "canopy_depth_m": 0.95,
+      "door_color": [
+        0.78,
+        0.78,
+        0.73,
+        1
+      ],
+      "frame_color": [
+        0.72,
+        0.7,
+        0.63,
+        1
+      ],
+      "approach_width_m": 1.8,
+      "max_connector_m": 14.0,
+      "source": "IMG_6013 00:45вЂ“01:05 identifies courtyard; reference_sasin_corpus3.jpg supports white doorway and flat hood",
+      "basis": "Courtyard facade anchor and dimensions approximate; not a confirmed boarding location. Low threshold only, no unsupported flight of stairs.",
+      "xy": [
+        109.58859866676525,
+        84.06218164982737
+      ],
+      "tangent": [
+        0.9400885969403651,
+        0.3409302419890262
+      ],
+      "outward": [
+        0.3409302419890262,
+        -0.9400885969403651
+      ],
+      "connector_target": [
+        112.73285088497528,
+        74.56037991767919
+      ],
+      "connector_length_m": 8.709124079659677,
+      "road_overlap_m2": 0.0,
+      "pond_overlap_m2": 0.0
+    },
+    {
+      "id": "corpus24_entrance",
+      "building": "way/32791586",
+      "outer_edge": 5,
+      "edge_fraction": 0.46,
+      "door_width_m": 2.0,
+      "door_height_m": 2.65,
+      "landing_width_m": 6.5,
+      "landing_depth_m": 2.0,
+      "landing_height_m": 0.57,
+      "canopy_width_m": 2.8,
+      "canopy_depth_m": 1.0,
+      "door_color": [
+        0.25,
+        0.2,
+        0.16,
+        1
+      ],
+      "frame_color": [
+        0.6,
+        0.57,
+        0.51,
+        1
+      ],
+      "approach_width_m": 3.2,
+      "max_connector_m": 30,
+      "source": "IMG_6013 02:50",
+      "basis": "Visible entry and paved apron; facade anchor and dimensions estimated, not surveyed.",
+      "xy": [
+        353.5652035881862,
+        103.80784967668848
+      ],
+      "tangent": [
+        -0.9373164964124422,
+        -0.3484792469475106
+      ],
+      "outward": [
+        -0.3484792469475106,
+        0.9373164964124422
+      ],
+      "connector_target": [
+        348.742827740571,
+        117.08165562966457
+      ],
+      "connector_length_m": 12.122714733829966,
+      "road_overlap_m2": 0.0,
+      "pond_overlap_m2": 0.0
+    },
+    {
+      "id": "corpus26_entrance",
+      "building": "way/32791835",
+      "outer_edge": 2,
+      "edge_fraction": 0.5,
+      "door_width_m": 6.4,
+      "door_height_m": 2.65,
+      "landing_width_m": 9.0,
+      "landing_depth_m": 2.0,
+      "landing_height_m": 0.57,
+      "canopy_width_m": 7.2,
+      "canopy_depth_m": 1.0,
+      "door_color": [
+        0.25,
+        0.2,
+        0.16,
+        1
+      ],
+      "frame_color": [
+        0.6,
+        0.57,
+        0.51,
+        1
+      ],
+      "approach_width_m": 4.5,
+      "max_connector_m": 30,
+      "source": "IMG_6013 03:00",
+      "basis": "Visible entry and paved apron; facade anchor and dimensions estimated, not surveyed.",
+      "xy": [
+        325.0858844229591,
+        149.7684463176455
+      ],
+      "tangent": [
+        0.9407181528290863,
+        0.33918926418421885
+      ],
+      "outward": [
+        0.33918926418421885,
+        -0.9407181528290863
+      ],
+      "connector_target": [
+        329.0148283486354,
+        148.9739436412733
+      ],
+      "connector_length_m": 3.4274772233594346,
+      "road_overlap_m2": 0.0,
+      "pond_overlap_m2": 0.0
+    }
+  ],
+  "photo_trees": 0,
+  "volume_trees": 93,
+  "tree_visual_method": "spatial larch trunks, curved boughs and needle tufts in 70m batches; original physical trunks retained",
+  "surface_materials": {
+    "road": {
+      "texture": "asphalt_weathered.png",
+      "tile_m": 6.0
+    },
+    "speed_bumps": {
+      "texture": "asphalt_weathered.png",
+      "tile_m": 6.0
+    },
+    "walkways": {
+      "texture": "asphalt_weathered.png",
+      "tile_m": 6.0
+    },
+    "ramp": {
+      "texture": "asphalt_weathered.png",
+      "tile_m": 6.0
+    },
+    "ground": {
+      "texture": "autumn_ground.png",
+      "tile_m": 1.8
+    },
+    "grass": {
+      "texture": "autumn_ground.png",
+      "tile_m": 1.8
+    },
+    "curbs": {
+      "texture": "concrete.png",
+      "tile_m": 0.6
+    },
+    "wood_trunks_benches": {
+      "texture": "bark.png",
+      "tile_m": 0.7
+    },
+    "project_curb_cuts": {
+      "texture": "concrete.png",
+      "tile_m": 0.6
+    },
+    "corpus12_plain_panels": {
+      "texture": "plain_plaster.png",
+      "tile_m": 1
+    },
+    "terrain_visual_repairs": {
+      "texture": "autumn_ground.png",
+      "tile_m": 1.8
+    },
+    "observed_brick_corpus2": {
+      "texture": "weathered_red_brick.png",
+      "tile_m": 2
+    },
+    "observed_brick_corpus3": {
+      "texture": "weathered_red_brick.png",
+      "tile_m": 2
+    }
+  },
+  "hedge_segments": [
+    {
+      "station_from_S1_m": 25,
+      "side": 1,
+      "area_m2": 1.3345584412271654,
+      "height_m": 0.681953083775467
+    },
+    {
+      "station_from_S1_m": 27,
+      "side": 1,
+      "area_m2": 1.3345584412271654,
+      "height_m": 0.6633437672079229
+    },
+    {
+      "station_from_S1_m": 29,
+      "side": 1,
+      "area_m2": 1.3345584412271654,
+      "height_m": 0.6172676529681911
+    },
+    {
+      "station_from_S1_m": 31,
+      "side": 1,
+      "area_m2": 1.1802586002844455,
+      "height_m": 0.6385677705863347
+    },
+    {
+      "station_from_S1_m": 33,
+      "side": 1,
+      "area_m2": 1.3326138186411693,
+      "height_m": 0.6833999783072444
+    },
+    {
+      "station_from_S1_m": 35,
+      "side": 1,
+      "area_m2": 1.3345584412271654,
+      "height_m": 0.6594817025907754
+    },
+    {
+      "station_from_S1_m": 37,
+      "side": 1,
+      "area_m2": 1.3345584412271654,
+      "height_m": 0.6160462993202486
+    },
+    {
+      "station_from_S1_m": 39,
+      "side": 1,
+      "area_m2": 1.3345584412271654,
+      "height_m": 0.6425011610896441
+    },
+    {
+      "station_from_S1_m": 41,
+      "side": 1,
+      "area_m2": 1.3345584412271598,
+      "height_m": 0.6843916257077449
+    },
+    {
+      "station_from_S1_m": 43,
+      "side": 1,
+      "area_m2": 1.334558441227154,
+      "height_m": 0.6554904008266944
+    },
+    {
+      "station_from_S1_m": 45,
+      "side": 1,
+      "area_m2": 0.722005245646517,
+      "height_m": 0.615287740129491
+    },
+    {
+      "station_from_S1_m": 47,
+      "side": 1,
+      "area_m2": 0.25263001059052925,
+      "height_m": 0.6465367619857398
+    },
+    {
+      "station_from_S1_m": 49,
+      "side": 1,
+      "area_m2": 1.3345584412271498,
+      "height_m": 0.6849145096617733
+    },
+    {
+      "station_from_S1_m": 51,
+      "side": 1,
+      "area_m2": 1.3345584412271376,
+      "height_m": 0.6514242640072451
+    },
+    {
+      "station_from_S1_m": 53,
+      "side": 1,
+      "area_m2": 1.3345584412271376,
+      "height_m": 0.6150023146809419
+    },
+    {
+      "station_from_S1_m": 55,
+      "side": 1,
+      "area_m2": 1.3345584412271376,
+      "height_m": 0.6506195673786895
+    },
+    {
+      "station_from_S1_m": 57,
+      "side": 1,
+      "area_m2": 1.3345584412271376,
+      "height_m": 0.6849615031760757
+    },
+    {
+      "station_from_S1_m": 59,
+      "side": 1,
+      "area_m2": 1.2862045747738553,
+      "height_m": 0.6473387142379576
+    },
+    {
+      "station_from_S1_m": 61,
+      "side": 1,
+      "area_m2": 1.2046117059360504,
+      "height_m": 0.615193913369842
+    },
+    {
+      "station_from_S1_m": 63,
+      "side": 1,
+      "area_m2": 1.334558441227161,
+      "height_m": 0.6546939279675983
+    },
+    {
+      "station_from_S1_m": 65,
+      "side": 1,
+      "area_m2": 1.334558441227161,
+      "height_m": 0.6845319657214171
+    },
+    {
+      "station_from_S1_m": 67,
+      "side": 1,
+      "area_m2": 1.334558441227161,
+      "height_m": 0.6432894382260222
+    },
+    {
+      "station_from_S1_m": 69,
+      "side": 1,
+      "area_m2": 1.334558441227161,
+      "height_m": 0.6158599246749299
+    },
+    {
+      "station_from_S1_m": 115,
+      "side": 1,
+      "area_m2": 1.3333455672526906,
+      "height_m": 0.6227186875634468
+    },
+    {
+      "station_from_S1_m": 117,
+      "side": 1,
+      "area_m2": 1.1866658726122135,
+      "height_m": 0.6288803946042919
+    },
+    {
+      "station_from_S1_m": 119,
+      "side": 1,
+      "area_m2": 1.334558441227154,
+      "height_m": 0.678514677214046
+    },
+    {
+      "station_from_S1_m": 121,
+      "side": 1,
+      "area_m2": 1.334558441227154,
+      "height_m": 0.6694543754892569
+    },
+    {
+      "station_from_S1_m": 123,
+      "side": 1,
+      "area_m2": 1.334558441227154,
+      "height_m": 0.6203492058440415
+    },
+    {
+      "station_from_S1_m": 125,
+      "side": 1,
+      "area_m2": 1.334558441227154,
+      "height_m": 0.6322772025611585
+    },
+    {
+      "station_from_S1_m": 127,
+      "side": 1,
+      "area_m2": 1.334558441227154,
+      "height_m": 0.6806857885940719
+    },
+    {
+      "station_from_S1_m": 129,
+      "side": 1,
+      "area_m2": 1.2108422693999137,
+      "height_m": 0.665930776702071
+    },
+    {
+      "station_from_S1_m": 131,
+      "side": 1,
+      "area_m2": 1.2755515238198671,
+      "height_m": 0.6183838692667502
+    },
+    {
+      "station_from_S1_m": 133,
+      "side": 1,
+      "area_m2": 1.334558441227154,
+      "height_m": 0.6359155751267811
+    },
+    {
+      "station_from_S1_m": 135,
+      "side": 1,
+      "area_m2": 1.3345584412271592,
+      "height_m": 0.6824386476896225
+    },
+    {
+      "station_from_S1_m": 137,
+      "side": 1,
+      "area_m2": 1.3345584412271627,
+      "height_m": 0.6621900388399453
+    },
+    {
+      "station_from_S1_m": 139,
+      "side": 1,
+      "area_m2": 1.3345584412271565,
+      "height_m": 0.6168494656884563
+    },
+    {
+      "station_from_S1_m": 141,
+      "side": 1,
+      "area_m2": 1.3345584412271565,
+      "height_m": 0.6397459206919139
+    },
+    {
+      "station_from_S1_m": 143,
+      "side": 1,
+      "area_m2": 1.209049180850081,
+      "height_m": 0.683749362746415
+    },
+    {
+      "station_from_S1_m": 145,
+      "side": 1,
+      "area_m2": 1.2784299427322785,
+      "height_m": 0.6582831487677501
+    },
+    {
+      "station_from_S1_m": 147,
+      "side": 1,
+      "area_m2": 1.3345584412271565,
+      "height_m": 0.6157669092792474
+    },
+    {
+      "station_from_S1_m": 149,
+      "side": 1,
+      "area_m2": 1.3345584412271565,
+      "height_m": 0.6437160310241354
+    },
+    {
+      "station_from_S1_m": 151,
+      "side": 1,
+      "area_m2": 0.7452821024357414,
+      "height_m": 0.6846000685052553
+    },
+    {
+      "station_from_S1_m": 155,
+      "side": 1,
+      "area_m2": 1.2956917189953558,
+      "height_m": 0.6151509554588788
+    },
+    {
+      "station_from_S1_m": 157,
+      "side": 1,
+      "area_m2": 1.3338754197487361,
+      "height_m": 0.6477717928745405
+    },
+    {
+      "station_from_S1_m": 159,
+      "side": 1,
+      "area_m2": 1.1865083109314811,
+      "height_m": 0.6849791697084249
+    },
+    {
+      "station_from_S1_m": 161,
+      "side": 1,
+      "area_m2": 1.3345584412271356,
+      "height_m": 0.6501854570334961
+    },
+    {
+      "station_from_S1_m": 163,
+      "side": 1,
+      "area_m2": 1.3345584412271356,
+      "height_m": 0.6150099997780042
+    },
+    {
+      "station_from_S1_m": 165,
+      "side": 1,
+      "area_m2": 1.3345584412271356,
+      "height_m": 0.651857925550112
+    },
+    {
+      "station_from_S1_m": 167,
+      "side": 1,
+      "area_m2": 1.3345584412271356,
+      "height_m": 0.6848814991449266
+    },
+    {
+      "station_from_S1_m": 169,
+      "side": 1,
+      "area_m2": 1.3345584412271356,
+      "height_m": 0.6461050282255181
+    },
+    {
+      "station_from_S1_m": 230,
+      "side": 1,
+      "area_m2": 1.3345584412271356,
+      "height_m": 0.6841804534151721
+    },
+    {
+      "station_from_S1_m": 232,
+      "side": 1,
+      "area_m2": 1.3345584412271356,
+      "height_m": 0.6414754429779441
+    },
+    {
+      "station_from_S1_m": 234,
+      "side": 1,
+      "area_m2": 1.3345584412271356,
+      "height_m": 0.6163173725705764
+    },
+    {
+      "station_from_S1_m": 236,
+      "side": 1,
+      "area_m2": 1.3345584412271356,
+      "height_m": 0.6604915902836385
+    },
+    {
+      "station_from_S1_m": 238,
+      "side": 1,
+      "area_m2": 1.3345584412271356,
+      "height_m": 0.6830699285804976
+    },
+    {
+      "station_from_S1_m": 240,
+      "side": 1,
+      "area_m2": 1.3345584412271356,
+      "height_m": 0.6375771574821854
+    },
+    {
+      "station_from_S1_m": 242,
+      "side": 1,
+      "area_m2": 1.3345584412271356,
+      "height_m": 0.6176555535537913
+    },
+    {
+      "station_from_S1_m": 244,
+      "side": 1,
+      "area_m2": 1.3345584412271356,
+      "height_m": 0.664311727288473
+    },
+    {
+      "station_from_S1_m": 246,
+      "side": 1,
+      "area_m2": 1.3345584412271356,
+      "height_m": 0.6815086552459494
+    },
+    {
+      "station_from_S1_m": 248,
+      "side": 1,
+      "area_m2": 1.3345584412271356,
+      "height_m": 0.633848197348452
+    },
+    {
+      "station_from_S1_m": 250,
+      "side": 1,
+      "area_m2": 1.3345584412271356,
+      "height_m": 0.6194345945975102
+    },
+    {
+      "station_from_S1_m": 252,
+      "side": 1,
+      "area_m2": 1.3345584412271467,
+      "height_m": 0.6679367931249445
+    },
+    {
+      "station_from_S1_m": 254,
+      "side": 1,
+      "area_m2": 1.3345584412271634,
+      "height_m": 0.6795179138207588
+    },
+    {
+      "station_from_S1_m": 256,
+      "side": 1,
+      "area_m2": 1.3345584412271743,
+      "height_m": 0.6303393889092623
+    },
+    {
+      "station_from_S1_m": 258,
+      "side": 1,
+      "area_m2": 1.3345584412271743,
+      "height_m": 0.621630247083243
+    },
+    {
+      "station_from_S1_m": 260,
+      "side": 1,
+      "area_m2": 1.3345584412271743,
+      "height_m": 0.6713173775566872
+    },
+    {
+      "station_from_S1_m": 262,
+      "side": 1,
+      "area_m2": 1.3345584412271743,
+      "height_m": 0.6771248384340137
+    },
+    {
+      "station_from_S1_m": 264,
+      "side": 1,
+      "area_m2": 1.3345584412271743,
+      "height_m": 0.6270985577937668
+    },
+    {
+      "station_from_S1_m": 266,
+      "side": 1,
+      "area_m2": 1.3345584412271743,
+      "height_m": 0.6242125839108512
+    },
+    {
+      "station_from_S1_m": 268,
+      "side": 1,
+      "area_m2": 1.3345584412271743,
+      "height_m": 0.6744074026686084
+    },
+    {
+      "station_from_S1_m": 290,
+      "side": 1,
+      "area_m2": 1.3345584412271654,
+      "height_m": 0.633904314686875
+    },
+    {
+      "station_from_S1_m": 292,
+      "side": 1,
+      "area_m2": 1.3345584412271654,
+      "height_m": 0.6815361311042887
+    },
+    {
+      "station_from_S1_m": 294,
+      "side": 1,
+      "area_m2": 1.3345584412271654,
+      "height_m": 0.6642540053861724
+    },
+    {
+      "station_from_S1_m": 296,
+      "side": 1,
+      "area_m2": 1.3345584412271654,
+      "height_m": 0.6176314485993991
+    },
+    {
+      "station_from_S1_m": 298,
+      "side": 1,
+      "area_m2": 1.3345584412271654,
+      "height_m": 0.6376362870907918
+    },
+    {
+      "station_from_S1_m": 300,
+      "side": 1,
+      "area_m2": 1.3345584412271654,
+      "height_m": 0.6830905804222391
+    },
+    {
+      "station_from_S1_m": 302,
+      "side": 1,
+      "area_m2": 1.3345584412271654,
+      "height_m": 0.6604312546272042
+    },
+    {
+      "station_from_S1_m": 304,
+      "side": 1,
+      "area_m2": 0.5839692423011055,
+      "height_m": 0.6163002442735258
+    },
+    {
+      "station_from_S1_m": 306,
+      "side": 1,
+      "area_m2": 0.5834874380683596,
+      "height_m": 0.6415367789105618
+    },
+    {
+      "station_from_S1_m": 308,
+      "side": 1,
+      "area_m2": 1.3345584412271463,
+      "height_m": 0.6841939997523577
+    },
+    {
+      "station_from_S1_m": 310,
+      "side": 1,
+      "area_m2": 1.3345584412271463,
+      "height_m": 0.6564663241727602
+    },
+    {
+      "station_from_S1_m": 312,
+      "side": 1,
+      "area_m2": 1.3345584412271463,
+      "height_m": 0.6154283730938624
+    },
+    {
+      "station_from_S1_m": 314,
+      "side": 1,
+      "area_m2": 0.6092130875217557,
+      "height_m": 0.6455526258089157
+    },
+    {
+      "station_from_S1_m": 318,
+      "side": 1,
+      "area_m2": 0.9395396676168634,
+      "height_m": 0.6524132566691687
+    },
+    {
+      "station_from_S1_m": 320,
+      "side": 1,
+      "area_m2": 1.3345584412271463,
+      "height_m": 0.6150277188062528
+    },
+    {
+      "station_from_S1_m": 322,
+      "side": 1,
+      "area_m2": 1.3345584412271463,
+      "height_m": 0.6496290911401195
+    },
+    {
+      "station_from_S1_m": 324,
+      "side": 1,
+      "area_m2": 1.3345584412271598,
+      "height_m": 0.684993941916799
+    },
+    {
+      "station_from_S1_m": 326,
+      "side": 1,
+      "area_m2": 1.3345584412271687,
+      "height_m": 0.6483272960850619
+    },
+    {
+      "station_from_S1_m": 328,
+      "side": 1,
+      "area_m2": 1.1816267895036021,
+      "height_m": 0.6151037423937366
+    },
+    {
+      "station_from_S1_m": 332,
+      "side": 1,
+      "area_m2": 1.1821307782440191,
+      "height_m": 0.6846795614094426
+    },
+    {
+      "station_from_S1_m": 334,
+      "side": 1,
+      "area_m2": 1.3345584412271374,
+      "height_m": 0.6442641347271035
+    },
+    {
+      "station_from_S1_m": 336,
+      "side": 1,
+      "area_m2": 1.086918516820861,
+      "height_m": 0.6156554076424636
+    },
+    {
+      "station_from_S1_m": 340,
+      "side": 1,
+      "area_m2": 0.8287535191269788,
+      "height_m": 0.6838924928452154
+    },
+    {
+      "station_from_S1_m": 342,
+      "side": 1,
+      "area_m2": 1.3345584412271538,
+      "height_m": 0.6402791541447971
+    },
+    {
+      "station_from_S1_m": 344,
+      "side": 1,
+      "area_m2": 1.3345584412271538,
+      "height_m": 0.6166751952654573
+    }
+  ],
+  "bench_visual": {
+    "seat_top_m": 0.45,
+    "length_m": 1.8,
+    "seat_depth_m": 0.48,
+    "back_top_m": 0.9,
+    "board_thickness_m": 0.035,
+    "basis": "Scale correction: former visible seat top .578m contradicted configured .45m. Proportions estimated from IMG_6013 02:25–02:55, not surveyed."
+  }
+}

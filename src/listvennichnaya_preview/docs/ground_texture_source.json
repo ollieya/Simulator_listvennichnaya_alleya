@@ -1,0 +1,12 @@
+{
+  "asset": "Leafy Grass",
+  "author": "Charlotte Baglioni",
+  "source": "https://polyhaven.com/a/leafy_grass",
+  "license": "CC0",
+  "license_url": "https://polyhaven.com/license",
+  "original_file": "leafy_grass_source.jpg",
+  "source_surface_width_m": 2,
+  "used_tile_m": 1.8,
+  "role": "Material appearance only; not geographic evidence of the university",
+  "changes": "Reduced exposure, moderate contrast and channel balance matched visually to autumn video"
+}

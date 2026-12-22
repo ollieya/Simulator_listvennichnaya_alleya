@@ -1,0 +1,8 @@
+{
+  "method": "Shared multiscale autumn texture, world-space contact occlusion and sparse batched grass",
+  "ground_material": "CC0 Leafy Grass by Charlotte Baglioni with procedural fallback; see ground_texture_source.json",
+  "repair_locations_invented": false,
+  "tree_base_patches": "Blended contact texture; opaque discs removed after Gazebo inspection",
+  "physics_changed": false,
+  "grass_triangles": 1781
+}

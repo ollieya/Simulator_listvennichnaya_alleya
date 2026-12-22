@@ -1,0 +1,275 @@
+{
+  "status": "video_guided_approximate_planting_positions_not_surveyed",
+  "groups": [
+    {
+      "id": "26_entrance_conifers",
+      "building": "way/32791835",
+      "kind": "spruce",
+      "source": "IMG_6013/frame_180.000s.jpg",
+      "basis": "Evergreens flank the entrance zone in the video; two facade wings anchor approximate positions.",
+      "plants": [
+        {
+          "edge": 13,
+          "t": 0.73,
+          "offset_m": 6.5,
+          "height_m": 8.2,
+          "width_m": 4.5
+        },
+        {
+          "edge": 13,
+          "t": 0.93,
+          "offset_m": 9.0,
+          "height_m": 6.8,
+          "width_m": 3.8
+        },
+        {
+          "edge": 5,
+          "t": 0.1,
+          "offset_m": 7.5,
+          "height_m": 8.8,
+          "width_m": 4.5
+        },
+        {
+          "edge": 5,
+          "t": 0.28,
+          "offset_m": 6.0,
+          "height_m": 7.5,
+          "width_m": 4.0
+        }
+      ]
+    },
+    {
+      "id": "26_west_shrubs",
+      "building": "way/32791835",
+      "kind": "shrubs",
+      "source": "IMG_6013/frame_150.000s.jpg; Yandex S4 entrance 2012",
+      "basis": "Low planting before the facade wings, with the entrance kept open.",
+      "edge": 13,
+      "from_t": 0.1,
+      "to_t": 0.63,
+      "step_m": 1.5,
+      "offset_m": 10.0,
+      "height_m": 0.75,
+      "radius_m": 0.58
+    },
+    {
+      "id": "26_east_shrubs",
+      "building": "way/32791835",
+      "kind": "shrubs",
+      "source": "IMG_6013/frame_180.000s.jpg; Yandex S4 entrance 2012",
+      "basis": "Short separate shrub groups, not a continuous wall across the entrance.",
+      "edge": 5,
+      "from_t": 0.46,
+      "to_t": 0.89,
+      "step_m": 1.6,
+      "offset_m": 7.0,
+      "height_m": 0.65,
+      "radius_m": 0.55
+    },
+    {
+      "id": "3_courtyard_conifers",
+      "building": "way/32791874",
+      "kind": "spruce",
+      "source": "IMG_6013/frame_090.000s.jpg",
+      "basis": "Dark conifer group visible in the recessed three-storey courtyard; count and locations estimated.",
+      "plants": [
+        {
+          "edge": 18,
+          "t": 0.5,
+          "offset_m": 6.5,
+          "height_m": 7.5,
+          "width_m": 4.1
+        },
+        {
+          "edge": 21,
+          "t": 0.1,
+          "offset_m": 4.8,
+          "height_m": 8.5,
+          "width_m": 4.2
+        },
+        {
+          "edge": 26,
+          "t": 0.4,
+          "offset_m": 5.3,
+          "height_m": 6.8,
+          "width_m": 3.6
+        }
+      ]
+    },
+    {
+      "id": "3_courtyard_pruned",
+      "building": "way/32791874",
+      "kind": "pruned_shrubs",
+      "source": "IMG_6013/frame_090.000s.jpg",
+      "basis": "Small separately pruned shrubs visible in open lawn, not a dense hedge.",
+      "plants": [
+        {
+          "edge": 3,
+          "t": 0.2,
+          "offset_m": 8.0,
+          "height_m": 0.85,
+          "radius_m": 0.42
+        },
+        {
+          "edge": 3,
+          "t": 0.7,
+          "offset_m": 9.5,
+          "height_m": 0.75,
+          "radius_m": 0.38
+        },
+        {
+          "edge": 21,
+          "t": 0.5,
+          "offset_m": 10.0,
+          "height_m": 0.8,
+          "radius_m": 0.4
+        },
+        {
+          "edge": 26,
+          "t": 0.5,
+          "offset_m": 10.0,
+          "height_m": 0.9,
+          "radius_m": 0.4
+        }
+      ]
+    },
+    {
+      "id": "3_near_facade_shrubs",
+      "building": "way/32791874",
+      "kind": "shrubs",
+      "source": "IMG_6013/frame_040.000s.jpg",
+      "basis": "Low shrubs and mixed conifers beside the red building. Extent is approximate; paved approaches are excluded.",
+      "edge": 3,
+      "from_t": 0.08,
+      "to_t": 0.85,
+      "step_m": 1.3,
+      "offset_m": 4.5,
+      "height_m": 0.65,
+      "radius_m": 0.55
+    },
+    {
+      "id": "12_lawn_trees",
+      "building": "way/32791722",
+      "kind": "larch",
+      "source": "IMG_6012/frame_004.000s.jpg",
+      "basis": "Sparse trees on lawn between cream facade and paths; preserve open views of the entrance.",
+      "plants": [
+        {
+          "edge": 1,
+          "t": 0.12,
+          "offset_m": 6.0,
+          "height_m": 11.5,
+          "width_m": 4.6
+        },
+        {
+          "edge": 1,
+          "t": 0.7,
+          "offset_m": 7.0,
+          "height_m": 10.0,
+          "width_m": 4.0
+        },
+        {
+          "edge": 0,
+          "t": 0.35,
+          "offset_m": 7.0,
+          "height_m": 9.0,
+          "width_m": 3.8
+        }
+      ]
+    },
+    {
+      "id": "24_lawn_trees",
+      "building": "way/32791586",
+      "kind": "larch",
+      "source": "IMG_6013/frame_170.000s.jpg",
+      "basis": "Sparse taller trunks near lawn edges, with the main paved entry left open.",
+      "plants": [
+        {
+          "edge": 5,
+          "t": 0.08,
+          "offset_m": 5.0,
+          "height_m": 11.0,
+          "width_m": 4.2
+        },
+        {
+          "edge": 5,
+          "t": 0.92,
+          "offset_m": 6.5,
+          "height_m": 10.5,
+          "width_m": 4.3
+        }
+      ]
+    },
+    {
+      "id": "3_courtyard_conifers_back",
+      "building": "way/32791874",
+      "kind": "spruce",
+      "source": "IMG_6013/frame_090.000s.jpg",
+      "basis": "Additional visible dark conifers at the recessed courtyard wings; positions estimated from facade anchors.",
+      "plants": [
+        {
+          "edge": 21,
+          "t": 0.4,
+          "offset_m": 7.0,
+          "height_m": 9.2,
+          "width_m": 4.8
+        },
+        {
+          "edge": 26,
+          "t": 0.68,
+          "offset_m": 7.0,
+          "height_m": 8.0,
+          "width_m": 4.2
+        }
+      ]
+    },
+    {
+      "id": "3_corner_conifers",
+      "building": "way/32791874",
+      "kind": "spruce",
+      "source": "IMG_6013/frame_040.000s.jpg; IMG_6013/frame_060.000s.jpg",
+      "basis": "Conifer cluster visible by the red rounded corner; approximate anchors, conflicts excluded.",
+      "plants": [
+        {
+          "edge": 3,
+          "t": 0.3,
+          "offset_m": 9.0,
+          "height_m": 8.5,
+          "width_m": 4.5
+        },
+        {
+          "edge": 3,
+          "t": 0.55,
+          "offset_m": 7.5,
+          "height_m": 7.2,
+          "width_m": 3.7
+        }
+      ]
+    },
+    {
+      "id": "26_entrance_conifers_additional",
+      "building": "way/32791835",
+      "kind": "spruce",
+      "source": "IMG_6013/frame_180.000s.jpg",
+      "basis": "Tall evergreens visible on both sides of entrance; retain open paved approach. Exact trunk positions estimated.",
+      "plants": [
+        {
+          "edge": 13,
+          "t": 0.84,
+          "offset_m": 8.5,
+          "height_m": 9.0,
+          "width_m": 4.6
+        },
+        {
+          "edge": 5,
+          "t": 0.2,
+          "offset_m": 9.5,
+          "height_m": 8.2,
+          "width_m": 4.3
+        }
+      ]
+    }
+  ],
+  "asset": "facade_spruce.png",
+  "asset_method": "Built-in imagegen reconstruction guided by IMG_6013 03:00 and 01:30; not an exact extracted photograph or botanical identification."
+}

@@ -1,0 +1,170 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.6">
+  <model name="listvennichnaya_project_route">
+    <static>true</static>
+    <link name="proposal">
+      <visual name="route_sign_A">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_project_route/meshes/route_sign_A.dae</uri>
+          </mesh>
+        </geometry>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="route_sign_02">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_project_route/meshes/route_sign_02.dae</uri>
+          </mesh>
+        </geometry>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="route_sign_03">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_project_route/meshes/route_sign_03.dae</uri>
+          </mesh>
+        </geometry>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="route_sign_B">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_project_route/meshes/route_sign_B.dae</uri>
+          </mesh>
+        </geometry>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="route_sign_A_return">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_project_route/meshes/route_sign_A_return.dae</uri>
+          </mesh>
+        </geometry>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="route_sign_02_return">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_project_route/meshes/route_sign_02_return.dae</uri>
+          </mesh>
+        </geometry>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="route_sign_03_return">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_project_route/meshes/route_sign_03_return.dae</uri>
+          </mesh>
+        </geometry>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="route_sign_B_return">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_project_route/meshes/route_sign_B_return.dae</uri>
+          </mesh>
+        </geometry>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="PROPOSED_stop_frames">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_project_route/meshes/PROPOSED_stop_frames.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.078 0.11050000000000001 0.10400000000000001 1</ambient>
+          <diffuse>0.12 0.17 0.16 1</diffuse>
+        </material>
+        <cast_shadows>true</cast_shadows>
+      </visual>
+      <visual name="PROPOSED_stop_canopies">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_project_route/meshes/PROPOSED_stop_canopies.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.045500000000000006 0.169 0.14950000000000002 1</ambient>
+          <diffuse>0.07 0.26 0.23 1</diffuse>
+        </material>
+        <cast_shadows>true</cast_shadows>
+      </visual>
+      <visual name="PROPOSED_stop_benches">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_project_route/meshes/PROPOSED_stop_benches.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.1885 0.07475000000000001 0.04875 1</ambient>
+          <diffuse>0.29 0.115 0.075 1</diffuse>
+        </material>
+        <cast_shadows>true</cast_shadows>
+      </visual>
+      <visual name="explanation_route_line_visible">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_project_route/meshes/explanation_route_line_visible.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.065 0.403 0.5005000000000001 1</ambient>
+          <diffuse>0.1 0.62 0.77 0.55</diffuse>
+        </material>
+        <cast_shadows>false</cast_shadows>
+        <transparency>0.44999999999999996</transparency>
+      </visual>
+      <visual name="explanation_inbound_line">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_project_route/meshes/explanation_inbound_line.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.5720000000000001 0.29900000000000004 0.11699999999999999 1</ambient>
+          <diffuse>0.88 0.46 0.18 0.55</diffuse>
+        </material>
+        <cast_shadows>false</cast_shadows>
+        <transparency>0.44999999999999996</transparency>
+      </visual>
+      <visual name="explanation_direction_arrows">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_project_route/meshes/explanation_direction_arrows.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.6174999999999999 0.5135000000000001 0.156 1</ambient>
+          <diffuse>0.95 0.79 0.24 1</diffuse>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="explanation_stop_rings">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_project_route/meshes/explanation_stop_rings.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.5980000000000001 0.5525 0.35100000000000003 1</ambient>
+          <diffuse>0.92 0.85 0.54 1</diffuse>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="UNRESOLVED_return_terminal">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_project_route/meshes/UNRESOLVED_return_terminal.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.5720000000000001 0.20800000000000002 0.0845 1</ambient>
+          <diffuse>0.88 0.32 0.13 1</diffuse>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+    </link>
+  </model>
+</sdf>

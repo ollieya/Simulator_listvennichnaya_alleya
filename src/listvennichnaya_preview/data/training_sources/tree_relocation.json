@@ -1,0 +1,94 @@
+{
+  "moved_trees": 2,
+  "moves": [
+    {
+      "source": "IMG_6012/6013 rows",
+      "original_xy": [
+        29.083809630823275,
+        16.929691386895573
+      ],
+      "xy": [
+        29.93222988025361,
+        23.37408298582534
+      ],
+      "delta": [
+        0.8484202494303368,
+        6.444391598929766
+      ],
+      "new_path_clearance_m": 2.0581565949594864
+    },
+    {
+      "source": "IMG_6012/6013 rows",
+      "original_xy": [
+        37.408966055457554,
+        8.604410197880028
+      ],
+      "xy": [
+        42.2385951869029,
+        9.898505423392631
+      ],
+      "delta": [
+        4.829629131445344,
+        1.2940952255126028
+      ],
+      "new_path_clearance_m": 2.071140099624607
+    }
+  ],
+  "files": [
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/wood_trunks_benches.dae",
+      "moved_vertices": 82,
+      "original_sha256": "fdfb68c1376a4e735353da27dcb0a284999675c403b7c775bbf7dc814f885876",
+      "sha256": "7d098bd474a44e15aa6a9ff54d9cc2d031c03ae392579ce77f08393523a9ec27"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/wood_trunks_benches_visual.dae",
+      "moved_vertices": 86,
+      "original_sha256": "097c4d20ef74f5e23b75ab1ac1bba0304582969e10cfe73fdec0c4f4723b6ab7",
+      "sha256": "8cf0293c5135f24fc8fd866dab1d91909a9d2536f98270dfd643dbcc0a97b05f"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/avenue_larch_stems_0_0.dae",
+      "moved_vertices": 4308,
+      "original_sha256": "772668ddb2fa6efa9568e275a3729b4e9da134cc5246f7f59664997f79f281a7",
+      "sha256": "dbe5224ca6242dd809c223da581bb6891c4b590964c686e74bc44c3fdee77bbc"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/avenue_larch_stems_0_0_visual.dae",
+      "moved_vertices": 4346,
+      "original_sha256": "13d75d5417f5a32c9bab295e84a6ecdfb55c4c5cda369ef63f4f4d166b561e96",
+      "sha256": "7b296ab813bf3129f3f6719eb66f7442ed828490f887b9b8586dd7ee641d97d5"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/avenue_larch_needles_0_0_0.dae",
+      "moved_vertices": 3670,
+      "original_sha256": "16833c427a5a5df9706961d6e58c54a7fb3e0891b0c04a6b36df00a7f7668351",
+      "sha256": "f48d1a55970a69cc20a851feb680434c0b93f3f869325fc5fe61547c169e600e"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/avenue_larch_needles_1_0_0.dae",
+      "moved_vertices": 3048,
+      "original_sha256": "28ade1e561a5ea737a17b020729147dae5b7c8748c73487ec497a28160b5d847",
+      "sha256": "0f2d52864bee758406958f259892c77d640aad3bfc07905650830421217bf147"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/avenue_larch_needles_2_0_0.dae",
+      "moved_vertices": 3699,
+      "original_sha256": "6608aa2797b58284d0276ac09a134a5dd6151e14be0bb256aecc93dff925eb17",
+      "sha256": "580a3304edde0d2922f87304557cad3906754690d75122dc716ce00a7bf1e7c5"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/lod_avenue_stems_0_0.dae",
+      "moved_vertices": 366,
+      "original_sha256": "a53ef205dc49265876541a42a06473b54a080de5d190220150b2cb6d095d4181",
+      "sha256": "551a7d1d6cccc1205857995bbf3c3f6e0c3696ad7080b87f6a13476dfe42c558"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/lod_avenue_foliage_0_0.dae",
+      "moved_vertices": 2496,
+      "original_sha256": "66e9587896d28da934547bdef2f92c83e9ec5089974c59ec92615ecfe5173473",
+      "sha256": "a4834b4adaababb9e3944c8151db148686c0f2c8cc9ef50fb9f1cb57053fa479"
+    }
+  ],
+  "all_new_paths_clear_of_tree_bases": true
+}

@@ -1,0 +1,12 @@
+{
+  "method": "Локальное сравнение сохранённых полигонов terrain и реальных верхних треугольников ground/grass, клетки 64 м с дроблением проблемных наложений",
+  "derived_overlay_grid_m": null,
+  "overlay_fallback_tiles": [],
+  "visual_repair_area_m2": 71.83462339287331,
+  "patches": 1,
+  "triangles": 27,
+  "remaining_holes_over_0_02m2": [],
+  "physical_meshes_changed": false,
+  "road_geometry_changed": false,
+  "source": "Существующее разбиение ENU-покрытий; не новое картографирование и не расширение границы"
+}

@@ -1,0 +1,9 @@
+{
+  "visuals": [
+    "pond_water"
+  ],
+  "material": "campus/AutumnWater",
+  "physics_changed": false,
+  "method": "Static spherical environment texture and specular material; no real-time scene reflection",
+  "fix": "The material script existed, but the generated model still used the old translucent blue diffuse material"
+}

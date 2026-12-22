@@ -1,0 +1,11 @@
+{
+  "pavement_thickness": {"value": 0.15, "units": "m", "basis": "technical visible slab thickness below the road top; not measured", "status": "temporary_engineering_parameter"},
+  "pavement_mesh_tile": {"value": 4, "units": "m", "basis": "short contact triangles for articulated cylindrical wheels", "status": "numerical_resolution"},
+  "terrain_mesh_tile": {"value": 16, "units": "m", "basis": "coarser tessellation away from the route", "status": "numerical_resolution"},
+  "road_contact_kp": {"value": 1000000000000.0, "units": "N/m", "basis": "stiff static surface, consistent with default contact in the preserved world; validated under full shuttle load", "status": "numerical_contact_parameter_not_material_measurement"},
+  "road_contact_kd": {"value": 1, "units": "N*s/m", "basis": "static surface default", "status": "numerical_contact_parameter"},
+  "contact_max_velocity": {"value": 0.05, "units": "m/s", "basis": "limit penetration correction; vehicle parameters unchanged", "status": "numerical_contact_parameter"},
+  "contact_min_depth": {"value": 0.001, "units": "m", "basis": "numerical contact layer", "status": "numerical_contact_parameter"},
+  "solver_iterations": {"value": 200, "units": "iterations", "basis": "ODE QuickStep accuracy for articulated shuttle on mesh surfaces; same 0.001 s step and gravity", "status": "numerical_accuracy_setting"},
+  "surface_mu": {"value": 0.8, "units": "dimensionless", "basis": "technical preview friction, not measured on site", "status": "temporary_engineering_parameter"}
+}

@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.6">
+  <model name="listvennichnaya_evidence">
+    <static>true</static>
+    <link name="diagram">
+      <visual name="CampusEvidenceV01">
+        <pose>152.21908294804217 -36.614347434889616 2.5 0 0 0</pose>
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>38 25.729166666666668</size>
+          </plane>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://listvennichnaya_evidence/materials/scripts</uri>
+            <uri>model://listvennichnaya_evidence/materials/textures</uri>
+            <name>CampusEvidenceV01</name>
+          </script>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="CampusEvidenceV05">
+        <pose>99.22226681604465 77.89581445332584 2.5 0 0 0</pose>
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>38 25.729166666666668</size>
+          </plane>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://listvennichnaya_evidence/materials/scripts</uri>
+            <uri>model://listvennichnaya_evidence/materials/textures</uri>
+            <name>CampusEvidenceV05</name>
+          </script>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="CampusEvidenceV06">
+        <pose>256.73035302236735 49.306945124709934 2.5 0 0 0</pose>
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>38 25.729166666666668</size>
+          </plane>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://listvennichnaya_evidence/materials/scripts</uri>
+            <uri>model://listvennichnaya_evidence/materials/textures</uri>
+            <name>CampusEvidenceV06</name>
+          </script>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="CampusEvidenceV09">
+        <pose>338.51854194764576 71.50811401610785 2.5 0 0 0</pose>
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>38 25.729166666666668</size>
+          </plane>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://listvennichnaya_evidence/materials/scripts</uri>
+            <uri>model://listvennichnaya_evidence/materials/textures</uri>
+            <name>CampusEvidenceV09</name>
+          </script>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="CampusEvidenceV10">
+        <pose>324.40727177874123 161.92514795367657 2.5 0 0 0</pose>
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>38 25.729166666666668</size>
+          </plane>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://listvennichnaya_evidence/materials/scripts</uri>
+            <uri>model://listvennichnaya_evidence/materials/textures</uri>
+            <name>CampusEvidenceV10</name>
+          </script>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+    </link>
+  </model>
+</sdf>

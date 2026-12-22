@@ -1,0 +1,100 @@
+{
+  "type": "FeatureCollection",
+  "name": "stops_active",
+  "attribution": "© OpenStreetMap contributors; ODbL 1.0; https://www.openstreetmap.org/copyright",
+  "coordinate_order": "WGS84 longitude,latitude",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "S1",
+      "properties": {
+        "name": "Западный вход",
+        "evidence": "proposal_requires_survey",
+        "phase": 1,
+        "reference_osm_node": 12716156195,
+        "reference_role": "zone_locator_on_axis_NOT_boarding_point",
+        "extent_m": null,
+        "boarding_lonlat": null,
+        "pedestrian_clearance_m": null,
+        "turn_feasibility": "unknown",
+        "note": "Северная/южная стороны и проход через столбики требуют обмера"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5523897,
+          55.8334969
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "S2",
+      "properties": {
+        "name": "Корпус 3",
+        "evidence": "proposal_requires_survey",
+        "phase": 1,
+        "reference_osm_node": 6775178247,
+        "reference_role": "zone_locator_on_axis_NOT_boarding_point",
+        "extent_m": null,
+        "boarding_lonlat": null,
+        "pedestrian_clearance_m": null,
+        "turn_feasibility": "unknown",
+        "note": "Подход к корпусу 3 с северной стороны; обратное направление требует отдельной точки"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.553883,
+          55.8338034
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "S3",
+      "properties": {
+        "name": "Корпуса 2 и 24",
+        "evidence": "proposal_requires_survey",
+        "phase": 1,
+        "reference_osm_node": 663604816,
+        "reference_role": "zone_locator_on_axis_NOT_boarding_point",
+        "extent_m": null,
+        "boarding_lonlat": null,
+        "pedestrian_clearance_m": null,
+        "turn_feasibility": "unknown",
+        "note": "Южные подходы к корпусам 2/24; посадочные точки ещё не определены"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5564721,
+          55.8343238
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "S4",
+      "properties": {
+        "name": "Подходы к корпусам 23/26",
+        "evidence": "proposal_requires_survey",
+        "phase": 1,
+        "reference_osm_node": 5888917076,
+        "reference_role": "zone_locator_on_axis_NOT_boarding_point",
+        "extent_m": null,
+        "boarding_lonlat": null,
+        "pedestrian_clearance_m": null,
+        "turn_feasibility": "unknown",
+        "note": "Северные подходы; разворот не подтверждён"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5574637,
+          55.8345272
+        ]
+      }
+    }
+  ]
+}

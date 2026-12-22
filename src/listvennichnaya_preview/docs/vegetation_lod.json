@@ -1,0 +1,4948 @@
+{
+  "method": "Distance-switched paired spatial visual batches; high geometry unchanged; low tapered stems and irregular volumetric compound leaf/needle sprays; no crown billboards or alpha",
+  "groups": [
+    {
+      "id": "avenue_0_0",
+      "center": [
+        49.798749513896404,
+        18.326850973409115,
+        8.952596986641398
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::avenue_larch_stems_0_0",
+        "listvennichnaya_preview_environment::site::avenue_larch_needles_0_0_0",
+        "listvennichnaya_preview_environment::site::avenue_larch_needles_1_0_0",
+        "listvennichnaya_preview_environment::site::avenue_larch_needles_2_0_0"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_avenue_stems_0_0",
+        "listvennichnaya_preview_environment::site::lod_avenue_foliage_0_0"
+      ]
+    },
+    {
+      "id": "avenue_1_0",
+      "center": [
+        104.70610713275522,
+        37.37058290311761,
+        9.195156068080319
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::avenue_larch_stems_1_0",
+        "listvennichnaya_preview_environment::site::avenue_larch_needles_0_1_0",
+        "listvennichnaya_preview_environment::site::avenue_larch_needles_1_1_0",
+        "listvennichnaya_preview_environment::site::avenue_larch_needles_2_1_0"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_avenue_stems_1_0",
+        "listvennichnaya_preview_environment::site::lod_avenue_foliage_1_0"
+      ]
+    },
+    {
+      "id": "avenue_2_0",
+      "center": [
+        168.1562862837293,
+        58.09488872118923,
+        9.127205534245046
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::avenue_larch_stems_2_0",
+        "listvennichnaya_preview_environment::site::avenue_larch_needles_0_2_0",
+        "listvennichnaya_preview_environment::site::avenue_larch_needles_1_2_0",
+        "listvennichnaya_preview_environment::site::avenue_larch_needles_2_2_0"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_avenue_stems_2_0",
+        "listvennichnaya_preview_environment::site::lod_avenue_foliage_2_0"
+      ]
+    },
+    {
+      "id": "avenue_2_1",
+      "center": [
+        186.3663602257468,
+        75.2733316703999,
+        8.80574350927772
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::avenue_larch_stems_2_1",
+        "listvennichnaya_preview_environment::site::avenue_larch_needles_0_2_1",
+        "listvennichnaya_preview_environment::site::avenue_larch_needles_1_2_1",
+        "listvennichnaya_preview_environment::site::avenue_larch_needles_2_2_1"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_avenue_stems_2_1",
+        "listvennichnaya_preview_environment::site::lod_avenue_foliage_2_1"
+      ]
+    },
+    {
+      "id": "avenue_3_1",
+      "center": [
+        244.71659411145407,
+        88.77279427746632,
+        8.95385051130448
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::avenue_larch_stems_3_1",
+        "listvennichnaya_preview_environment::site::avenue_larch_needles_0_3_1",
+        "listvennichnaya_preview_environment::site::avenue_larch_needles_1_3_1",
+        "listvennichnaya_preview_environment::site::avenue_larch_needles_2_3_1"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_avenue_stems_3_1",
+        "listvennichnaya_preview_environment::site::lod_avenue_foliage_3_1"
+      ]
+    },
+    {
+      "id": "avenue_4_1",
+      "center": [
+        313.62116551553925,
+        113.27296447243897,
+        9.256099111112471
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::avenue_larch_stems_4_1",
+        "listvennichnaya_preview_environment::site::avenue_larch_needles_0_4_1",
+        "listvennichnaya_preview_environment::site::avenue_larch_needles_1_4_1",
+        "listvennichnaya_preview_environment::site::avenue_larch_needles_2_4_1"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_avenue_stems_4_1",
+        "listvennichnaya_preview_environment::site::lod_avenue_foliage_4_1"
+      ]
+    },
+    {
+      "id": "avenue_5_1",
+      "center": [
+        364.9451401869145,
+        130.95913307472262,
+        9.399394605601511
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::avenue_larch_stems_5_1",
+        "listvennichnaya_preview_environment::site::avenue_larch_needles_0_5_1",
+        "listvennichnaya_preview_environment::site::avenue_larch_needles_1_5_1",
+        "listvennichnaya_preview_environment::site::avenue_larch_needles_2_5_1"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_avenue_stems_5_1",
+        "listvennichnaya_preview_environment::site::lod_avenue_foliage_5_1"
+      ]
+    },
+    {
+      "id": "avenue_5_2",
+      "center": [
+        377.7648308675548,
+        141.75834967920053,
+        8.69124381808867
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::avenue_larch_stems_5_2",
+        "listvennichnaya_preview_environment::site::avenue_larch_needles_0_5_2",
+        "listvennichnaya_preview_environment::site::avenue_larch_needles_1_5_2",
+        "listvennichnaya_preview_environment::site::avenue_larch_needles_2_5_2"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_avenue_stems_5_2",
+        "listvennichnaya_preview_environment::site::lod_avenue_foliage_5_2"
+      ]
+    },
+    {
+      "id": "woodland_-1_-1",
+      "center": [
+        -6.9754242668985045,
+        -69.1221622112857,
+        6.994435278697194
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_-1_-1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_-1_-1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_-1_-1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_-1_-1"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_-1_-1",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_-1_-1"
+      ]
+    },
+    {
+      "id": "woodland_-1_0",
+      "center": [
+        -35.09111890762309,
+        74.79963536679843,
+        5.580002095261993
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_-1_0",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_-1_0",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_-1_0",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_-1_0"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_-1_0",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_-1_0"
+      ]
+    },
+    {
+      "id": "woodland_-1_1",
+      "center": [
+        -29.290044274235058,
+        157.77865890164773,
+        6.647502744144844
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_-1_1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_-1_1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_-1_1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_-1_1"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_-1_1",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_-1_1"
+      ]
+    },
+    {
+      "id": "woodland_0_-1",
+      "center": [
+        76.27965201742825,
+        -49.42210763350415,
+        6.475594549470999
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_0_-1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_0_-1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_0_-1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_0_-1"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_0_-1",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_0_-1"
+      ]
+    },
+    {
+      "id": "woodland_0_0",
+      "center": [
+        50.94948123535929,
+        56.900790766283535,
+        6.662806329892556
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_0_0",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_0_0",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_0_0",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_0_0"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_0_0",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_0_0"
+      ]
+    },
+    {
+      "id": "woodland_0_1",
+      "center": [
+        68.59202279787452,
+        162.0575861181599,
+        6.760271837957531
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_0_1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_0_1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_0_1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_0_1"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_0_1",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_0_1"
+      ]
+    },
+    {
+      "id": "woodland_1_-1",
+      "center": [
+        178.68227918223076,
+        -62.14361091258452,
+        6.108845884496602
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_1_-1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_1_-1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_1_-1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_1_-1"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_1_-1",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_1_-1"
+      ]
+    },
+    {
+      "id": "woodland_1_0",
+      "center": [
+        185.2587891896318,
+        54.61806573292817,
+        6.584250886383359
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_1_0",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_1_0",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_1_0",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_1_0"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_1_0",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_1_0"
+      ]
+    },
+    {
+      "id": "woodland_1_1",
+      "center": [
+        173.85548517696327,
+        190.88183656144798,
+        6.561686066754952
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_1_1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_1_1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_1_1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_1_1"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_1_1",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_1_1"
+      ]
+    },
+    {
+      "id": "woodland_1_2",
+      "center": [
+        219.96400315890287,
+        298.51246931089634,
+        6.791905361618614
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_1_2",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_1_2",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_1_2",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_1_2"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_1_2",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_1_2"
+      ]
+    },
+    {
+      "id": "woodland_1_3",
+      "center": [
+        235.48442374601768,
+        454.64132595470295,
+        6.66675514378246
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_1_3",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_1_3",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_1_3",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_1_3"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_1_3",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_1_3"
+      ]
+    },
+    {
+      "id": "woodland_2_-1",
+      "center": [
+        349.1219824284068,
+        -23.325631755160295,
+        6.555788532801092
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_2_-1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_2_-1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_2_-1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_2_-1"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_2_-1",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_2_-1"
+      ]
+    },
+    {
+      "id": "woodland_2_0",
+      "center": [
+        293.8730182729801,
+        54.03003908879544,
+        6.656021526363101
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_2_0",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_2_0",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_2_0",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_2_0"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_2_0",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_2_0"
+      ]
+    },
+    {
+      "id": "woodland_2_1",
+      "center": [
+        249.52930838758297,
+        126.87075079963644,
+        6.482755141889548
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_2_1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_2_1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_2_1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_2_1"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_2_1",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_2_1"
+      ]
+    },
+    {
+      "id": "woodland_2_2",
+      "center": [
+        258.270323902011,
+        283.1893649908655,
+        6.686523340137126
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_2_2",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_2_2",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_2_2",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_2_2"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_2_2",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_2_2"
+      ]
+    },
+    {
+      "id": "woodland_2_3",
+      "center": [
+        298.51246989730237,
+        445.0169058668804,
+        6.581557811331296
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_2_3",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_2_3",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_2_3",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_2_3"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_2_3",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_2_3"
+      ]
+    },
+    {
+      "id": "woodland_3_-1",
+      "center": [
+        404.72844515542386,
+        -52.20490305811292,
+        6.9062753387624785
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_3_-1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_3_-1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_3_-1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_3_-1"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_3_-1",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_3_-1"
+      ]
+    },
+    {
+      "id": "woodland_3_0",
+      "center": [
+        400.542966406023,
+        32.50863574743539,
+        7.005379067207844
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_3_0",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_3_0",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_3_0",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_3_0"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_3_0",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_3_0"
+      ]
+    },
+    {
+      "id": "woodland_3_1",
+      "center": [
+        393.0592729698953,
+        198.92391262822318,
+        7.256528772681269
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_3_1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_3_1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_3_1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_3_1"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_3_1",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_3_1"
+      ]
+    },
+    {
+      "id": "woodland_3_2",
+      "center": [
+        397.3379589723184,
+        287.14248626333267,
+        7.235458730107342
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_3_2",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_3_2",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_3_2",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_3_2"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_3_2",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_3_2"
+      ]
+    },
+    {
+      "id": "woodland_3_3",
+      "center": [
+        423.13204570863036,
+        431.57209542599065,
+        6.853345805746393
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_3_3",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_3_3",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_3_3",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_3_3"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_3_3",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_3_3"
+      ]
+    },
+    {
+      "id": "woodland_3_4",
+      "center": [
+        420.6243830776929,
+        494.2881092878308,
+        6.159206018862123
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_3_4",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_3_4",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_3_4",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_3_4"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_3_4",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_3_4"
+      ]
+    },
+    {
+      "id": "woodland_4_0",
+      "center": [
+        556.4703694914909,
+        91.08074305234267,
+        7.003950464702968
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_4_0",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_4_0",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_4_0",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_4_0"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_4_0",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_4_0"
+      ]
+    },
+    {
+      "id": "woodland_4_1",
+      "center": [
+        573.1138919000069,
+        179.8939535432673,
+        7.244523513226881
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_4_1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_4_1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_4_1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_4_1"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_4_1",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_4_1"
+      ]
+    },
+    {
+      "id": "woodland_5_-1",
+      "center": [
+        628.6341901476835,
+        -8.701771827550994,
+        7.594711801305011
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_5_-1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_5_-1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_5_-1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_5_-1"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_5_-1",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_5_-1"
+      ]
+    },
+    {
+      "id": "woodland_5_0",
+      "center": [
+        625.0455263183682,
+        49.19882345293496,
+        6.727104560962701
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_5_0",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_5_0",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_5_0",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_5_0"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_5_0",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_5_0"
+      ]
+    },
+    {
+      "id": "woodland_5_1",
+      "center": [
+        691.8197889279057,
+        208.52416497813599,
+        6.776811277486152
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_5_1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_5_1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_5_1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_5_1"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_5_1",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_5_1"
+      ]
+    },
+    {
+      "id": "woodland_6_0",
+      "center": [
+        762.1202414156593,
+        25.05442702065545,
+        6.861012746905399
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_6_0",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_6_0",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_6_0",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_6_0"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_6_0",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_6_0"
+      ]
+    },
+    {
+      "id": "woodland_6_1",
+      "center": [
+        784.7431837234219,
+        201.93803280576083,
+        6.795824580935391
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_6_1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_6_1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_6_1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_6_1"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_6_1",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_6_1"
+      ]
+    },
+    {
+      "id": "woodland_6_2",
+      "center": [
+        792.6479859103126,
+        262.56083244915084,
+        6.6199311972203505
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_6_2",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_6_2",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_6_2",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_6_2"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_6_2",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_6_2"
+      ]
+    },
+    {
+      "id": "woodland_7_0",
+      "center": [
+        916.8600637807408,
+        73.82704668448376,
+        6.633079426074946
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_7_0",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_7_0",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_7_0",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_7_0"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_7_0",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_7_0"
+      ]
+    },
+    {
+      "id": "woodland_7_1",
+      "center": [
+        902.8807640768473,
+        204.84351110357326,
+        6.465679512019979
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_7_1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_7_1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_7_1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_7_1"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_7_1",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_7_1"
+      ]
+    },
+    {
+      "id": "woodland_7_2",
+      "center": [
+        903.487318228329,
+        293.56515937284706,
+        7.016565469748187
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_7_2",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_7_2",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_7_2",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_7_2"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_7_2",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_7_2"
+      ]
+    },
+    {
+      "id": "woodland_8_1",
+      "center": [
+        1005.0250904116192,
+        198.80991547813883,
+        5.787377725321714
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_8_1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_8_1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_8_1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_8_1"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_8_1",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_8_1"
+      ]
+    },
+    {
+      "id": "woodland_8_2",
+      "center": [
+        1014.6480806831777,
+        312.3589195047812,
+        6.866366247209742
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_8_2",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_8_2",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_8_2",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_8_2"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_8_2",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_8_2"
+      ]
+    },
+    {
+      "id": "woodland_8_3",
+      "center": [
+        1063.7372737276255,
+        367.07296207157094,
+        5.812372558161511
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_8_3",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_8_3",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_8_3",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_8_3"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_8_3",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_8_3"
+      ]
+    },
+    {
+      "id": "woodland_9_1",
+      "center": [
+        1172.0964955764316,
+        179.12484061209065,
+        7.127558975907035
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_9_1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_9_1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_9_1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_9_1"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_9_1",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_9_1"
+      ]
+    },
+    {
+      "id": "woodland_9_2",
+      "center": [
+        1124.9074370722185,
+        308.1825947716387,
+        7.005844993341878
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_9_2",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_9_2",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_9_2",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_9_2"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_9_2",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_9_2"
+      ]
+    },
+    {
+      "id": "woodland_9_3",
+      "center": [
+        1125.407680418702,
+        386.82461231559563,
+        6.555628928825284
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_9_3",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_9_3",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_9_3",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_9_3"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_9_3",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_9_3"
+      ]
+    },
+    {
+      "id": "woodland_10_1",
+      "center": [
+        1203.1566711859102,
+        181.8741589807546,
+        6.017029107170281
+      ],
+      "switch_distance": 200,
+      "high": [
+        "listvennichnaya_preview_environment::site::campus_woodland_stems_10_1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_0_10_1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_1_10_1",
+        "listvennichnaya_preview_environment::site::campus_woodland_crowns_2_10_1"
+      ],
+      "low": [
+        "listvennichnaya_preview_environment::site::lod_woodland_stems_10_1",
+        "listvennichnaya_preview_environment::site::lod_woodland_foliage_10_1"
+      ]
+    }
+  ],
+  "costs": [
+    {
+      "group": "avenue_0_0",
+      "kind": "avenue",
+      "trees": 12,
+      "stem_triangles": 2916,
+      "foliage_triangles": 4672,
+      "per_tree_min": 580,
+      "per_tree_max": 712,
+      "xy": [
+        [
+          29.083809630823275,
+          16.929691386895573
+        ],
+        [
+          38.015193082942574,
+          20.155417700756168
+        ],
+        [
+          47.018349452753135,
+          23.412714185440272
+        ],
+        [
+          56.34722000845559,
+          26.78975167837148
+        ],
+        [
+          66.04924560350835,
+          30.301870749617866
+        ],
+        [
+          37.408966055457554,
+          8.604410197880028
+        ],
+        [
+          46.31938516009376,
+          11.855364618220069
+        ],
+        [
+          55.35902075218657,
+          15.153463500133105
+        ],
+        [
+          64.75168086238675,
+          18.58036290244282
+        ],
+        [
+          47.05772733292248,
+          29.427092060147096
+        ],
+        [
+          48.16583849977216,
+          6.867750578804335
+        ],
+        [
+          62.00855772545453,
+          11.844322122200579
+        ]
+      ],
+      "height_m": [
+        19.05153131472177,
+        17.628229980448577,
+        16.684588237381135,
+        17.648374329960134,
+        17.187492577691778,
+        17.226517218418408,
+        17.848656351124387,
+        19.59414352287667,
+        17.417144962784366,
+        17.42587219904467,
+        19.037011166660736,
+        18.112765818280877
+      ]
+    },
+    {
+      "group": "avenue_1_0",
+      "kind": "avenue",
+      "trees": 23,
+      "stem_triangles": 5676,
+      "foliage_triangles": 9216,
+      "per_tree_min": 580,
+      "per_tree_max": 712,
+      "xy": [
+        [
+          75.99239157519925,
+          33.90680723942459
+        ],
+        [
+          85.77399027123334,
+          37.39831999061588
+        ],
+        [
+          95.20554398611203,
+          40.76488522012135
+        ],
+        [
+          104.2785035684648,
+          44.00345133362095
+        ],
+        [
+          122.30717578614505,
+          50.4411335749527
+        ],
+        [
+          131.7716786023491,
+          53.8225447727798
+        ],
+        [
+          74.49844799921634,
+          22.13645777692682
+        ],
+        [
+          84.32583805333373,
+          25.698533844960004
+        ],
+        [
+          94.04827541148843,
+          29.190514832575406
+        ],
+        [
+          103.40046942936205,
+          32.5495165417007
+        ],
+        [
+          112.41976677515656,
+          35.78895267206033
+        ],
+        [
+          121.35362978966566,
+          38.99854933389819
+        ],
+        [
+          130.5023908649326,
+          42.28707324870746
+        ],
+        [
+          74.15849435080457,
+          39.04600013466239
+        ],
+        [
+          86.69911618688784,
+          43.523613111116475
+        ],
+        [
+          127.12622270817755,
+          57.965893835893894
+        ],
+        [
+          139.73554425969868,
+          62.47521794090887
+        ],
+        [
+          74.12144540665088,
+          16.199004981819513
+        ],
+        [
+          88.34534161539507,
+          21.351150293754163
+        ],
+        [
+          100.5191677883629,
+          25.75189736945012
+        ],
+        [
+          114.23246966237399,
+          30.709153392556125
+        ],
+        [
+          127.438772968728,
+          35.48650454720439
+        ],
+        [
+          139.9857869936317,
+          40.02823078199471
+        ]
+      ],
+      "height_m": [
+        18.666246864656912,
+        19.917123366602958,
+        19.21282039212614,
+        16.44547550997128,
+        17.059571845599635,
+        18.545453087402493,
+        19.282340167360662,
+        18.036251117629785,
+        16.121474868929212,
+        20.186608413631454,
+        19.08317660723521,
+        17.421532320064504,
+        18.44114456751391,
+        16.765313488363592,
+        17.772263852923867,
+        17.53086610385259,
+        17.53194712118776,
+        19.391448578086887,
+        16.85728497358334,
+        20.181407884380796,
+        20.2121047918407,
+        18.024347128546673,
+        20.290976080204278
+      ]
+    },
+    {
+      "group": "avenue_2_0",
+      "kind": "avenue",
+      "trees": 17,
+      "stem_triangles": 4272,
+      "foliage_triangles": 6976,
+      "per_tree_min": 580,
+      "per_tree_max": 712,
+      "xy": [
+        [
+          141.57393357884814,
+          57.324625694002854
+        ],
+        [
+          151.4709005583756,
+          60.86054465551481
+        ],
+        [
+          161.15978494949874,
+          64.32212132898827
+        ],
+        [
+          170.46658354736218,
+          67.6496291367816
+        ],
+        [
+          140.0321014300649,
+          45.712529530364
+        ],
+        [
+          149.86757942274764,
+          49.247893972218066
+        ],
+        [
+          159.74073207203784,
+          52.79680057658099
+        ],
+        [
+          169.3609856673358,
+          56.25592801079662
+        ],
+        [
+          178.59367465358852,
+          59.576479902895244
+        ],
+        [
+          187.55263720003396,
+          62.79826472386719
+        ],
+        [
+          196.52235964209174,
+          66.02391897371322
+        ],
+        [
+          205.78064453758506,
+          69.3533448519773
+        ],
+        [
+          152.90631002866448,
+          67.1853247710689
+        ],
+        [
+          154.18385565298757,
+          45.16760025951034
+        ],
+        [
+          166.16608968182305,
+          49.5048893174603
+        ],
+        [
+          180.356575761177,
+          54.64275436858931
+        ],
+        [
+          192.92211843917607,
+          59.19045818588785
+        ]
+      ],
+      "height_m": [
+        20.302876785022793,
+        17.109701561058305,
+        20.19732554078043,
+        16.344042548417004,
+        19.931804336693347,
+        20.000613247184795,
+        16.474889752059262,
+        18.938739706433616,
+        18.354935849363372,
+        16.81578540798698,
+        18.329779249077863,
+        16.25142607726131,
+        18.207129289845387,
+        17.069873162365177,
+        16.522347566668927,
+        19.174634785731243,
+        20.299083298381735
+      ]
+    },
+    {
+      "group": "avenue_2_1",
+      "kind": "avenue",
+      "trees": 6,
+      "stem_triangles": 1500,
+      "foliage_triangles": 2400,
+      "per_tree_min": 624,
+      "per_tree_max": 680,
+      "xy": [
+        [
+          179.4635759990617,
+          70.86614050458667
+        ],
+        [
+          188.41353101175744,
+          74.06583553536794
+        ],
+        [
+          197.61068443385193,
+          77.35390637597712
+        ],
+        [
+          207.19331298915796,
+          80.77978828563381
+        ],
+        [
+          166.67798182135255,
+          72.11213076970932
+        ],
+        [
+          178.8390750992992,
+          76.46218855112451
+        ]
+      ],
+      "height_m": [
+        19.956898902174494,
+        16.184869421895534,
+        17.983931449604466,
+        16.150495113358424,
+        16.889773977746586,
+        18.502953246553144
+      ]
+    },
+    {
+      "group": "avenue_3_1",
+      "kind": "avenue",
+      "trees": 14,
+      "stem_triangles": 3336,
+      "foliage_triangles": 5376,
+      "per_tree_min": 580,
+      "per_tree_max": 712,
+      "xy": [
+        [
+          217.05649456993834,
+          84.30597060129337
+        ],
+        [
+          226.918304294205,
+          87.83166246504969
+        ],
+        [
+          236.49768279339074,
+          91.25638244837234
+        ],
+        [
+          245.6917584418332,
+          94.5433529552875
+        ],
+        [
+          254.640749751262,
+          97.7427034528784
+        ],
+        [
+          263.64056558388495,
+          100.95686288513703
+        ],
+        [
+          272.9572037962872,
+          104.27288740086247
+        ],
+        [
+          215.42323846858577,
+          72.82097434597716
+        ],
+        [
+          225.3034248844318,
+          76.37404586044347
+        ],
+        [
+          235.12438964091862,
+          79.90644853945409
+        ],
+        [
+          244.62691159851366,
+          83.32446888367981
+        ],
+        [
+          253.75254638198226,
+          86.60692437108221
+        ],
+        [
+          262.68057949032556,
+          89.81830330126692
+        ],
+        [
+          271.71846786479733,
+          93.05813237374382
+        ]
+      ],
+      "height_m": [
+        19.565043269460276,
+        16.29715385307928,
+        19.30406142690543,
+        17.729234213309283,
+        16.33390320668594,
+        19.260417477214467,
+        18.09620748330392,
+        17.026140598909187,
+        17.351395016043114,
+        16.319469346933136,
+        19.91007656259384,
+        17.302772882592972,
+        16.052582001139168,
+        20.159356978355433
+      ]
+    },
+    {
+      "group": "avenue_4_1",
+      "kind": "avenue",
+      "trees": 15,
+      "stem_triangles": 3672,
+      "foliage_triangles": 5888,
+      "per_tree_min": 580,
+      "per_tree_max": 712,
+      "xy": [
+        [
+          282.6162186345368,
+          107.75074388669461
+        ],
+        [
+          292.5007455541102,
+          111.32300171482524
+        ],
+        [
+          302.28241985240436,
+          114.87558132079702
+        ],
+        [
+          311.70403705884627,
+          118.31213538313604
+        ],
+        [
+          320.76854119794194,
+          121.64323132176735
+        ],
+        [
+          329.67158506182915,
+          124.91130833094269
+        ],
+        [
+          348.27558864372406,
+          131.51605543360623
+        ],
+        [
+          281.1188952985068,
+          96.43710130955677
+        ],
+        [
+          290.84801551099673,
+          99.9740788019072
+        ],
+        [
+          300.7335232751144,
+          103.56142880795721
+        ],
+        [
+          310.4722235473703,
+          107.07977454437923
+        ],
+        [
+          319.85486122190576,
+          110.49810159854043
+        ],
+        [
+          328.8757043503025,
+          113.79186884661658
+        ],
+        [
+          337.7733526881548,
+          117.08525344973991
+        ],
+        [
+          346.8217708373456,
+          120.33480233611796
+        ]
+      ],
+      "height_m": [
+        18.54404982216905,
+        19.894939139473237,
+        16.929374990116298,
+        20.257710375744217,
+        16.377283496037634,
+        19.83690545682167,
+        18.12093529216375,
+        17.82865798631538,
+        16.77315597236666,
+        19.46089825561014,
+        20.251732812406406,
+        16.147458581500295,
+        17.482495783708238,
+        20.07050418198382,
+        19.70687118695734
+      ]
+    },
+    {
+      "group": "avenue_5_1",
+      "kind": "avenue",
+      "trees": 5,
+      "stem_triangles": 1212,
+      "foliage_triangles": 1952,
+      "per_tree_min": 580,
+      "per_tree_max": 712,
+      "xy": [
+        [
+          358.0895241366486,
+          134.9230252693879
+        ],
+        [
+          368.0218624190306,
+          138.37109938310624
+        ],
+        [
+          356.34213693066533,
+          123.69228364469708
+        ],
+        [
+          366.18313732176915,
+          127.1628408214883
+        ],
+        [
+          376.0890401264587,
+          130.64641625493357
+        ]
+      ],
+      "height_m": [
+        17.25612333418802,
+        17.643858616219678,
+        19.991517377353887,
+        18.940483591155633,
+        20.161963137097885
+      ]
+    },
+    {
+      "group": "avenue_5_2",
+      "kind": "avenue",
+      "trees": 1,
+      "stem_triangles": 240,
+      "foliage_triangles": 384,
+      "per_tree_min": 624,
+      "per_tree_max": 624,
+      "xy": [
+        [
+          377.7648308675548,
+          141.75834967920053
+        ]
+      ],
+      "height_m": [
+        17.38248763617734
+      ]
+    },
+    {
+      "group": "woodland_-1_-1",
+      "kind": "woodland",
+      "trees": 5,
+      "stem_triangles": 270,
+      "foliage_triangles": 400,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          -8.121619258658377,
+          -61.267055006769944
+        ],
+        [
+          -5.56977579039369,
+          -68.23926488171803
+        ],
+        [
+          -8.264442813539524,
+          -49.64210258484525
+        ],
+        [
+          -9.748131660103589,
+          -82.09312265738282
+        ],
+        [
+          -3.1731518117973376,
+          -84.36926592571237
+        ]
+      ],
+      "height_m": [
+        11.399241189445618,
+        15.29640108846456,
+        10.843715684822675,
+        16.68893187327367,
+        15.716062950965426
+      ]
+    },
+    {
+      "group": "woodland_-1_0",
+      "kind": "woodland",
+      "trees": 4,
+      "stem_triangles": 216,
+      "foliage_triangles": 320,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          -39.37830093641122,
+          85.82375391826821
+        ],
+        [
+          -32.365973047817484,
+          69.4893304048
+        ],
+        [
+          -48.79864252045388,
+          115.63824728947647
+        ],
+        [
+          -19.821559125809785,
+          28.24720985464905
+        ]
+      ],
+      "height_m": [
+        10.801868550433305,
+        12.299306659500258,
+        11.368548350371508,
+        10.170293201790876
+      ]
+    },
+    {
+      "group": "woodland_-1_1",
+      "kind": "woodland",
+      "trees": 13,
+      "stem_triangles": 702,
+      "foliage_triangles": 1040,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          -27.573799598052318,
+          180.57140982255044
+        ],
+        [
+          -20.551024717094222,
+          174.62757530652266
+        ],
+        [
+          -46.42689347905272,
+          142.52826939870795
+        ],
+        [
+          -25.11969860387545,
+          158.86566156821897
+        ],
+        [
+          -53.5109293612188,
+          144.2007062568798
+        ],
+        [
+          -26.986714489865506,
+          148.01148164135836
+        ],
+        [
+          -13.54461429546565,
+          162.59276443554432
+        ],
+        [
+          -25.780979389338306,
+          166.0012298151461
+        ],
+        [
+          -16.086112517324736,
+          149.47911551433543
+        ],
+        [
+          -41.83195728123299,
+          147.84904651473792
+        ],
+        [
+          -32.142388453431806,
+          173.90287564186366
+        ],
+        [
+          -49.80035704708757,
+          150.3139922095068
+        ],
+        [
+          -1.4151063320156823,
+          152.17843759604807
+        ]
+      ],
+      "height_m": [
+        10.940845757869923,
+        13.084897728562126,
+        13.005790384377477,
+        11.876837133119968,
+        14.250784925186327,
+        14.484425357326012,
+        10.478143490858326,
+        13.345925440908136,
+        10.942953736217895,
+        16.523554745744114,
+        14.037330791009225,
+        14.24243691296728,
+        15.6211449436191
+      ]
+    },
+    {
+      "group": "woodland_0_-1",
+      "kind": "woodland",
+      "trees": 16,
+      "stem_triangles": 864,
+      "foliage_triangles": 1280,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          40.23876960707086,
+          -98.3954484636922
+        ],
+        [
+          22.213061863776666,
+          -75.86528162453425
+        ],
+        [
+          103.79610259313495,
+          -12.737526460066604
+        ],
+        [
+          85.18028772580008,
+          -37.12522751106651
+        ],
+        [
+          83.23386151445736,
+          -51.96385456288846
+        ],
+        [
+          100.26967597708271,
+          -56.77434708509678
+        ],
+        [
+          83.23549448257381,
+          -74.87636989357071
+        ],
+        [
+          76.81911655078072,
+          -33.54710735441142
+        ],
+        [
+          117.31921648051204,
+          -84.04439264812811
+        ],
+        [
+          110.11015478768965,
+          -76.31995265223544
+        ],
+        [
+          79.83940563557674,
+          -27.158098766550765
+        ],
+        [
+          107.58596223929396,
+          -85.19191787345845
+        ],
+        [
+          89.60455861963383,
+          -60.23683949365197
+        ],
+        [
+          38.5670877395151,
+          -5.798594175187878
+        ],
+        [
+          30.976096021240945,
+          -9.272831262144262
+        ],
+        [
+          51.48558044071258,
+          -1.4459323093827088
+        ]
+      ],
+      "height_m": [
+        15.241689020929538,
+        13.484593759364927,
+        14.468310217368163,
+        11.630329149519481,
+        10.978113200282735,
+        14.260997122144753,
+        10.833169698380559,
+        12.185687981828401,
+        11.38959245288012,
+        12.891838441131217,
+        14.08932009197743,
+        11.755714880943732,
+        16.260853052733236,
+        15.498557422047995,
+        11.74782661295477,
+        10.502432478584922
+      ]
+    },
+    {
+      "group": "woodland_0_0",
+      "kind": "woodland",
+      "trees": 10,
+      "stem_triangles": 540,
+      "foliage_triangles": 800,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          55.160561570538206,
+          110.53697922991428
+        ],
+        [
+          43.12154898929566,
+          110.30508536491585
+        ],
+        [
+          62.622050342044105,
+          115.07496962070799
+        ],
+        [
+          70.8384480493994,
+          119.97775112691266
+        ],
+        [
+          30.76388652499144,
+          48.93922599541325
+        ],
+        [
+          2.5703321572627686,
+          19.878897734427884
+        ],
+        [
+          9.844377879546457,
+          25.115984360340065
+        ],
+        [
+          94.78032521673876,
+          8.401918246961728
+        ],
+        [
+          70.62540252559404,
+          1.863664724790052
+        ],
+        [
+          69.16787909818206,
+          8.913431258451656
+        ]
+      ],
+      "height_m": [
+        10.78464767669483,
+        11.324008918474032,
+        13.605289242184503,
+        16.718207336016626,
+        13.040493790497246,
+        13.511165149223594,
+        13.733736785987347,
+        14.23277909341926,
+        13.443831825438451,
+        12.861966779915214
+      ]
+    },
+    {
+      "group": "woodland_0_1",
+      "kind": "woodland",
+      "trees": 50,
+      "stem_triangles": 2700,
+      "foliage_triangles": 4000,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          75.21895865261877,
+          188.7790865412901
+        ],
+        [
+          92.41897483587871,
+          121.04944174934954
+        ],
+        [
+          96.05391110294346,
+          154.84821870904224
+        ],
+        [
+          99.92880759170856,
+          197.74162898928995
+        ],
+        [
+          70.85534554233914,
+          163.9067844629091
+        ],
+        [
+          89.97750900770026,
+          161.58538399843192
+        ],
+        [
+          105.2906831019296,
+          175.6947354826322
+        ],
+        [
+          4.174603337657828,
+          166.6635835587935
+        ],
+        [
+          45.37924164926565,
+          169.76716451441564
+        ],
+        [
+          49.495824853419464,
+          126.08246163459242
+        ],
+        [
+          73.47277116170952,
+          153.2896997112574
+        ],
+        [
+          42.71548240959784,
+          141.63655150850317
+        ],
+        [
+          44.93649347453312,
+          149.73123028343178
+        ],
+        [
+          13.440001175322308,
+          164.03016761274384
+        ],
+        [
+          63.535061994563804,
+          147.6205740244419
+        ],
+        [
+          88.23163649475211,
+          144.94769020710447
+        ],
+        [
+          17.894611520363455,
+          172.0364598557756
+        ],
+        [
+          43.965108693255985,
+          203.32615826798377
+        ],
+        [
+          109.6380600730289,
+          201.90109379100574
+        ],
+        [
+          67.33747773826462,
+          138.77995986775178
+        ],
+        [
+          59.18825709891284,
+          154.08861176178868
+        ],
+        [
+          111.49875009788579,
+          218.58755852140658
+        ],
+        [
+          51.35178562909944,
+          154.991016255548
+        ],
+        [
+          78.13432128151484,
+          136.0777851827278
+        ],
+        [
+          36.20536474772621,
+          122.68663180414416
+        ],
+        [
+          2.3737179476784434,
+          157.97128853839712
+        ],
+        [
+          108.58457478391512,
+          159.0634869178014
+        ],
+        [
+          81.80740056101283,
+          155.19105731490845
+        ],
+        [
+          87.47957029340515,
+          171.29080954017525
+        ],
+        [
+          35.91151853798412,
+          135.66996610094733
+        ],
+        [
+          38.98219273810794,
+          189.24460924046534
+        ],
+        [
+          97.90488463505991,
+          139.15864661784929
+        ],
+        [
+          51.18083746572347,
+          146.76405240113954
+        ],
+        [
+          113.26056137177,
+          175.35031295357328
+        ],
+        [
+          53.8373588169396,
+          133.2115372584641
+        ],
+        [
+          38.417669995963436,
+          198.49348579066475
+        ],
+        [
+          34.70374412388479,
+          147.1727569766608
+        ],
+        [
+          104.79792261582654,
+          149.11665594175525
+        ],
+        [
+          85.61836613028373,
+          190.79945646474317
+        ],
+        [
+          88.81777075494227,
+          136.42878040724142
+        ],
+        [
+          82.23861486282595,
+          165.15549832317208
+        ],
+        [
+          118.42035294785569,
+          203.48309194499788
+        ],
+        [
+          102.68452878942969,
+          168.98235100616898
+        ],
+        [
+          96.8082753566323,
+          162.20746740363185
+        ],
+        [
+          29.80845991996027,
+          194.1901331837998
+        ],
+        [
+          40.834830791484436,
+          179.0204887046259
+        ],
+        [
+          59.96876130847913,
+          175.97108305755432
+        ],
+        [
+          95.031395692931,
+          128.82597193124002
+        ],
+        [
+          70.78230472884312,
+          182.14445752666063
+        ],
+        [
+          79.00648145679591,
+          128.12218206499838
+        ]
+      ],
+      "height_m": [
+        13.361540399818143,
+        11.681365023776591,
+        14.417488451437372,
+        14.229737609772469,
+        14.798597433339154,
+        10.165045287177215,
+        12.861116798863437,
+        11.605537438611835,
+        14.358984427625764,
+        10.529251214225516,
+        14.162298637632443,
+        11.29451802593801,
+        10.07002182997066,
+        11.976022808191244,
+        10.664656891099687,
+        14.792030202106606,
+        16.36494874354667,
+        14.386824919775526,
+        10.159429270346191,
+        15.118499236945073,
+        13.795047816597409,
+        13.391429335033596,
+        10.918460938718546,
+        11.025741135799484,
+        14.144274011128333,
+        14.940748258713917,
+        14.767234066813984,
+        15.887455484149633,
+        16.37973258027283,
+        12.001773174891538,
+        12.586596579466391,
+        12.98042689957579,
+        10.315622898096905,
+        15.590684424810895,
+        12.103770313145018,
+        12.679295809484119,
+        13.247104944125113,
+        13.135367495396128,
+        12.301907540761,
+        16.594149480409342,
+        13.96445375287755,
+        14.540932681261811,
+        15.776543354709442,
+        16.568262335795037,
+        16.922971003518,
+        15.403232101777402,
+        16.53742546465616,
+        15.632302846387788,
+        14.309932836560371,
+        10.586389580619885
+      ]
+    },
+    {
+      "group": "woodland_1_-1",
+      "kind": "woodland",
+      "trees": 8,
+      "stem_triangles": 432,
+      "foliage_triangles": 640,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          198.4821273056029,
+          -21.621731477486648
+        ],
+        [
+          204.0737071611801,
+          -9.645938574933417
+        ],
+        [
+          214.13941937052869,
+          -4.782763549315725
+        ],
+        [
+          156.209980431975,
+          -98.8225145493287
+        ],
+        [
+          182.7000844917527,
+          -85.67598295162422
+        ],
+        [
+          208.9103224767501,
+          -80.80458965129017
+        ],
+        [
+          141.85896109606767,
+          -88.52376229876518
+        ],
+        [
+          123.08363112398891,
+          -107.27160424793217
+        ]
+      ],
+      "height_m": [
+        13.259505436306426,
+        14.293785838211004,
+        12.17833963561802,
+        10.99877707175245,
+        10.398845709265574,
+        12.67834711549846,
+        11.524324363418486,
+        12.409608981875213
+      ]
+    },
+    {
+      "group": "woodland_1_0",
+      "kind": "woodland",
+      "trees": 37,
+      "stem_triangles": 1998,
+      "foliage_triangles": 2960,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          204.9172755408418,
+          93.78398938265086
+        ],
+        [
+          138.49429584159196,
+          101.08361501137766
+        ],
+        [
+          162.56065071275634,
+          105.84748067967666
+        ],
+        [
+          189.20024778076979,
+          97.8757822293571
+        ],
+        [
+          181.35436395195694,
+          112.16360723621773
+        ],
+        [
+          149.43191600225424,
+          106.99087705743894
+        ],
+        [
+          151.48719933065797,
+          115.67773023015825
+        ],
+        [
+          130.40177972382554,
+          89.20998812943655
+        ],
+        [
+          158.50876458617077,
+          118.23640923226736
+        ],
+        [
+          169.80838699003607,
+          107.71523997078026
+        ],
+        [
+          185.97144369031267,
+          89.58972131618566
+        ],
+        [
+          174.8835083075843,
+          93.45981349598911
+        ],
+        [
+          154.5530319141376,
+          38.83692345903789
+        ],
+        [
+          138.77036918368273,
+          28.64304155087477
+        ],
+        [
+          210.88879054137013,
+          52.9391772439473
+        ],
+        [
+          221.2950015814663,
+          12.920326512788378
+        ],
+        [
+          163.2887136145193,
+          34.83265665074808
+        ],
+        [
+          213.58406690553738,
+          59.62855227635103
+        ],
+        [
+          208.8185789155374,
+          38.435100765442314
+        ],
+        [
+          145.945274055779,
+          30.554223029075587
+        ],
+        [
+          221.29016848204895,
+          56.45725660072205
+        ],
+        [
+          233.12571137013072,
+          33.362460294484904
+        ],
+        [
+          166.76631023758588,
+          15.462737544273203
+        ],
+        [
+          183.17189161448314,
+          46.59949123539987
+        ],
+        [
+          220.31049771309802,
+          2.6772356344470367
+        ],
+        [
+          192.29160540089086,
+          23.147603852721332
+        ],
+        [
+          183.1353303242464,
+          21.06780508336511
+        ],
+        [
+          211.12693733474293,
+          9.69607586748782
+        ],
+        [
+          201.72498136012797,
+          22.136756891482648
+        ],
+        [
+          228.77917682742356,
+          59.04878922898371
+        ],
+        [
+          187.86454212011498,
+          39.2460434523684
+        ],
+        [
+          214.95000321876728,
+          46.192620742142424
+        ],
+        [
+          201.7842278401283,
+          40.3531316606433
+        ],
+        [
+          194.18406494280455,
+          14.654416621270663
+        ],
+        [
+          207.63535658382062,
+          0.7793554315555085
+        ],
+        [
+          177.4868272030045,
+          38.51887037129616
+        ],
+        [
+          174.78390827216825,
+          23.043526145896926
+        ]
+      ],
+      "height_m": [
+        13.966202891141435,
+        14.38209168650565,
+        10.25292621143486,
+        14.721417510081356,
+        12.387478653090602,
+        13.317090633855228,
+        13.4603575632451,
+        14.695947102537007,
+        12.179171058553846,
+        14.992721557287409,
+        15.072597676865843,
+        13.115395627036403,
+        16.881616141763043,
+        10.269326421106223,
+        10.410079734035499,
+        13.892053081178364,
+        14.557783469178375,
+        16.11377104197245,
+        11.674678750003498,
+        13.393063605913248,
+        14.612186961911268,
+        14.93897933405339,
+        13.183874407047352,
+        12.128713909088631,
+        10.280774238943314,
+        14.93667687135945,
+        10.72196595925557,
+        13.93345332075053,
+        10.416562314089273,
+        10.014138976910804,
+        14.121212242781986,
+        14.308108091534855,
+        11.791021854035243,
+        11.515890537570593,
+        12.422943540940432,
+        14.412204273570008,
+        13.760088341740374
+      ]
+    },
+    {
+      "group": "woodland_1_1",
+      "kind": "woodland",
+      "trees": 34,
+      "stem_triangles": 1836,
+      "foliage_triangles": 2720,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          231.64965979078016,
+          148.8727067584428
+        ],
+        [
+          196.59347918718217,
+          214.42896368133967
+        ],
+        [
+          220.4484888721617,
+          204.1298561583427
+        ],
+        [
+          207.39143609099443,
+          175.63373610811465
+        ],
+        [
+          194.16081432503188,
+          196.90038576086553
+        ],
+        [
+          209.4926520274054,
+          201.2942484299823
+        ],
+        [
+          226.74656543452187,
+          170.7640665559506
+        ],
+        [
+          221.0734339006617,
+          148.67386551406614
+        ],
+        [
+          207.6957630262607,
+          182.53086210016858
+        ],
+        [
+          187.6545379700859,
+          205.901911838141
+        ],
+        [
+          206.08080517631942,
+          210.27723525378659
+        ],
+        [
+          201.66750263502982,
+          199.56385365955998
+        ],
+        [
+          237.449557747506,
+          137.78574440546709
+        ],
+        [
+          211.3356868805211,
+          217.52582589884312
+        ],
+        [
+          236.73051253319608,
+          222.06033883730828
+        ],
+        [
+          179.17640942765814,
+          227.63195359865526
+        ],
+        [
+          191.24506879121617,
+          232.87243228002336
+        ],
+        [
+          155.58453878066186,
+          219.47227625581337
+        ],
+        [
+          134.47925607365244,
+          124.8308618717648
+        ],
+        [
+          147.89407675033223,
+          224.51584432805788
+        ],
+        [
+          125.03606252931999,
+          123.56385170590872
+        ],
+        [
+          125.52443718983574,
+          205.92074814578484
+        ],
+        [
+          141.39336128525994,
+          233.00021680746644
+        ],
+        [
+          142.92000607705438,
+          127.50299067824758
+        ],
+        [
+          126.47137118027933,
+          141.51206776588634
+        ],
+        [
+          127.78379267617731,
+          131.08282999826517
+        ],
+        [
+          131.21163903977762,
+          218.4800846750206
+        ],
+        [
+          150.95070083830282,
+          233.42519169851712
+        ],
+        [
+          122.06016716018146,
+          215.75691096015473
+        ],
+        [
+          130.7655012306076,
+          226.0301320575172
+        ],
+        [
+          145.87920627718802,
+          211.6495332451154
+        ],
+        [
+          134.17021468782312,
+          208.59695420525858
+        ],
+        [
+          139.50164859184153,
+          221.907066507957
+        ],
+        [
+          162.8681418319217,
+          125.88689534343841
+        ]
+      ],
+      "height_m": [
+        11.057474630654074,
+        12.821440642711746,
+        10.063542883314241,
+        11.067205119775707,
+        12.883028377554906,
+        16.981756533638276,
+        12.705235018693813,
+        10.497371860376084,
+        14.57143819475314,
+        13.623406413571374,
+        13.750642435424712,
+        15.430357387640464,
+        11.785884250944878,
+        10.684146117583516,
+        11.87079294911346,
+        10.717359238234943,
+        12.35396859958701,
+        11.5610981181107,
+        13.07254381957944,
+        15.750733142379529,
+        14.830162652514606,
+        12.98733882045041,
+        11.975589916996036,
+        14.910098180736323,
+        16.43357204002689,
+        15.424767817483582,
+        11.581009310969208,
+        10.778433124373942,
+        16.14356933191903,
+        16.30241444091837,
+        13.093029147772889,
+        13.604214763311376,
+        12.10048743971633,
+        12.780539818505655
+      ]
+    },
+    {
+      "group": "woodland_1_2",
+      "kind": "woodland",
+      "trees": 18,
+      "stem_triangles": 972,
+      "foliage_triangles": 1440,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          227.0061514503721,
+          330.5371020542033
+        ],
+        [
+          230.20247664595115,
+          324.3377593868893
+        ],
+        [
+          222.08931781928322,
+          324.4644854034959
+        ],
+        [
+          212.92237524736976,
+          327.2185812194376
+        ],
+        [
+          235.54075295807826,
+          279.6369119966263
+        ],
+        [
+          236.33459647513766,
+          269.2030909575315
+        ],
+        [
+          203.58594530900575,
+          335.49512737546996
+        ],
+        [
+          219.66946353743802,
+          314.9581313967116
+        ],
+        [
+          225.7322855865527,
+          309.7686359477498
+        ],
+        [
+          203.34294540278734,
+          317.9285873607313
+        ],
+        [
+          232.02737581065836,
+          287.2843890154779
+        ],
+        [
+          205.0049648953298,
+          245.20445932954922
+        ],
+        [
+          233.48600571324596,
+          258.7260480191806
+        ],
+        [
+          237.1938565411324,
+          318.7822385117962
+        ],
+        [
+          238.33786392402516,
+          305.2472436675107
+        ],
+        [
+          201.89863954971682,
+          326.2327510866799
+        ],
+        [
+          172.58540171044058,
+          251.29974493142953
+        ],
+        [
+          222.39163828372634,
+          246.89915993566353
+        ]
+      ],
+      "height_m": [
+        10.322099767910595,
+        15.337603674982038,
+        10.675998910991716,
+        16.25300576804126,
+        11.53877823072362,
+        15.139433083261691,
+        16.048444493991948,
+        13.449582324049974,
+        11.264144744161312,
+        15.394548201493173,
+        12.677848830432701,
+        14.147066119884645,
+        14.042740648335126,
+        11.288771718619135,
+        14.414807684237058,
+        12.893332211655185,
+        16.618959941046622,
+        13.00142666445232
+      ]
+    },
+    {
+      "group": "woodland_1_3",
+      "kind": "woodland",
+      "trees": 3,
+      "stem_triangles": 162,
+      "foliage_triangles": 240,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          232.47871908552165,
+          451.8296047514816
+        ],
+        [
+          234.00858336770068,
+          459.41992511731615
+        ],
+        [
+          239.96596878483066,
+          452.6744479953111
+        ]
+      ],
+      "height_m": [
+        11.777932396707804,
+        15.94724561875475,
+        12.275352847232202
+      ]
+    },
+    {
+      "group": "woodland_2_-1",
+      "kind": "woodland",
+      "trees": 9,
+      "stem_triangles": 486,
+      "foliage_triangles": 720,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          343.2413250883819,
+          -17.96461053205408
+        ],
+        [
+          342.23118105670903,
+          -2.459517100178431
+        ],
+        [
+          356.42976640623584,
+          -35.06459821063292
+        ],
+        [
+          349.4153955313795,
+          -32.37862521863924
+        ],
+        [
+          356.43561985809106,
+          -12.399254681559356
+        ],
+        [
+          356.9885314374162,
+          -27.755852510089483
+        ],
+        [
+          355.2849252671422,
+          -46.07082338391798
+        ],
+        [
+          346.37390334382866,
+          -25.25007325093452
+        ],
+        [
+          335.6971938664764,
+          -10.587330908436655
+        ]
+      ],
+      "height_m": [
+        15.6049073850294,
+        14.6460727390457,
+        16.453697921202696,
+        14.781606615053018,
+        14.30072007827528,
+        10.593213807236378,
+        10.814578813968883,
+        10.740805942241703,
+        10.068590288366593
+      ]
+    },
+    {
+      "group": "woodland_2_0",
+      "kind": "woodland",
+      "trees": 13,
+      "stem_triangles": 702,
+      "foliage_triangles": 1040,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          353.7131715235983,
+          8.7364173729365
+        ],
+        [
+          357.6340773200519,
+          14.355084000053353
+        ],
+        [
+          345.4759711716795,
+          4.012398583251695
+        ],
+        [
+          278.55796642035205,
+          69.90931133876163
+        ],
+        [
+          280.9171128517976,
+          59.50799282148506
+        ],
+        [
+          292.0767785592737,
+          27.998570313302928
+        ],
+        [
+          287.3574701062017,
+          47.058035034850214
+        ],
+        [
+          277.32662628589094,
+          78.71264492620908
+        ],
+        [
+          299.44007732347404,
+          14.62232205239845
+        ],
+        [
+          291.25563127959913,
+          39.564967127789814
+        ],
+        [
+          252.41862488043563,
+          113.74011124430872
+        ],
+        [
+          259.3954665827812,
+          116.89553734017385
+        ],
+        [
+          244.78026324360508,
+          107.27711599881945
+        ]
+      ],
+      "height_m": [
+        15.204081767564427,
+        12.46698552835609,
+        15.975803567805272,
+        14.13486285136236,
+        10.948459978654082,
+        13.999146095965264,
+        15.057489725697334,
+        13.019240535942886,
+        11.111860943607082,
+        12.27028220403777,
+        14.530676912576045,
+        13.954738043856981,
+        10.382931530015014
+      ]
+    },
+    {
+      "group": "woodland_2_1",
+      "kind": "woodland",
+      "trees": 3,
+      "stem_triangles": 162,
+      "foliage_triangles": 240,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          250.11232529817488,
+          121.78718059278214
+        ],
+        [
+          241.78746514945362,
+          132.3293851013166
+        ],
+        [
+          256.6881347151204,
+          126.49568670481061
+        ]
+      ],
+      "height_m": [
+        12.461370578801912,
+        10.817381546903837,
+        15.617778725631542
+      ]
+    },
+    {
+      "group": "woodland_2_2",
+      "kind": "woodland",
+      "trees": 5,
+      "stem_triangles": 270,
+      "foliage_triangles": 400,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          295.87783934247403,
+          325.75701395057933
+        ],
+        [
+          244.90025378409894,
+          288.8222600774243
+        ],
+        [
+          252.97979130809557,
+          269.2559901740054
+        ],
+        [
+          250.66996387604564,
+          259.0334469861353
+        ],
+        [
+          246.923771199341,
+          273.07811376618304
+        ]
+      ],
+      "height_m": [
+        11.551795272995422,
+        15.5771710187774,
+        14.08449178339372,
+        10.737438460343004,
+        14.914336865861717
+      ]
+    },
+    {
+      "group": "woodland_2_3",
+      "kind": "woodland",
+      "trees": 5,
+      "stem_triangles": 270,
+      "foliage_triangles": 400,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          342.69378072132463,
+          423.11475754052776
+        ],
+        [
+          327.9973321956867,
+          429.9234365803957
+        ],
+        [
+          338.406540591421,
+          429.8795307288112
+        ],
+        [
+          242.85084948593072,
+          476.93804039388544
+        ],
+        [
+          240.6138464921489,
+          465.2287640907814
+        ]
+      ],
+      "height_m": [
+        11.368887470470204,
+        12.35792596603608,
+        12.859719143808455,
+        13.394197729313158,
+        15.834847803685056
+      ]
+    },
+    {
+      "group": "woodland_3_-1",
+      "kind": "woodland",
+      "trees": 57,
+      "stem_triangles": 3078,
+      "foliage_triangles": 4560,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          439.98879080742137,
+          -69.6231671573918
+        ],
+        [
+          392.08407446172674,
+          -46.85393453210756
+        ],
+        [
+          404.12288688568276,
+          -117.61315588646788
+        ],
+        [
+          412.93334143920083,
+          -60.93135331504071
+        ],
+        [
+          369.06626571684313,
+          -47.51074034405872
+        ],
+        [
+          416.59435220746843,
+          -104.58658150503967
+        ],
+        [
+          431.9804244688315,
+          -31.60364258922344
+        ],
+        [
+          360.32765294754245,
+          -19.541446638830436
+        ],
+        [
+          411.43367444685936,
+          -116.91666697355993
+        ],
+        [
+          401.2036436464994,
+          -10.109748734553492
+        ],
+        [
+          401.3061968522288,
+          -46.75622363214006
+        ],
+        [
+          432.0134549902528,
+          -75.55344936101147
+        ],
+        [
+          382.15458927764524,
+          -2.4512039601731885
+        ],
+        [
+          425.3522465022511,
+          -18.783375210232194
+        ],
+        [
+          444.27791085730877,
+          -96.07270016349155
+        ],
+        [
+          377.7615192836245,
+          -44.51864235451522
+        ],
+        [
+          388.695693049469,
+          -61.90637971115157
+        ],
+        [
+          401.57089660863835,
+          -69.39913117138616
+        ],
+        [
+          412.32466666495674,
+          -6.4254156020024595
+        ],
+        [
+          387.9877527635552,
+          -54.152324796388015
+        ],
+        [
+          415.3230964336938,
+          -38.83758932569293
+        ],
+        [
+          423.57689534683044,
+          -99.67232968756504
+        ],
+        [
+          393.46288443189644,
+          -11.580257279116964
+        ],
+        [
+          439.93036988490894,
+          -79.31026903196852
+        ],
+        [
+          388.01770521511634,
+          -6.717626041393004
+        ],
+        [
+          396.9049530380601,
+          -40.97625756110098
+        ],
+        [
+          429.98541543015244,
+          -58.02215963209295
+        ],
+        [
+          372.00047792664304,
+          -12.924240459807763
+        ],
+        [
+          445.6215334998982,
+          -73.97913705219848
+        ],
+        [
+          426.43935128348187,
+          -3.239218821481799
+        ],
+        [
+          360.3871854768068,
+          -53.76197166533406
+        ],
+        [
+          363.1553571702367,
+          -37.542090590308916
+        ],
+        [
+          381.18468715038443,
+          -58.46941436913448
+        ],
+        [
+          402.7518650683678,
+          -89.37217551234933
+        ],
+        [
+          395.7929111362082,
+          -32.811571196969794
+        ],
+        [
+          403.8512910491292,
+          -108.87222292282969
+        ],
+        [
+          386.45632743899915,
+          -70.84405423236329
+        ],
+        [
+          387.8959664397772,
+          -22.24291216337943
+        ],
+        [
+          414.62442770571977,
+          -74.95037638278941
+        ],
+        [
+          371.99041096479186,
+          -31.862514640012023
+        ],
+        [
+          370.3793823086004,
+          -60.82549391744777
+        ],
+        [
+          406.86209740258323,
+          -30.675685397038492
+        ],
+        [
+          430.62572887752555,
+          -99.74563838591216
+        ],
+        [
+          398.96783139771907,
+          -53.67413742517013
+        ],
+        [
+          422.4461512813738,
+          -50.683169240603206
+        ],
+        [
+          443.25065110827853,
+          -62.57251678889766
+        ],
+        [
+          438.91232731623904,
+          -55.22747484050794
+        ],
+        [
+          377.33479499880934,
+          -37.403294578659114
+        ],
+        [
+          377.51269670209854,
+          -21.987441399222845
+        ],
+        [
+          435.06117213158063,
+          -64.09753195965568
+        ],
+        [
+          396.32940243773413,
+          -22.85545945701797
+        ],
+        [
+          411.3525201358303,
+          -47.4957375800886
+        ],
+        [
+          431.5125830357639,
+          -47.09720743837711
+        ],
+        [
+          418.74690540488007,
+          -21.647091720216252
+        ],
+        [
+          383.9188129966569,
+          -40.66790314490605
+        ],
+        [
+          421.3146351639752,
+          -60.294759559338054
+        ],
+        [
+          412.46053519039594,
+          -91.43125927272344
+        ]
+      ],
+      "height_m": [
+        10.688341607457978,
+        16.20561701487128,
+        10.236302922950523,
+        16.861171880368694,
+        12.633928011409157,
+        11.485852914757182,
+        15.967577420937824,
+        15.364468398778428,
+        16.583696689724317,
+        11.889192832240273,
+        16.071399625233646,
+        15.587562959786325,
+        12.529263871561751,
+        10.331100870157414,
+        14.028302569456727,
+        14.756331662551439,
+        14.38238520305086,
+        15.21787545705845,
+        16.986236493616257,
+        14.31809854086099,
+        15.698863104716523,
+        14.752735057973267,
+        13.90078416156143,
+        12.919718154777499,
+        10.134317973657087,
+        10.654143522180462,
+        12.955876106682735,
+        13.506191551382088,
+        11.131679371556109,
+        11.515032073233158,
+        11.318353442544321,
+        12.900050600477535,
+        11.93432019742008,
+        14.782911101657726,
+        15.000600888752281,
+        15.75540543715461,
+        11.454273803286092,
+        15.712069493096518,
+        13.628562492413339,
+        13.604208652416231,
+        11.305754027273787,
+        13.951367903145956,
+        16.163801461288678,
+        12.863780935245096,
+        15.478260840090204,
+        16.772634361724844,
+        13.579049062790116,
+        10.447533836886908,
+        16.73585707649081,
+        15.060701283950031,
+        14.073069777511856,
+        16.271076017609502,
+        15.044751715258705,
+        10.539396281683516,
+        15.406171227759804,
+        13.191853657119584,
+        15.045525019324439
+      ]
+    },
+    {
+      "group": "woodland_3_0",
+      "kind": "woodland",
+      "trees": 25,
+      "stem_triangles": 1350,
+      "foliage_triangles": 2000,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          419.66120008638865,
+          19.546534979350497
+        ],
+        [
+          402.7649440264864,
+          20.454430161785695
+        ],
+        [
+          404.404989980231,
+          27.99447367613689
+        ],
+        [
+          399.38777545300144,
+          32.994935799447234
+        ],
+        [
+          415.0324086204848,
+          67.12458443582753
+        ],
+        [
+          383.4551097143095,
+          10.476141391943656
+        ],
+        [
+          399.6614614618556,
+          8.73893696918472
+        ],
+        [
+          390.2513725939454,
+          113.8111294774287
+        ],
+        [
+          411.45700665346203,
+          14.312436181799086
+        ],
+        [
+          403.0000209700969,
+          1.449557681790452
+        ],
+        [
+          384.6245537280615,
+          20.272321142188616
+        ],
+        [
+          418.33174550509506,
+          36.16677228461472
+        ],
+        [
+          389.27820010038056,
+          26.899126411541886
+        ],
+        [
+          416.60438227783226,
+          44.75696565695034
+        ],
+        [
+          415.3837382641482,
+          4.372827197373198
+        ],
+        [
+          403.49739716927354,
+          105.23984073339614
+        ],
+        [
+          402.78603737877927,
+          91.15235675172931
+        ],
+        [
+          415.3367595319379,
+          54.629373937423225
+        ],
+        [
+          370.6506725396964,
+          16.739800656089074
+        ],
+        [
+          405.4906200269079,
+          36.37930182778044
+        ],
+        [
+          391.8210494095967,
+          14.890682525981532
+        ],
+        [
+          361.568841899362,
+          2.4271960935638646
+        ],
+        [
+          372.7018560939148,
+          4.905550982395027
+        ],
+        [
+          413.6208810439882,
+          24.707772729560162
+        ],
+        [
+          422.80113562134295,
+          12.272844000602731
+        ]
+      ],
+      "height_m": [
+        15.263945124855326,
+        16.499595960092428,
+        15.508164053671411,
+        13.717873538863332,
+        12.75484534375551,
+        10.199229065382175,
+        10.19095768649858,
+        14.786519488447388,
+        13.08527613781892,
+        13.77451115719339,
+        14.788967945757829,
+        16.544910131610745,
+        16.380978612875953,
+        16.782140544369533,
+        11.500578593461917,
+        14.359448410968232,
+        10.564697911240454,
+        16.150184672997135,
+        16.47482822164492,
+        12.99057856024824,
+        15.079788535941166,
+        12.88069797362903,
+        11.760071617907881,
+        14.359953022004179,
+        13.87021104915653
+      ]
+    },
+    {
+      "group": "woodland_3_1",
+      "kind": "woodland",
+      "trees": 5,
+      "stem_triangles": 270,
+      "foliage_triangles": 400,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          399.6111645754389,
+          126.2453686006298
+        ],
+        [
+          387.4328795450844,
+          229.48570585828912
+        ],
+        [
+          383.14001658092917,
+          239.10352057602915
+        ],
+        [
+          392.38406110555314,
+          212.33685949252666
+        ],
+        [
+          402.7282430424708,
+          187.4481086136412
+        ]
+      ],
+      "height_m": [
+        12.501920559644187,
+        14.212316602230239,
+        15.167958567603147,
+        15.319275712556221,
+        15.363816284778894
+      ]
+    },
+    {
+      "group": "woodland_3_2",
+      "kind": "woodland",
+      "trees": 3,
+      "stem_triangles": 162,
+      "foliage_triangles": 240,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          439.845392295575,
+          344.61350193366445
+        ],
+        [
+          372.9686139769293,
+          269.05590023176495
+        ],
+        [
+          379.1998706444511,
+          247.75805662456864
+        ]
+      ],
+      "height_m": [
+        14.34229413916704,
+        15.673176167066291,
+        13.397282074410722
+      ]
+    },
+    {
+      "group": "woodland_3_3",
+      "kind": "woodland",
+      "trees": 38,
+      "stem_triangles": 2052,
+      "foliage_triangles": 3040,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          420.57192474206306,
+          438.2096125334913
+        ],
+        [
+          444.4851018153046,
+          414.62914496834406
+        ],
+        [
+          432.193211780022,
+          402.9224348474704
+        ],
+        [
+          427.48396969456405,
+          468.40804049826284
+        ],
+        [
+          392.55831616159634,
+          440.29332149587424
+        ],
+        [
+          451.2837694089973,
+          422.68558822784917
+        ],
+        [
+          408.82510931434626,
+          462.5521586178381
+        ],
+        [
+          413.9880745730384,
+          443.3894100262044
+        ],
+        [
+          428.9031527739712,
+          384.582761880886
+        ],
+        [
+          428.35004051700275,
+          434.97647833819326
+        ],
+        [
+          435.3855369482131,
+          367.3214075592509
+        ],
+        [
+          428.20972833131054,
+          450.49684213397506
+        ],
+        [
+          420.82847669963,
+          430.37137951634134
+        ],
+        [
+          438.2007844315105,
+          425.89413424223164
+        ],
+        [
+          449.01336494853945,
+          434.3782362284639
+        ],
+        [
+          438.7166371121384,
+          447.51105920801535
+        ],
+        [
+          434.57417485207,
+          476.3834695113082
+        ],
+        [
+          434.32859974218616,
+          466.4179832222552
+        ],
+        [
+          436.49763914075453,
+          440.66252122368553
+        ],
+        [
+          415.0901173352676,
+          472.71778306415024
+        ],
+        [
+          418.0761857685249,
+          466.4906105449079
+        ],
+        [
+          439.9184840524377,
+          362.00992987446693
+        ],
+        [
+          385.95798103794846,
+          431.9129938441117
+        ],
+        [
+          447.44519247849314,
+          470.4339165181767
+        ],
+        [
+          441.29163538746656,
+          399.87398974649767
+        ],
+        [
+          402.10665609896773,
+          435.3758725890142
+        ],
+        [
+          426.99299897843116,
+          477.83283439219264
+        ],
+        [
+          363.17054663718255,
+          421.4179479436216
+        ],
+        [
+          434.1393138407482,
+          395.16522248777517
+        ],
+        [
+          440.5787121487906,
+          388.84952162802296
+        ],
+        [
+          420.9692724548733,
+          415.3439144973329
+        ],
+        [
+          376.89701358394404,
+          428.2077046408447
+        ],
+        [
+          442.7138908646818,
+          377.772039953853
+        ],
+        [
+          425.5694170525271,
+          420.84537499658967
+        ],
+        [
+          398.1880592464119,
+          426.1268440250999
+        ],
+        [
+          419.1313785607682,
+          459.32126707459184
+        ],
+        [
+          401.04738744573655,
+          447.4126663105614
+        ],
+        [
+          415.33588096749594,
+          450.5432077758934
+        ]
+      ],
+      "height_m": [
+        12.695642866381277,
+        13.522450611457211,
+        14.00535257903342,
+        15.199518007756918,
+        14.362113863006087,
+        16.272777002769537,
+        12.571451136986596,
+        11.791443456095402,
+        14.371515606240088,
+        14.058471226871763,
+        14.594023862516895,
+        12.154290580938115,
+        10.292939377589875,
+        14.439536395933967,
+        11.037419789816889,
+        16.899977327318034,
+        13.580370309811503,
+        10.517969026852642,
+        14.621522386058803,
+        11.121231031913554,
+        13.387508836042299,
+        12.665957162431342,
+        16.738150420025143,
+        11.34153397176764,
+        15.163885333845828,
+        16.591049784744012,
+        13.020045578724822,
+        15.9154147394935,
+        12.581405869395262,
+        10.675152010661057,
+        13.944952806791552,
+        15.745496461191493,
+        15.559582918986896,
+        14.170480070126835,
+        16.07954457791489,
+        11.34364617226731,
+        10.85744604951552,
+        16.963012027451885
+      ]
+    },
+    {
+      "group": "woodland_3_4",
+      "kind": "woodland",
+      "trees": 12,
+      "stem_triangles": 648,
+      "foliage_triangles": 960,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          437.9881034647887,
+          495.199908158708
+        ],
+        [
+          409.9487403836307,
+          493.2289975167074
+        ],
+        [
+          396.8208412605912,
+          507.54795263910313
+        ],
+        [
+          430.5566361597587,
+          500.4555740079528
+        ],
+        [
+          415.4885121830115,
+          510.60268712876086
+        ],
+        [
+          419.7869480347556,
+          496.36186112731366
+        ],
+        [
+          434.08378272060605,
+          485.0875250922053
+        ],
+        [
+          408.57299511807355,
+          485.60839882671945
+        ],
+        [
+          428.50448996505315,
+          491.1451760675153
+        ],
+        [
+          441.9470770242692,
+          483.64932746011084
+        ],
+        [
+          410.98606679097213,
+          502.45827130685535
+        ],
+        [
+          412.8084038268031,
+          480.1116321220169
+        ]
+      ],
+      "height_m": [
+        10.020707747057584,
+        16.426448957500806,
+        11.568757241863427,
+        14.037920885471324,
+        14.706438637644416,
+        11.603076538000435,
+        10.71313283930454,
+        11.001669035546353,
+        12.627095068097955,
+        13.633875795465283,
+        10.923998454327615,
+        10.557823252411227
+      ]
+    },
+    {
+      "group": "woodland_4_0",
+      "kind": "woodland",
+      "trees": 18,
+      "stem_triangles": 972,
+      "foliage_triangles": 1440,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          575.3469375193565,
+          105.80826824263634
+        ],
+        [
+          585.8992053387256,
+          104.3907975596329
+        ],
+        [
+          583.3567379763334,
+          75.67291082953342
+        ],
+        [
+          587.1799872639784,
+          81.95433326961135
+        ],
+        [
+          567.1823683173658,
+          118.12989046831264
+        ],
+        [
+          560.922200857025,
+          101.08874935998269
+        ],
+        [
+          579.449801204582,
+          100.20884488912696
+        ],
+        [
+          555.0999372735095,
+          112.39457361863587
+        ],
+        [
+          578.4181620445474,
+          69.81596531242002
+        ],
+        [
+          542.3081801235501,
+          85.73354618042049
+        ],
+        [
+          528.4079485275957,
+          92.76886556758427
+        ],
+        [
+          544.9703469258752,
+          74.2479845950187
+        ],
+        [
+          537.8556071781909,
+          79.46666567726211
+        ],
+        [
+          535.5434593165822,
+          108.97041237632916
+        ],
+        [
+          544.2582911687792,
+          58.794919438571206
+        ],
+        [
+          540.2487369529297,
+          101.40768709207485
+        ],
+        [
+          548.0754720791442,
+          67.35126924695388
+        ],
+        [
+          521.9432707787629,
+          101.24769121806081
+        ]
+      ],
+      "height_m": [
+        14.266005191802597,
+        11.73095576099212,
+        16.687439527776363,
+        11.874802205868916,
+        10.816082871146804,
+        16.626423502274832,
+        15.994135735711069,
+        14.630919261126769,
+        16.9544502450844,
+        16.470832790626602,
+        12.360403646701993,
+        12.604247571508399,
+        13.078412007835874,
+        11.264412158616462,
+        12.655151442136319,
+        16.782576678372884,
+        11.801216402985787,
+        15.543749728738607
+      ]
+    },
+    {
+      "group": "woodland_4_1",
+      "kind": "woodland",
+      "trees": 9,
+      "stem_triangles": 486,
+      "foliage_triangles": 720,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          551.4897861905391,
+          177.23987234338654
+        ],
+        [
+          598.9557508805761,
+          198.8081321332272
+        ],
+        [
+          586.816038296248,
+          186.79310066304635
+        ],
+        [
+          542.8604417012467,
+          176.66408877819893
+        ],
+        [
+          527.7292779132573,
+          171.54452732770585
+        ],
+        [
+          595.823553685534,
+          185.9983673044455
+        ],
+        [
+          561.5612243970241,
+          182.4026334502207
+        ],
+        [
+          593.8172515083716,
+          177.01412417069213
+        ],
+        [
+          598.9717025272662,
+          162.58073571848252
+        ]
+      ],
+      "height_m": [
+        11.711911129320821,
+        16.825642942135605,
+        15.485509074632201,
+        15.868471761471273,
+        11.101601087747728,
+        14.338739160414084,
+        16.591365995366317,
+        14.722865001036814,
+        13.755317085959035
+      ]
+    },
+    {
+      "group": "woodland_5_-1",
+      "kind": "woodland",
+      "trees": 3,
+      "stem_triangles": 162,
+      "foliage_triangles": 240,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          626.8456248936695,
+          -8.582967646708939
+        ],
+        [
+          637.8105996467807,
+          -13.686307070868374
+        ],
+        [
+          621.2463459026002,
+          -3.836040765075669
+        ]
+      ],
+      "height_m": [
+        12.291224730431402,
+        16.983795466248097,
+        16.29325061115057
+      ]
+    },
+    {
+      "group": "woodland_5_0",
+      "kind": "woodland",
+      "trees": 12,
+      "stem_triangles": 648,
+      "foliage_triangles": 960,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          632.483585680124,
+          17.54834070981389
+        ],
+        [
+          611.2225333859999,
+          100.80239522567652
+        ],
+        [
+          618.4628578551293,
+          103.37544531613753
+        ],
+        [
+          631.0398740582672,
+          38.097006086063246
+        ],
+        [
+          610.0068085034084,
+          84.28246067245964
+        ],
+        [
+          626.6782098495624,
+          51.53906336185108
+        ],
+        [
+          643.3245833947897,
+          0.20388724396396896
+        ],
+        [
+          636.3488861524514,
+          7.529318481651977
+        ],
+        [
+          626.8563534679928,
+          43.65206647357773
+        ],
+        [
+          621.8307220213921,
+          58.0555936067356
+        ],
+        [
+          624.2047660739364,
+          3.5224219753252193
+        ],
+        [
+          618.0871353773662,
+          81.77788228196317
+        ]
+      ],
+      "height_m": [
+        12.441908745624566,
+        10.737687412920335,
+        12.498113276484382,
+        16.447741489460356,
+        13.41057032864861,
+        11.178894792719563,
+        12.771179569796587,
+        13.691320287718224,
+        13.205973935000696,
+        11.62299229744433,
+        16.936688765418907,
+        16.507438561868245
+      ]
+    },
+    {
+      "group": "woodland_5_1",
+      "kind": "woodland",
+      "trees": 19,
+      "stem_triangles": 1026,
+      "foliage_triangles": 1520,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          718.7176035455909,
+          183.72115930997623
+        ],
+        [
+          709.1542787162996,
+          219.09320931808526
+        ],
+        [
+          717.3016897323126,
+          205.94312022117808
+        ],
+        [
+          702.1986634034594,
+          228.23719018773167
+        ],
+        [
+          713.480886175507,
+          194.24468737145116
+        ],
+        [
+          718.3144878678434,
+          220.55319430534377
+        ],
+        [
+          708.8944378014025,
+          209.14652176645654
+        ],
+        [
+          712.8659341413698,
+          187.20016534367952
+        ],
+        [
+          707.9518569172624,
+          235.6473589109747
+        ],
+        [
+          635.0189330128408,
+          212.9682523005953
+        ],
+        [
+          664.0682993481478,
+          214.45823720533093
+        ],
+        [
+          646.8558100337534,
+          214.0964468307751
+        ],
+        [
+          669.696181503013,
+          219.26734302316044
+        ],
+        [
+          679.0209260624227,
+          213.96748722200377
+        ],
+        [
+          689.1714604502433,
+          200.49824271699802
+        ],
+        [
+          688.156902303976,
+          193.68106543870994
+        ],
+        [
+          686.5496690052476,
+          207.65962565422032
+        ],
+        [
+          681.7344799370103,
+          222.61446602280384
+        ],
+        [
+          695.423489672506,
+          178.96136143510913
+        ]
+      ],
+      "height_m": [
+        16.400357920810457,
+        12.54978438211706,
+        13.98758677039514,
+        13.981746532535553,
+        11.891626966799198,
+        12.690510155140453,
+        14.23530969224042,
+        15.178123920132116,
+        12.336584547779415,
+        15.805450563187495,
+        12.106348512855437,
+        15.72310509863716,
+        10.478472749302915,
+        13.19203019500684,
+        10.283759456959054,
+        13.784297640989541,
+        16.18375329770471,
+        16.38056051590511,
+        10.329419625975717
+      ]
+    },
+    {
+      "group": "woodland_6_0",
+      "kind": "woodland",
+      "trees": 3,
+      "stem_triangles": 162,
+      "foliage_triangles": 240,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          763.1662652015418,
+          31.120193293358344
+        ],
+        [
+          765.137331859005,
+          18.53835275275591
+        ],
+        [
+          758.0571271864312,
+          25.50473501585209
+        ]
+      ],
+      "height_m": [
+        12.144433973424077,
+        14.315125133590158,
+        14.706517374418159
+      ]
+    },
+    {
+      "group": "woodland_6_1",
+      "kind": "woodland",
+      "trees": 15,
+      "stem_triangles": 810,
+      "foliage_triangles": 1200,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          827.7791257538385,
+          222.81822200431822
+        ],
+        [
+          830.7168593606531,
+          235.31371685820193
+        ],
+        [
+          823.1766315057303,
+          232.85253270854292
+        ],
+        [
+          732.65838469852,
+          192.8839023841586
+        ],
+        [
+          724.2245425347686,
+          197.19057550131336
+        ],
+        [
+          728.8419260480409,
+          208.04882272277794
+        ],
+        [
+          770.541698272406,
+          171.96552345231183
+        ],
+        [
+          767.8022767071014,
+          210.94913995515756
+        ],
+        [
+          771.6500109177435,
+          204.44333024823936
+        ],
+        [
+          789.9837487013447,
+          210.8152659333778
+        ],
+        [
+          770.573011090979,
+          195.7779047075881
+        ],
+        [
+          796.5799130245263,
+          220.04057697433802
+        ],
+        [
+          800.3668257336037,
+          210.4918990745497
+        ],
+        [
+          798.6058670095081,
+          188.53494612042638
+        ],
+        [
+          837.6469344925663,
+          126.94413344111065
+        ]
+      ],
+      "height_m": [
+        12.680262660137958,
+        14.911010880663717,
+        10.195718593375178,
+        11.83953962384216,
+        16.807596970246507,
+        14.519038866262253,
+        13.490562626632302,
+        10.264225859516849,
+        15.685785431084767,
+        14.028141576711175,
+        15.098982817372509,
+        11.065325600302554,
+        13.059792555431722,
+        16.750683971734325,
+        13.478069394747763
+      ]
+    },
+    {
+      "group": "woodland_6_2",
+      "kind": "woodland",
+      "trees": 10,
+      "stem_triangles": 540,
+      "foliage_triangles": 800,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          836.3782300777997,
+          282.4289451012591
+        ],
+        [
+          838.9498413438611,
+          275.1796508230618
+        ],
+        [
+          775.9736307860081,
+          256.61970604589305
+        ],
+        [
+          787.7452836020726,
+          267.95675499777667
+        ],
+        [
+          836.8765353341125,
+          268.5778962719319
+        ],
+        [
+          801.175150557275,
+          271.30633627248665
+        ],
+        [
+          819.8077777354993,
+          263.2824093934594
+        ],
+        [
+          753.7497135292708,
+          246.02202054790268
+        ],
+        [
+          747.4446530491903,
+          253.26423873641693
+        ],
+        [
+          728.379043088038,
+          240.97036630132015
+        ]
+      ],
+      "height_m": [
+        16.266119602223334,
+        13.298479948979738,
+        12.48868146942336,
+        10.787563240886053,
+        14.325943222962833,
+        11.185427481772834,
+        11.908584518735555,
+        13.045309650797298,
+        16.528971873540335,
+        12.563542935085673
+      ]
+    },
+    {
+      "group": "woodland_7_0",
+      "kind": "woodland",
+      "trees": 12,
+      "stem_triangles": 648,
+      "foliage_triangles": 960,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          909.2374828119664,
+          70.37964534061386
+        ],
+        [
+          925.6032967132213,
+          75.57520434954054
+        ],
+        [
+          892.1216627701479,
+          63.06781905904438
+        ],
+        [
+          917.4198591605276,
+          70.64918660876484
+        ],
+        [
+          939.2324302685001,
+          77.35320118825405
+        ],
+        [
+          901.0751467953609,
+          73.83191939022475
+        ],
+        [
+          877.3207183217511,
+          60.270867106839475
+        ],
+        [
+          948.5836655311016,
+          87.0853708039547
+        ],
+        [
+          917.3274712056601,
+          79.61626609193729
+        ],
+        [
+          956.2269243756961,
+          81.1441994001816
+        ],
+        [
+          883.2904514663974,
+          64.09039622237515
+        ],
+        [
+          934.8816559485604,
+          82.86048465207449
+        ]
+      ],
+      "height_m": [
+        10.08620717337572,
+        13.693867145896265,
+        13.09929248288261,
+        12.03168890945293,
+        10.673282848884693,
+        12.301407844520018,
+        14.966503306123945,
+        13.933492391371319,
+        12.945827989108157,
+        14.064259533358985,
+        15.00923325621625,
+        16.388843344607835
+      ]
+    },
+    {
+      "group": "woodland_7_1",
+      "kind": "woodland",
+      "trees": 14,
+      "stem_triangles": 756,
+      "foliage_triangles": 1120,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          935.4837429672693,
+          222.21138201010135
+        ],
+        [
+          896.9379412026509,
+          228.79483913986974
+        ],
+        [
+          926.9902531900673,
+          229.52591965379884
+        ],
+        [
+          894.9661491090544,
+          236.76444459280617
+        ],
+        [
+          894.2020368729449,
+          211.22015406451976
+        ],
+        [
+          927.2681564366732,
+          221.2920533050435
+        ],
+        [
+          904.2916760483068,
+          221.47585818094197
+        ],
+        [
+          905.317015469187,
+          193.31804602983922
+        ],
+        [
+          920.4690123863968,
+          224.2355745215842
+        ],
+        [
+          904.797549017436,
+          211.90699295779552
+        ],
+        [
+          857.6895358565519,
+          233.32881563681383
+        ],
+        [
+          868.6618539724367,
+          140.12875867070807
+        ],
+        [
+          860.1969294378664,
+          137.2951505384732
+        ],
+        [
+          943.0588451090184,
+          156.31116614773055
+        ]
+      ],
+      "height_m": [
+        14.205171119876193,
+        10.143373059849235,
+        10.512970702373003,
+        15.210212391601997,
+        10.326967482374345,
+        15.339829182882223,
+        12.615565711790047,
+        12.888776123794797,
+        15.004854218560562,
+        16.147927160995998,
+        11.030660488780555,
+        12.87024534473348,
+        14.437219025677322,
+        10.30525432326964
+      ]
+    },
+    {
+      "group": "woodland_7_2",
+      "kind": "woodland",
+      "trees": 24,
+      "stem_triangles": 1296,
+      "foliage_triangles": 1920,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          853.3688008543426,
+          243.8439693164663
+        ],
+        [
+          869.2347288832794,
+          291.8920656918839
+        ],
+        [
+          934.7029308347956,
+          316.28133816858286
+        ],
+        [
+          936.3570057895015,
+          298.5391800386468
+        ],
+        [
+          856.2015786738381,
+          288.0591062057028
+        ],
+        [
+          943.6135109654509,
+          286.5781143704377
+        ],
+        [
+          846.4351322983609,
+          244.22406695481513
+        ],
+        [
+          919.9919044363681,
+          317.0863827175489
+        ],
+        [
+          894.5606007755129,
+          296.205066499386
+        ],
+        [
+          958.2678932132853,
+          318.671975629116
+        ],
+        [
+          916.590988632596,
+          310.26863850251266
+        ],
+        [
+          952.3584641737923,
+          327.98618684815415
+        ],
+        [
+          844.6210939560178,
+          262.44127722694543
+        ],
+        [
+          903.2882347702528,
+          297.6541166670882
+        ],
+        [
+          927.947746732863,
+          306.53764408235855
+        ],
+        [
+          849.0921769223567,
+          281.2919166740117
+        ],
+        [
+          929.4394617634758,
+          294.18701371359236
+        ],
+        [
+          848.6304854417068,
+          255.05350595735916
+        ],
+        [
+          939.4212840479063,
+          307.0102553348144
+        ],
+        [
+          893.3739014157097,
+          307.09892775000594
+        ],
+        [
+          916.3047877315189,
+          302.70494784158416
+        ],
+        [
+          943.1045367466414,
+          294.05771465009786
+        ],
+        [
+          958.223158123397,
+          308.6576426528753
+        ],
+        [
+          848.5652302969252,
+          289.23277145434395
+        ]
+      ],
+      "height_m": [
+        15.264037219067578,
+        14.682534266580038,
+        14.920440974958396,
+        13.68795110016531,
+        15.496115862396444,
+        15.125372282013434,
+        14.130997997390212,
+        10.042831243565239,
+        11.023182284447984,
+        12.66337943945447,
+        12.306882662539632,
+        10.133459826147163,
+        16.65379737911751,
+        14.666692185354371,
+        16.079489263144225,
+        13.271901796783936,
+        14.713691612101844,
+        14.848348927427516,
+        13.78889444916206,
+        12.913653491865345,
+        14.589809126266692,
+        15.554125861706137,
+        16.90430246833011,
+        13.333250827927273
+      ]
+    },
+    {
+      "group": "woodland_8_1",
+      "kind": "woodland",
+      "trees": 3,
+      "stem_triangles": 162,
+      "foliage_triangles": 240,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          1029.7207004796182,
+          236.374215823582
+        ],
+        [
+          987.4582657601402,
+          228.18396559186067
+        ],
+        [
+          997.8963049950992,
+          131.87156501897388
+        ]
+      ],
+      "height_m": [
+        10.633166642733455,
+        12.913581383788053,
+        11.17751832540878
+      ]
+    },
+    {
+      "group": "woodland_8_2",
+      "kind": "woodland",
+      "trees": 36,
+      "stem_triangles": 1944,
+      "foliage_triangles": 2880,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          1044.8036787991339,
+          271.5077220672438
+        ],
+        [
+          1032.1293444565474,
+          246.4268510077397
+        ],
+        [
+          1037.9933104565569,
+          287.10428524466795
+        ],
+        [
+          1044.763198094303,
+          261.0875805880319
+        ],
+        [
+          1023.8834742127062,
+          268.8947490637581
+        ],
+        [
+          1018.4827826117867,
+          279.4429162467806
+        ],
+        [
+          1064.9859972526754,
+          316.3488467967138
+        ],
+        [
+          979.2044382674026,
+          332.2722238262321
+        ],
+        [
+          967.71937514308,
+          306.19698803124754
+        ],
+        [
+          966.8443498389106,
+          319.59181794012176
+        ],
+        [
+          960.0064902948316,
+          253.38182397496635
+        ],
+        [
+          979.0812529510142,
+          277.8726400337415
+        ],
+        [
+          1035.9700401416371,
+          357.40116126244425
+        ],
+        [
+          1053.734745259134,
+          356.22056913650437
+        ],
+        [
+          1048.2152485118959,
+          347.25219853633416
+        ],
+        [
+          983.8088031124378,
+          242.24684706609588
+        ],
+        [
+          993.657195161166,
+          330.0254179361588
+        ],
+        [
+          1013.2722370665858,
+          344.2650279366667
+        ],
+        [
+          1067.8147820656882,
+          326.3929877527096
+        ],
+        [
+          1064.3731454434192,
+          308.74661280493603
+        ],
+        [
+          968.2616580651408,
+          283.89671843774545
+        ],
+        [
+          1000.9273207406517,
+          327.4973920480753
+        ],
+        [
+          1016.5125310110387,
+          336.5598247139193
+        ],
+        [
+          1059.9877266169094,
+          353.43281344838897
+        ],
+        [
+          1038.960538056967,
+          344.1919654718272
+        ],
+        [
+          988.0043639752273,
+          337.74326893968674
+        ],
+        [
+          1056.6668174659962,
+          344.89147605369305
+        ],
+        [
+          1028.4705243894055,
+          350.9272558484862
+        ],
+        [
+          968.071326866286,
+          290.8811103531661
+        ],
+        [
+          976.6543689807136,
+          290.5303396585864
+        ],
+        [
+          961.901447227805,
+          331.41649352490265
+        ],
+        [
+          1079.8540615942495,
+          349.88903202749924
+        ],
+        [
+          1077.6773669727727,
+          303.506586260802
+        ],
+        [
+          960.9298697171874,
+          296.1579993688708
+        ],
+        [
+          969.2596144877492,
+          329.58838055847923
+        ],
+        [
+          994.4474792853756,
+          341.13117820489913
+        ]
+      ],
+      "height_m": [
+        12.821032857142614,
+        14.429434642684768,
+        12.024541531481587,
+        11.610635952106435,
+        16.801224896958765,
+        14.066299201335667,
+        13.0955432012979,
+        15.829896696556816,
+        11.597306973691513,
+        11.960205395541466,
+        11.935605270246432,
+        12.403056787569422,
+        12.523364627802838,
+        16.878907403457827,
+        11.309740168392356,
+        10.810143233837954,
+        15.724566492310924,
+        12.074563806419558,
+        14.670289567017017,
+        12.270535743206745,
+        13.59378272170454,
+        11.706604793148175,
+        15.377979917954956,
+        13.919914526157541,
+        14.165207147587207,
+        10.842429100380603,
+        15.15681202023933,
+        15.312896205156797,
+        16.32350220954161,
+        15.406944113389578,
+        16.592951302730913,
+        12.386596128671295,
+        14.327300388205153,
+        16.072150526367867,
+        15.622191573771385,
+        12.734212675035923
+      ]
+    },
+    {
+      "group": "woodland_8_3",
+      "kind": "woodland",
+      "trees": 2,
+      "stem_triangles": 108,
+      "foliage_triangles": 160,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          1052.9092334828997,
+          364.1975065095153
+        ],
+        [
+          1074.5653139723515,
+          369.94841763362655
+        ]
+      ],
+      "height_m": [
+        12.888943329758462,
+        10.360546902887581
+      ]
+    },
+    {
+      "group": "woodland_9_1",
+      "kind": "woodland",
+      "trees": 6,
+      "stem_triangles": 324,
+      "foliage_triangles": 480,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          1188.0130350918052,
+          190.84778328839508
+        ],
+        [
+          1185.2545059643855,
+          178.66305614728324
+        ],
+        [
+          1180.2779549122645,
+          191.80982936062077
+        ],
+        [
+          1166.475096611887,
+          158.1785378078223
+        ],
+        [
+          1179.1307254549456,
+          173.41597231470868
+        ],
+        [
+          1133.4276554233022,
+          181.83386475371367
+        ]
+      ],
+      "height_m": [
+        11.796413822083704,
+        16.54746410682742,
+        13.256199967927406,
+        14.3338486100954,
+        16.680744598312966,
+        12.916036605637512
+      ]
+    },
+    {
+      "group": "woodland_9_2",
+      "kind": "woodland",
+      "trees": 19,
+      "stem_triangles": 1026,
+      "foliage_triangles": 1520,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          1137.332156579016,
+          323.2320507715187
+        ],
+        [
+          1143.314727115249,
+          312.4057537299912
+        ],
+        [
+          1155.390483009067,
+          321.65308076929824
+        ],
+        [
+          1157.4174708353155,
+          295.6615166132859
+        ],
+        [
+          1139.6845719530927,
+          276.84185673665695
+        ],
+        [
+          1142.1614412786428,
+          298.47396935072584
+        ],
+        [
+          1148.4955144660632,
+          316.8930643918997
+        ],
+        [
+          1150.9246098030585,
+          308.799154360421
+        ],
+        [
+          1151.2321663763519,
+          301.42207324007586
+        ],
+        [
+          1150.1208749672014,
+          326.0960799738203
+        ],
+        [
+          1134.7044696805806,
+          282.4227933776722
+        ],
+        [
+          1142.2850352714763,
+          332.07518361434376
+        ],
+        [
+          1104.8787864398678,
+          277.76418889218024
+        ],
+        [
+          1086.3531486001452,
+          356.45229186955737
+        ],
+        [
+          1087.3026894156224,
+          344.8100368216094
+        ],
+        [
+          1087.0565253871266,
+          276.5089038679645
+        ],
+        [
+          1081.4606022218682,
+          294.0817485164626
+        ],
+        [
+          1087.3547083256042,
+          326.50127367374847
+        ],
+        [
+          1085.7713226468015,
+          283.3742800899042
+        ]
+      ],
+      "height_m": [
+        11.187436905747234,
+        16.630297734980665,
+        11.759590908239835,
+        16.52675426529924,
+        13.124045271532953,
+        12.174586864523937,
+        15.743397513983089,
+        16.54177990061201,
+        11.885223109165123,
+        16.99629862290933,
+        14.356336834923852,
+        11.149775368862917,
+        16.361149795562863,
+        10.485249455587583,
+        12.237327279261795,
+        12.177537442112174,
+        13.151773478277791,
+        16.808324669421868,
+        16.925224325987124
+      ]
+    },
+    {
+      "group": "woodland_9_3",
+      "kind": "woodland",
+      "trees": 8,
+      "stem_triangles": 432,
+      "foliage_triangles": 640,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          1141.0800261849063,
+          387.4810711524952
+        ],
+        [
+          1129.5786974277664,
+          391.8106815688509
+        ],
+        [
+          1137.8193985277796,
+          394.44665051663566
+        ],
+        [
+          1094.8238023267297,
+          376.62980675325855
+        ],
+        [
+          1150.9449026481634,
+          392.4604241252207
+        ],
+        [
+          1087.2937356799744,
+          374.5959410007795
+        ],
+        [
+          1103.7073618409709,
+          379.9587921202166
+        ],
+        [
+          1158.0135187133267,
+          397.21353128730846
+        ]
+      ],
+      "height_m": [
+        14.922426263140053,
+        11.671218339028695,
+        11.241665608537929,
+        13.803673076307486,
+        12.53074912045717,
+        11.436083047494684,
+        12.770886069233,
+        16.5133613370055
+      ]
+    },
+    {
+      "group": "woodland_10_1",
+      "kind": "woodland",
+      "trees": 1,
+      "stem_triangles": 54,
+      "foliage_triangles": 80,
+      "per_tree_min": 134,
+      "per_tree_max": 134,
+      "xy": [
+        [
+          1203.1566711859102,
+          181.8741589807546
+        ]
+      ],
+      "height_m": [
+        12.034058214340561
+      ]
+    }
+  ],
+  "physical_geometry_changed": false,
+  "accepted_base_positions_and_heights_preserved": true,
+  "high_visuals_missing_from_previous_sdf": [],
+  "default_low_visible": false,
+  "low_total_triangles": 138346
+}

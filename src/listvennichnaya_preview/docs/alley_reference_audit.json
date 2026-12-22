@@ -1,0 +1,237 @@
+{
+  "changes": [
+    {
+      "id": "corpus24_seat_1",
+      "kind": "bench",
+      "xy": [
+        357.899146393465,
+        111.23361157433723
+      ],
+      "source": "IMG_6013 02:49-02:55 / placement and heading confirmed by owner",
+      "base_z": 0.0,
+      "faces": "approach",
+      "yaw_rad": 1.9267444859341811,
+      "outside_door_approach": true
+    },
+    {
+      "id": "corpus24_seat_2",
+      "kind": "bench",
+      "xy": [
+        357.1324920501805,
+        113.29570786644462
+      ],
+      "source": "IMG_6013 02:49-02:55 / placement and heading confirmed by owner",
+      "base_z": 0.0,
+      "faces": "approach",
+      "yaw_rad": 1.9267444859341811,
+      "outside_door_approach": true
+    },
+    {
+      "id": "corpus24_seat_3",
+      "kind": "bench",
+      "xy": [
+        349.3186167566505,
+        108.25688331133632
+      ],
+      "source": "IMG_6013 02:49-02:55 / placement and heading confirmed by owner",
+      "base_z": 0.0,
+      "faces": "approach",
+      "yaw_rad": 1.9267444859341811,
+      "outside_door_approach": true
+    },
+    {
+      "id": "corpus24_seat_4",
+      "kind": "bench",
+      "xy": [
+        348.5484776208965,
+        110.32835276840783
+      ],
+      "source": "IMG_6013 02:49-02:55 / placement and heading confirmed by owner",
+      "base_z": 0.0,
+      "faces": "approach",
+      "yaw_rad": 1.9267444859341811,
+      "outside_door_approach": true
+    },
+    {
+      "id": "corpus24_bin",
+      "kind": "waste_basket",
+      "xy": [
+        346.54797058141156,
+        103.59942480141552
+      ],
+      "source": "IMG_6013 02:50 / album p.7",
+      "base_z": 0.12
+    },
+    {
+      "id": "corpus24_blue_fascia",
+      "kind": "facade_detail",
+      "xy": [
+        353.64109124682625,
+        103.94808541844549
+      ],
+      "source": "IMG_6013 02:50 / album p.7",
+      "bottom_m": 6.68,
+      "inscription": "not reconstructed"
+    },
+    {
+      "id": "corpus26_lamp",
+      "kind": "light_pole",
+      "xy": [
+        333.23,
+        127.19
+      ],
+      "source": "IMG_6013 03:00 / album p.8",
+      "street_distance_m": 2.95,
+      "head": "not in source frame; plain approximation"
+    },
+    {
+      "id": "corpus3_west",
+      "kind": "larch",
+      "xy": [
+        105.95,
+        60.4
+      ],
+      "source": "IMG_6013 01:30 / album p.6",
+      "height_m": 16.2,
+      "branches": 37
+    },
+    {
+      "id": "corpus3_east",
+      "kind": "larch",
+      "xy": [
+        120.43,
+        68.85
+      ],
+      "source": "IMG_6013 01:30 / album p.6",
+      "height_m": 18.4,
+      "branches": 39
+    },
+    {
+      "id": "corpus26_near",
+      "kind": "larch",
+      "xy": [
+        331.19,
+        132.84
+      ],
+      "source": "IMG_6013 03:00 / album p.8",
+      "height_m": 17.9,
+      "branches": 39
+    },
+    {
+      "id": "corpus26_far",
+      "kind": "larch",
+      "xy": [
+        340.6,
+        136.23
+      ],
+      "source": "IMG_6013 03:00 / album p.8",
+      "height_m": 15.8,
+      "branches": 41
+    },
+    {
+      "id": "corpus26_spruce",
+      "kind": "spruce",
+      "xy": [
+        342.95,
+        138.5
+      ],
+      "source": "IMG_6013 03:00 / album p.8",
+      "height_m": 6.9,
+      "branches": null
+    },
+    {
+      "id": "alley_reference_corpus24_photo_spruce",
+      "kind": "spruce",
+      "xy": [
+        364.06206214243093,
+        119.76610648914072
+      ],
+      "height_m": 6.8,
+      "source": "IMG_6013 02:48, 02:55",
+      "note": "Approximate size and species from video; local lawn only."
+    },
+    {
+      "id": "alley_reference_corpus24_photo_larch",
+      "kind": "larch",
+      "xy": [
+        340.98190897901156,
+        117.85324738478901
+      ],
+      "height_m": 3.05,
+      "source": "IMG_6013 02:46-02:47",
+      "note": "Approximate size and species from video; local lawn only."
+    }
+  ],
+  "walkways": [
+    {
+      "mapped_way": "way/722290181",
+      "uncovered_centerline_m": 0,
+      "status": "continuous"
+    },
+    {
+      "mapped_way": "way/623583782",
+      "uncovered_centerline_m": 0,
+      "status": "continuous"
+    },
+    {
+      "mapped_way": "way/623581824",
+      "uncovered_centerline_m": 0,
+      "status": "continuous"
+    }
+  ],
+  "replaced_visuals": [
+    "observed_corpus24_bench_legs",
+    "observed_corpus24_benches"
+  ],
+  "coordinates": "Local ENU estimates from the frames; not surveyed.",
+  "route_geometry_changed": false,
+  "collisions_changed": false,
+  "existing_tree_canopies_detail_added": 22,
+  "corpus26_paving": {
+    "additional_visual_area_m2": 36.72,
+    "source": "IMG_6013 03:00 / album p.8; mapped way/623583782",
+    "covered_only_existing_walkway": true,
+    "road_overlap_m2": 0.0
+  },
+  "route_path_scan": {
+    "corridor_from_route_axis_m": 28,
+    "checked_lines": 43,
+    "uncovered": [
+      {
+        "feature": "way/843982737",
+        "kind": "steps",
+        "uncovered_m": 6.512,
+        "start": [
+          458.99528136382844,
+          180.8027522910186
+        ],
+        "end": [
+          464.8623314837579,
+          177.9774401422168
+        ]
+      },
+      {
+        "feature": "way/843982738",
+        "kind": "steps",
+        "uncovered_m": 4.37,
+        "start": [
+          410.8128550192041,
+          164.65428286492624
+        ],
+        "end": [
+          413.0648342536235,
+          168.39983592532167
+        ]
+      }
+    ],
+    "limit": "Coverage of mapped centerlines, not an instrument survey or a proof of pedestrian accessibility."
+  },
+  "preserved_inputs": {
+    "data/generated_surface_polygons.enu.json": "68afcbf107e87de329889b375c8e31ee5d66362c09ce8211376cc55cc79be2fd",
+    "data/project_route.enu.json": "3a950cdda92cefd92fca609a80e59d8c26ff5e1299f151cd7ba5ea5f4c36cf96",
+    "data/spawn.json": "a36ac62d0d4af615fb4cb8af9ceca5b35a3fae92d866e89a8df45ee547aa9af0",
+    "config/campus_route.json": "39f9b7d5d17b6806323348ae4777821edf5daeffa0350d84d9dd7ad255b80781"
+  },
+  "all_original_non_target_visuals_exact": true,
+  "all_collisions_exact": true
+}

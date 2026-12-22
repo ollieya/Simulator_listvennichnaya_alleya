@@ -1,0 +1,299 @@
+{
+  "status": "photo_guided_preliminary_not_surveyed",
+  "tree_rows": [
+    {
+      "id": "north_main",
+      "side": 1,
+      "from_S1_m": 10,
+      "to_S1_m": 380,
+      "step_m": 10,
+      "position": "grass_verge",
+      "planes": 2
+    },
+    {
+      "id": "south_main",
+      "side": -1,
+      "from_S1_m": 15,
+      "to_S1_m": 380,
+      "step_m": 10,
+      "position": "grass_verge",
+      "planes": 2
+    },
+    {
+      "id": "north_outer",
+      "side": 1,
+      "from_S1_m": 32,
+      "to_S1_m": 180,
+      "step_m": 14,
+      "position": "behind_sidewalk",
+      "planes": 2
+    },
+    {
+      "id": "south_outer",
+      "side": -1,
+      "from_S1_m": 25,
+      "to_S1_m": 180,
+      "step_m": 14,
+      "position": "behind_sidewalk",
+      "planes": 2
+    }
+  ],
+  "tree_rows_basis": "Estimated avenue rows following the preserved axis in IMG_6012/6013 coverage, not surveyed tree coordinates. Main rows have about 10m spacing; short outer rows about 14m. Candidates conflicting with paving, buildings, ponds, gates or existing trunks are omitted, never shift mapped objects.",
+  "surface_materials": {
+    "road": {
+      "texture": "asphalt_weathered.png",
+      "tile_m": 6.0
+    },
+    "speed_bumps": {
+      "texture": "asphalt_weathered.png",
+      "tile_m": 6.0
+    },
+    "walkways": {
+      "texture": "asphalt_weathered.png",
+      "tile_m": 6.0
+    },
+    "ramp": {
+      "texture": "asphalt_weathered.png",
+      "tile_m": 6.0
+    },
+    "ground": {
+      "texture": "autumn_ground.png",
+      "tile_m": 1.8
+    },
+    "grass": {
+      "texture": "autumn_ground.png",
+      "tile_m": 1.8
+    },
+    "curbs": {
+      "texture": "alley_concrete.png",
+      "tile_m": 0.6
+    },
+    "wood_trunks_benches": {
+      "texture": "bark.png",
+      "tile_m": 0.7
+    },
+    "project_curb_cuts": {
+      "texture": "concrete.png",
+      "tile_m": 0.6
+    },
+    "corpus12_plain_panels": {
+      "texture": "plain_plaster.png",
+      "tile_m": 1
+    },
+    "terrain_visual_repairs": {
+      "texture": "autumn_ground.png",
+      "tile_m": 1.8
+    },
+    "observed_brick_corpus2": {
+      "texture": "weathered_red_brick.png",
+      "tile_m": 2
+    },
+    "observed_brick_corpus3": {
+      "texture": "weathered_red_brick.png",
+      "tile_m": 2
+    },
+    "context_ground": {
+      "texture": "autumn_ground.png",
+      "tile_m": 1.8
+    },
+    "context_mapped_paths": {
+      "texture": "asphalt_weathered.png",
+      "tile_m": 6.0
+    },
+    "context_primary_roads": {
+      "texture": "asphalt_weathered.png",
+      "tile_m": 6.0
+    }
+  },
+  "larch_billboards": {
+    "texture": "autumn_larch.png",
+    "visual_height_m": 15.0,
+    "visual_width_m": 7.0,
+    "planes": 3,
+    "basis": "Photographic silhouette reconstructed from IMG_6012 00:00. Visual dimensions estimated against buildings; physical trunk dimensions unchanged. Crossed planes are a street-view simplification. Lower 23% of billboard omitted to avoid a second oversized flat trunk; separate tapered visual trunk, original physical trunk retained. UV mirroring and small lean create four deterministic silhouette variants.",
+    "crown_bottom_fraction": 0.23,
+    "visual_trunk_radius_m": 0.18
+  },
+  "entrances": [
+    {
+      "id": "corpus12_entrance",
+      "building": "way/32791722",
+      "outer_edge": 1,
+      "edge_fraction": 0.64,
+      "door_width_m": 1.5,
+      "door_height_m": 2.35,
+      "landing_width_m": 2.2,
+      "landing_depth_m": 1.1,
+      "landing_height_m": 0.12,
+      "canopy_width_m": 2.15,
+      "canopy_depth_m": 0.85,
+      "door_color": [
+        0.28,
+        0.16,
+        0.1,
+        1
+      ],
+      "frame_color": [
+        0.68,
+        0.63,
+        0.51,
+        1
+      ],
+      "approach_width_m": 1.8,
+      "max_connector_m": 14.0,
+      "source": "IMG_6012 00:18 and 00:04: brown doorway and small hood visible; camera pose unknown",
+      "basis": "Facade anchor, dimensions and threshold are visual/technical estimates; not surveyed. No multi-step stair invented where video does not resolve one."
+    },
+    {
+      "id": "corpus3_entrance",
+      "building": "way/32791874",
+      "outer_edge": 26,
+      "edge_fraction": 0.5,
+      "door_width_m": 1.6,
+      "door_height_m": 2.25,
+      "landing_width_m": 2.5,
+      "landing_depth_m": 1.3,
+      "landing_height_m": 0.12,
+      "canopy_width_m": 2.8,
+      "canopy_depth_m": 0.95,
+      "door_color": [
+        0.78,
+        0.78,
+        0.73,
+        1
+      ],
+      "frame_color": [
+        0.72,
+        0.7,
+        0.63,
+        1
+      ],
+      "approach_width_m": 1.8,
+      "max_connector_m": 14.0,
+      "source": "IMG_6013 00:45вЂ“01:05 identifies courtyard; reference_sasin_corpus3.jpg supports white doorway and flat hood",
+      "basis": "Courtyard facade anchor and dimensions approximate; not a confirmed boarding location. Low threshold only, no unsupported flight of stairs."
+    },
+    {
+      "id": "corpus24_entrance",
+      "building": "way/32791586",
+      "outer_edge": 5,
+      "edge_fraction": 0.46,
+      "door_width_m": 2.0,
+      "door_height_m": 2.65,
+      "landing_width_m": 6.5,
+      "landing_depth_m": 2.0,
+      "landing_height_m": 0.57,
+      "canopy_width_m": 2.8,
+      "canopy_depth_m": 1.0,
+      "door_color": [
+        0.25,
+        0.2,
+        0.16,
+        1
+      ],
+      "frame_color": [
+        0.6,
+        0.57,
+        0.51,
+        1
+      ],
+      "approach_width_m": 3.2,
+      "max_connector_m": 30,
+      "source": "IMG_6013 02:50",
+      "basis": "Visible entry and paved apron; facade anchor and dimensions estimated, not surveyed."
+    },
+    {
+      "id": "corpus26_entrance",
+      "building": "way/32791835",
+      "outer_edge": 2,
+      "edge_fraction": 0.5,
+      "door_width_m": 6.4,
+      "door_height_m": 2.65,
+      "landing_width_m": 9.0,
+      "landing_depth_m": 2.0,
+      "landing_height_m": 0.57,
+      "canopy_width_m": 7.2,
+      "canopy_depth_m": 1.0,
+      "door_color": [
+        0.25,
+        0.2,
+        0.16,
+        1
+      ],
+      "frame_color": [
+        0.6,
+        0.57,
+        0.51,
+        1
+      ],
+      "approach_width_m": 4.5,
+      "max_connector_m": 30,
+      "source": "IMG_6013 03:00",
+      "basis": "Visible entry and paved apron; facade anchor and dimensions estimated, not surveyed."
+    }
+  ],
+  "bench_visual": {
+    "seat_top_m": 0.45,
+    "length_m": 1.8,
+    "seat_depth_m": 0.48,
+    "back_top_m": 0.9,
+    "board_thickness_m": 0.035,
+    "basis": "Scale correction: former visible seat top .578m contradicted configured .45m. Proportions estimated from IMG_6013 02:25–02:55, not surveyed."
+  },
+  "additional_benches": [
+    {
+      "from_S1_m": 305,
+      "side": 1,
+      "visual_only": true,
+      "source": "IMG_6013 02:25–02:55: grouped benches, approximate station"
+    },
+    {
+      "from_S1_m": 330,
+      "side": 1,
+      "visual_only": true,
+      "source": "IMG_6013 02:25–02:55: grouped benches, approximate station"
+    }
+  ],
+  "hedges": [
+    {
+      "from_S1_m": 25,
+      "to_S1_m": 70,
+      "side": 1
+    },
+    {
+      "from_S1_m": 115,
+      "to_S1_m": 170,
+      "side": 1
+    },
+    {
+      "from_S1_m": 230,
+      "to_S1_m": 270,
+      "side": 1
+    },
+    {
+      "from_S1_m": 290,
+      "to_S1_m": 345,
+      "side": 1
+    }
+  ],
+  "hedge_size": {
+    "height_m": 0.65,
+    "width_m": 0.6,
+    "outside_sidewalk_m": 0.8,
+    "basis": "Low hedges visible in V02/V05 and Yandex S4 2012; extents are approximate, clipped at paths, buildings, trunks and benches."
+  },
+  "lighting": {
+    "ambient": ".70 .70 .67 1",
+    "background": ".75 .79 .81 1",
+    "diffuse": ".66 .65 .60 1",
+    "direction": "-.4 .2 -.82",
+    "basis": "Пасмурный осенний день по IMG_6012/6013; направление и экспозиция оценочные, метеоданные не измерены"
+  },
+  "volumetric_larches": {
+    "height_m": 18.0,
+    "crown_radius_m": 3.3,
+    "quality": "standard",
+    "source": "IMG_6012 00:00–00:18, IMG_6013 00:05/02:30; сохранённые панорамы 2012 только для пространственного строения",
+    "confidence": "Форма и размеры оценочные: высота около 16–21 м, неопределённость порядка 4 м; положения стволов сохранены"
+  }
+}

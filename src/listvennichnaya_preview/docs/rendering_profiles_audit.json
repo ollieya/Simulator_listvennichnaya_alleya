@@ -1,0 +1,18 @@
+{
+  "profiles": {
+    "default": "standard",
+    "standard": {
+      "window_width": 1920,
+      "window_height": 1047,
+      "shadows": false,
+      "description": "Пасмурное рассеянное освещение и умеренный размер окна; подробная геометрия сохранена"
+    },
+    "maximum": {
+      "shadows": true,
+      "description": "Максимальное окно и полные тени; для крупных демонстрационных кадров"
+    }
+  },
+  "camera_world_pairs": 42,
+  "same_geometry": true,
+  "same_collisions": true
+}

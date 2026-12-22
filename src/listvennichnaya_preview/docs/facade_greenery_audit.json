@@ -1,0 +1,741 @@
+{
+  "status": "video_guided_approximate_planting_positions_not_surveyed",
+  "accepted": [
+    {
+      "group": "26_entrance_conifers",
+      "building": "way/32791835",
+      "kind": "spruce",
+      "xy": [
+        302.8799617211011,
+        137.16823420025506
+      ],
+      "ground_radius_m": 0.23,
+      "height_m": 8.2,
+      "source": "IMG_6013/frame_180.000s.jpg",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "26_entrance_conifers",
+      "building": "way/32791835",
+      "kind": "spruce",
+      "xy": [
+        309.9267873851675,
+        137.05014863411236
+      ],
+      "ground_radius_m": 0.23,
+      "height_m": 6.8,
+      "source": "IMG_6013/frame_180.000s.jpg",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "26_entrance_conifers",
+      "building": "way/32791835",
+      "kind": "spruce",
+      "xy": [
+        344.14252758244965,
+        150.98225449137124
+      ],
+      "ground_radius_m": 0.23,
+      "height_m": 8.8,
+      "source": "IMG_6013/frame_180.000s.jpg",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "26_west_shrubs",
+      "building": "way/32791835",
+      "kind": "shrubs",
+      "xy": [
+        284.53863916037625,
+        126.83877793773553
+      ],
+      "ground_radius_m": 0.6669999999999999,
+      "height_m": 0.75,
+      "source": "IMG_6013/frame_150.000s.jpg; Yandex S4 entrance 2012",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "26_west_shrubs",
+      "building": "way/32791835",
+      "kind": "shrubs",
+      "xy": [
+        285.94981618840296,
+        127.3472849638126
+      ],
+      "ground_radius_m": 0.6669999999999999,
+      "height_m": 0.75,
+      "source": "IMG_6013/frame_150.000s.jpg; Yandex S4 entrance 2012",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "26_west_shrubs",
+      "building": "way/32791835",
+      "kind": "shrubs",
+      "xy": [
+        287.3609932164297,
+        127.85579198988964
+      ],
+      "ground_radius_m": 0.6669999999999999,
+      "height_m": 0.75,
+      "source": "IMG_6013/frame_150.000s.jpg; Yandex S4 entrance 2012",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "26_west_shrubs",
+      "building": "way/32791835",
+      "kind": "shrubs",
+      "xy": [
+        288.7721702444564,
+        128.3642990159667
+      ],
+      "ground_radius_m": 0.6669999999999999,
+      "height_m": 0.75,
+      "source": "IMG_6013/frame_150.000s.jpg; Yandex S4 entrance 2012",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "26_west_shrubs",
+      "building": "way/32791835",
+      "kind": "shrubs",
+      "xy": [
+        290.18334727248305,
+        128.87280604204375
+      ],
+      "ground_radius_m": 0.6669999999999999,
+      "height_m": 0.75,
+      "source": "IMG_6013/frame_150.000s.jpg; Yandex S4 entrance 2012",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "26_west_shrubs",
+      "building": "way/32791835",
+      "kind": "shrubs",
+      "xy": [
+        291.59452430050976,
+        129.3813130681208
+      ],
+      "ground_radius_m": 0.6669999999999999,
+      "height_m": 0.75,
+      "source": "IMG_6013/frame_150.000s.jpg; Yandex S4 entrance 2012",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "26_west_shrubs",
+      "building": "way/32791835",
+      "kind": "shrubs",
+      "xy": [
+        293.0057013285365,
+        129.88982009419786
+      ],
+      "ground_radius_m": 0.6669999999999999,
+      "height_m": 0.75,
+      "source": "IMG_6013/frame_150.000s.jpg; Yandex S4 entrance 2012",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "26_west_shrubs",
+      "building": "way/32791835",
+      "kind": "shrubs",
+      "xy": [
+        294.4168783565632,
+        130.3983271202749
+      ],
+      "ground_radius_m": 0.6669999999999999,
+      "height_m": 0.75,
+      "source": "IMG_6013/frame_150.000s.jpg; Yandex S4 entrance 2012",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "26_west_shrubs",
+      "building": "way/32791835",
+      "kind": "shrubs",
+      "xy": [
+        295.8280553845899,
+        130.90683414635197
+      ],
+      "ground_radius_m": 0.6669999999999999,
+      "height_m": 0.75,
+      "source": "IMG_6013/frame_150.000s.jpg; Yandex S4 entrance 2012",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "26_west_shrubs",
+      "building": "way/32791835",
+      "kind": "shrubs",
+      "xy": [
+        297.23923241261656,
+        131.415341172429
+      ],
+      "ground_radius_m": 0.6669999999999999,
+      "height_m": 0.75,
+      "source": "IMG_6013/frame_150.000s.jpg; Yandex S4 entrance 2012",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "26_west_shrubs",
+      "building": "way/32791835",
+      "kind": "shrubs",
+      "xy": [
+        298.6504094406433,
+        131.92384819850608
+      ],
+      "ground_radius_m": 0.6669999999999999,
+      "height_m": 0.75,
+      "source": "IMG_6013/frame_150.000s.jpg; Yandex S4 entrance 2012",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "26_west_shrubs",
+      "building": "way/32791835",
+      "kind": "shrubs",
+      "xy": [
+        300.06158646867,
+        132.43235522458312
+      ],
+      "ground_radius_m": 0.6669999999999999,
+      "height_m": 0.75,
+      "source": "IMG_6013/frame_150.000s.jpg; Yandex S4 entrance 2012",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "26_east_shrubs",
+      "building": "way/32791835",
+      "kind": "shrubs",
+      "xy": [
+        359.88648271082604,
+        157.18966969713685
+      ],
+      "ground_radius_m": 0.6325,
+      "height_m": 0.65,
+      "source": "IMG_6013/frame_180.000s.jpg; Yandex S4 entrance 2012",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "26_east_shrubs",
+      "building": "way/32791835",
+      "kind": "shrubs",
+      "xy": [
+        361.39165589203157,
+        157.73230557374245
+      ],
+      "ground_radius_m": 0.6325,
+      "height_m": 0.65,
+      "source": "IMG_6013/frame_180.000s.jpg; Yandex S4 entrance 2012",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "26_east_shrubs",
+      "building": "way/32791835",
+      "kind": "shrubs",
+      "xy": [
+        362.89682907323714,
+        158.27494145034808
+      ],
+      "ground_radius_m": 0.6325,
+      "height_m": 0.65,
+      "source": "IMG_6013/frame_180.000s.jpg; Yandex S4 entrance 2012",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "26_east_shrubs",
+      "building": "way/32791835",
+      "kind": "shrubs",
+      "xy": [
+        364.4020022544427,
+        158.81757732695368
+      ],
+      "ground_radius_m": 0.6325,
+      "height_m": 0.65,
+      "source": "IMG_6013/frame_180.000s.jpg; Yandex S4 entrance 2012",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "26_east_shrubs",
+      "building": "way/32791835",
+      "kind": "shrubs",
+      "xy": [
+        365.90717543564824,
+        159.36021320355928
+      ],
+      "ground_radius_m": 0.6325,
+      "height_m": 0.65,
+      "source": "IMG_6013/frame_180.000s.jpg; Yandex S4 entrance 2012",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "26_east_shrubs",
+      "building": "way/32791835",
+      "kind": "shrubs",
+      "xy": [
+        367.4123486168538,
+        159.9028490801649
+      ],
+      "ground_radius_m": 0.6325,
+      "height_m": 0.65,
+      "source": "IMG_6013/frame_180.000s.jpg; Yandex S4 entrance 2012",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "26_east_shrubs",
+      "building": "way/32791835",
+      "kind": "shrubs",
+      "xy": [
+        368.9175217980594,
+        160.4454849567705
+      ],
+      "ground_radius_m": 0.6325,
+      "height_m": 0.65,
+      "source": "IMG_6013/frame_180.000s.jpg; Yandex S4 entrance 2012",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "26_east_shrubs",
+      "building": "way/32791835",
+      "kind": "shrubs",
+      "xy": [
+        370.4226949792649,
+        160.98812083337612
+      ],
+      "ground_radius_m": 0.6325,
+      "height_m": 0.65,
+      "source": "IMG_6013/frame_180.000s.jpg; Yandex S4 entrance 2012",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "26_east_shrubs",
+      "building": "way/32791835",
+      "kind": "shrubs",
+      "xy": [
+        371.9278681604705,
+        161.53075670998174
+      ],
+      "ground_radius_m": 0.6325,
+      "height_m": 0.65,
+      "source": "IMG_6013/frame_180.000s.jpg; Yandex S4 entrance 2012",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "26_east_shrubs",
+      "building": "way/32791835",
+      "kind": "shrubs",
+      "xy": [
+        373.433041341676,
+        162.07339258658735
+      ],
+      "ground_radius_m": 0.6325,
+      "height_m": 0.65,
+      "source": "IMG_6013/frame_180.000s.jpg; Yandex S4 entrance 2012",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "26_east_shrubs",
+      "building": "way/32791835",
+      "kind": "shrubs",
+      "xy": [
+        374.9382145228816,
+        162.61602846319295
+      ],
+      "ground_radius_m": 0.6325,
+      "height_m": 0.65,
+      "source": "IMG_6013/frame_180.000s.jpg; Yandex S4 entrance 2012",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "26_east_shrubs",
+      "building": "way/32791835",
+      "kind": "shrubs",
+      "xy": [
+        376.4433877040872,
+        163.15866433979858
+      ],
+      "ground_radius_m": 0.6325,
+      "height_m": 0.65,
+      "source": "IMG_6013/frame_180.000s.jpg; Yandex S4 entrance 2012",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "26_east_shrubs",
+      "building": "way/32791835",
+      "kind": "shrubs",
+      "xy": [
+        377.9485608852927,
+        163.70130021640418
+      ],
+      "ground_radius_m": 0.6325,
+      "height_m": 0.65,
+      "source": "IMG_6013/frame_180.000s.jpg; Yandex S4 entrance 2012",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "3_courtyard_conifers",
+      "building": "way/32791874",
+      "kind": "spruce",
+      "xy": [
+        95.87257105231004,
+        74.01113349727257
+      ],
+      "ground_radius_m": 0.23,
+      "height_m": 7.5,
+      "source": "IMG_6013/frame_090.000s.jpg",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "3_courtyard_conifers",
+      "building": "way/32791874",
+      "kind": "spruce",
+      "xy": [
+        101.74457366776139,
+        77.98959978295457
+      ],
+      "ground_radius_m": 0.23,
+      "height_m": 8.5,
+      "source": "IMG_6013/frame_090.000s.jpg",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "3_courtyard_pruned",
+      "building": "way/32791874",
+      "kind": "pruned_shrubs",
+      "xy": [
+        93.71159427002493,
+        46.277809607301805
+      ],
+      "ground_radius_m": 0.48299999999999993,
+      "height_m": 0.85,
+      "source": "IMG_6013/frame_090.000s.jpg",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "3_courtyard_pruned",
+      "building": "way/32791874",
+      "kind": "pruned_shrubs",
+      "xy": [
+        105.26886316969139,
+        73.75726064864531
+      ],
+      "ground_radius_m": 0.45999999999999996,
+      "height_m": 0.8,
+      "source": "IMG_6013/frame_090.000s.jpg",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "3_near_facade_shrubs",
+      "building": "way/32791874",
+      "kind": "shrubs",
+      "xy": [
+        91.10834743833595,
+        49.06548256568383
+      ],
+      "ground_radius_m": 0.6325,
+      "height_m": 0.65,
+      "source": "IMG_6013/frame_040.000s.jpg",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "3_near_facade_shrubs",
+      "building": "way/32791874",
+      "kind": "shrubs",
+      "xy": [
+        93.55735809133135,
+        49.93860731136174
+      ],
+      "ground_radius_m": 0.6325,
+      "height_m": 0.65,
+      "source": "IMG_6013/frame_040.000s.jpg",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "3_near_facade_shrubs",
+      "building": "way/32791874",
+      "kind": "shrubs",
+      "xy": [
+        96.00636874432674,
+        50.811732057039656
+      ],
+      "ground_radius_m": 0.6325,
+      "height_m": 0.65,
+      "source": "IMG_6013/frame_040.000s.jpg",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "3_near_facade_shrubs",
+      "building": "way/32791874",
+      "kind": "shrubs",
+      "xy": [
+        98.45537939732212,
+        51.68485680271757
+      ],
+      "ground_radius_m": 0.6325,
+      "height_m": 0.65,
+      "source": "IMG_6013/frame_040.000s.jpg",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "12_lawn_trees",
+      "building": "way/32791722",
+      "kind": "larch",
+      "xy": [
+        114.6468420173389,
+        31.57081548272167
+      ],
+      "ground_radius_m": 0.23,
+      "height_m": 11.5,
+      "source": "IMG_6012/frame_004.000s.jpg",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "12_lawn_trees",
+      "building": "way/32791722",
+      "kind": "larch",
+      "xy": [
+        129.20862624896426,
+        20.091870700736717
+      ],
+      "ground_radius_m": 0.23,
+      "height_m": 9.0,
+      "source": "IMG_6012/frame_004.000s.jpg",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "24_lawn_trees",
+      "building": "way/32791586",
+      "kind": "larch",
+      "xy": [
+        370.54687055899757,
+        115.45573868716598
+      ],
+      "ground_radius_m": 0.23,
+      "height_m": 11.0,
+      "source": "IMG_6013/frame_170.000s.jpg",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "24_lawn_trees",
+      "building": "way/32791586",
+      "kind": "larch",
+      "xy": [
+        328.63411723420495,
+        101.47356215844556
+      ],
+      "ground_radius_m": 0.23,
+      "height_m": 10.5,
+      "source": "IMG_6013/frame_170.000s.jpg",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "3_courtyard_conifers_back",
+      "building": "way/32791874",
+      "kind": "spruce",
+      "xy": [
+        103.7911645820152,
+        76.40721136970713
+      ],
+      "ground_radius_m": 0.23,
+      "height_m": 9.2,
+      "source": "IMG_6013/frame_090.000s.jpg",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "3_corner_conifers",
+      "building": "way/32791874",
+      "kind": "spruce",
+      "xy": [
+        95.23731697750317,
+        45.76010922592235
+      ],
+      "ground_radius_m": 0.23,
+      "height_m": 8.5,
+      "source": "IMG_6013/frame_040.000s.jpg; IMG_6013/frame_060.000s.jpg",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "3_corner_conifers",
+      "building": "way/32791874",
+      "kind": "spruce",
+      "xy": [
+        97.70835490669427,
+        48.2335669693897
+      ],
+      "ground_radius_m": 0.23,
+      "height_m": 7.2,
+      "source": "IMG_6013/frame_040.000s.jpg; IMG_6013/frame_060.000s.jpg",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    },
+    {
+      "group": "26_entrance_conifers_additional",
+      "building": "way/32791835",
+      "kind": "spruce",
+      "xy": [
+        306.9675937638697,
+        136.5152967105321
+      ],
+      "ground_radius_m": 0.23,
+      "height_m": 9.0,
+      "source": "IMG_6013/frame_180.000s.jpg",
+      "status": "video_guided_approximate_planting_positions_not_surveyed"
+    }
+  ],
+  "omitted": [
+    {
+      "group": "26_entrance_conifers",
+      "building": "way/32791835",
+      "kind": "spruce",
+      "xy": [
+        351.5905708680398,
+        155.26187864207088
+      ],
+      "ground_radius_m": 0.23,
+      "height_m": 7.5,
+      "source": "IMG_6013/frame_180.000s.jpg",
+      "status": "video_guided_approximate_planting_positions_not_surveyed",
+      "reason": "paving_or_entrance"
+    },
+    {
+      "group": "3_courtyard_conifers",
+      "building": "way/32791874",
+      "kind": "spruce",
+      "xy": [
+        110.9349847222315,
+        78.91269223781364
+      ],
+      "ground_radius_m": 0.23,
+      "height_m": 6.8,
+      "source": "IMG_6013/frame_090.000s.jpg",
+      "status": "video_guided_approximate_planting_positions_not_surveyed",
+      "reason": "paving_or_entrance"
+    },
+    {
+      "group": "3_courtyard_pruned",
+      "building": "way/32791874",
+      "kind": "pruned_shrubs",
+      "xy": [
+        100.16484757284968,
+        46.98605281020603
+      ],
+      "ground_radius_m": 0.43699999999999994,
+      "height_m": 0.75,
+      "source": "IMG_6013/frame_090.000s.jpg",
+      "status": "video_guided_approximate_planting_positions_not_surveyed",
+      "reason": "paving_or_entrance"
+    },
+    {
+      "group": "3_courtyard_pruned",
+      "building": "way/32791874",
+      "kind": "pruned_shrubs",
+      "xy": [
+        112.99790108665552,
+        74.66129568042372
+      ],
+      "ground_radius_m": 0.45999999999999996,
+      "height_m": 0.9,
+      "source": "IMG_6013/frame_090.000s.jpg",
+      "status": "video_guided_approximate_planting_positions_not_surveyed",
+      "reason": "paving_or_entrance"
+    },
+    {
+      "group": "3_near_facade_shrubs",
+      "building": "way/32791874",
+      "kind": "shrubs",
+      "xy": [
+        92.33285276483365,
+        49.502044938522786
+      ],
+      "ground_radius_m": 0.6325,
+      "height_m": 0.65,
+      "source": "IMG_6013/frame_040.000s.jpg",
+      "status": "video_guided_approximate_planting_positions_not_surveyed",
+      "reason": "plant_spacing"
+    },
+    {
+      "group": "3_near_facade_shrubs",
+      "building": "way/32791874",
+      "kind": "shrubs",
+      "xy": [
+        94.78186341782904,
+        50.3751696842007
+      ],
+      "ground_radius_m": 0.6325,
+      "height_m": 0.65,
+      "source": "IMG_6013/frame_040.000s.jpg",
+      "status": "video_guided_approximate_planting_positions_not_surveyed",
+      "reason": "plant_spacing"
+    },
+    {
+      "group": "3_near_facade_shrubs",
+      "building": "way/32791874",
+      "kind": "shrubs",
+      "xy": [
+        97.23087407082443,
+        51.24829442987861
+      ],
+      "ground_radius_m": 0.6325,
+      "height_m": 0.65,
+      "source": "IMG_6013/frame_040.000s.jpg",
+      "status": "video_guided_approximate_planting_positions_not_surveyed",
+      "reason": "plant_spacing"
+    },
+    {
+      "group": "3_near_facade_shrubs",
+      "building": "way/32791874",
+      "kind": "shrubs",
+      "xy": [
+        99.67988472381981,
+        52.121419175556525
+      ],
+      "ground_radius_m": 0.6325,
+      "height_m": 0.65,
+      "source": "IMG_6013/frame_040.000s.jpg",
+      "status": "video_guided_approximate_planting_positions_not_surveyed",
+      "reason": "plant_spacing"
+    },
+    {
+      "group": "12_lawn_trees",
+      "building": "way/32791722",
+      "kind": "larch",
+      "xy": [
+        102.93063501780692,
+        28.185052521132413
+      ],
+      "ground_radius_m": 0.23,
+      "height_m": 10.0,
+      "source": "IMG_6012/frame_004.000s.jpg",
+      "status": "video_guided_approximate_planting_positions_not_surveyed",
+      "reason": "paving_or_entrance"
+    },
+    {
+      "group": "3_courtyard_conifers_back",
+      "building": "way/32791874",
+      "kind": "spruce",
+      "xy": [
+        112.80408996942448,
+        77.78219719805843
+      ],
+      "ground_radius_m": 0.23,
+      "height_m": 8.0,
+      "source": "IMG_6013/frame_090.000s.jpg",
+      "status": "video_guided_approximate_planting_positions_not_surveyed",
+      "reason": "paving_or_entrance"
+    },
+    {
+      "group": "26_entrance_conifers_additional",
+      "building": "way/32791835",
+      "kind": "spruce",
+      "xy": [
+        349.24124710593327,
+        150.69441262226397
+      ],
+      "ground_radius_m": 0.23,
+      "height_m": 8.2,
+      "source": "IMG_6013/frame_180.000s.jpg",
+      "status": "video_guided_approximate_planting_positions_not_surveyed",
+      "reason": "paving_or_entrance"
+    }
+  ],
+  "physical_collisions_added": false,
+  "asset_method": "Собственная пространственная геометрия ветвей, спадающих хвойных побегов и мелких листьев; без шаров/эллипсоидов, прозрачных крон и одинаковых горизонтальных ярусов",
+  "visual_sources": [
+    "IMG_6013/frame_040.000s.jpg",
+    "IMG_6013/frame_090.000s.jpg",
+    "IMG_6013/frame_180.000s.jpg"
+  ],
+  "morphology_confidence": "Общий характер по видео; отдельные ветви и листовые группы процедурные, не натурный обмер"
+}

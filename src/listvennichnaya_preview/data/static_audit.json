@@ -1,0 +1,23 @@
+{
+  "status": "NO_SAVED_OSM_FOOTPRINT_CONFLICTS",
+  "footprint_conflicts": [],
+  "vehicle_dimensions_m": [
+    5.5,
+    2.1
+  ],
+  "wheelbase_m": 3.2,
+  "steering_joint_limit_rad": 0.55,
+  "rear_axle_turn_radius_m": 6.139332556052046,
+  "continuous_turn_outer_radius_m": 8.204262664923288,
+  "paving_disk_radius_m": 8.55,
+  "continuous_circular_sweep_margin_m": 0.3457373350767128,
+  "flare_max_curvature_upper_bound_per_m": 0.014308867816665129,
+  "min_turn_curvature_per_m": 0.16288415570748283,
+  "limitations": [
+    "Map exclusions only; unmapped trees, lamps, stairs, utilities and legal land rights require survey.",
+    "New disks and flares are engineering proposals, not real existing surfaces.",
+    "Smooth flare has tangent heading continuity; steering-rate transitions and dynamics not simulated.",
+    "Existing straight corridor widths are generated preview assumptions; road corridor swept fit is not surveyed.",
+    "No barriers or terrain features erased; no access permission inferred."
+  ]
+}

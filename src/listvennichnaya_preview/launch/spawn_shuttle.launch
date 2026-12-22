@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<launch>
+  <node pkg="listvennichnaya_preview" type="spawn_visual_shuttle.py" name="spawn_visual_shuttle" output="screen" />
+</launch>

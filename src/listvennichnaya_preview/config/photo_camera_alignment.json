@@ -1,0 +1,40 @@
+{
+  "method": "Actual hand-picked pixel-to-model PnP, unknown focal length grid, zero-distortion hypothesis, positive depth and outside-building checks",
+  "limits": "Model footprint and heights estimated; local feature reprojection alone does not establish correct global camera or actual dimensions. Corpus12 planar correspondences remain ambiguous; 15 calibrated views not claimed.",
+  "views": {
+    "photo_corpus3": {
+      "eye": [
+        99.05683377258822,
+        64.78647658387088,
+        4.144989329883858
+      ],
+      "target": [
+        119.26815026762242,
+        86.85431502699385,
+        6.26941677881746
+      ],
+      "rpy": [
+        0.005823418840191563,
+        -0.07087356712412797,
+        0.8292810199301793
+      ],
+      "hfov_rad": 0.8726646259971648,
+      "source_resolution": [
+        1920,
+        1250
+      ],
+      "source_photo": "outputs/final_visual_reconstruction/references/commons/Moscow - Listvenichnaya 3 - 2024-04-20.jpg",
+      "control_points": 18,
+      "rmse_px": 14.529339899448168,
+      "full_scene_match_verified": false,
+      "status": "Actual Gazebo pose and FOV captured; local feature reprojection verified, full scene match and photographer pose not established",
+      "confidence": "low/medium for approximate display alignment; no survey accuracy"
+    }
+  },
+  "rejected": {
+    "photo_corpus12": {
+      "reason": "All fitted poses are occluded by another wing of the same building: camera-to-landmark rays cross the footprint. A planar low-error fit is not a physically valid photograph pose.",
+      "previous_best_rmse_px": 32.92828722525089
+    }
+  }
+}

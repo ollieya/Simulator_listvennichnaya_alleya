@@ -1,0 +1,52 @@
+{
+  "status": "Mapped axes and photo-confirmed arch type; clear dimensions NOT measured; no shuttle access approval",
+  "floor_z_m": 0.12,
+  "floor_basis": "Join the existing estimated side-path datum, not a surveyed elevation",
+  "width_m": 3.5,
+  "width_basis": "Existing service-path assumption, not a measurement of the arch",
+  "spring_height_above_floor_m": 2.6,
+  "spring_basis": "Provisional arch proportion; no calibrated image or measured clearance",
+  "arch_segments": 20,
+  "passages": [
+    {
+      "way": "way/858862426",
+      "building": "way/27874464",
+      "visual": "completed_architecture_dorm2",
+      "lining_material": "red_brick",
+      "replace_red_plaster_with_brick": true,
+      "source": "https://commons.wikimedia.org/wiki/File:Moscow_-_Listvennichnaya_14_-_2026-09_-_p04.jpg",
+      "interior_source": "https://commons.wikimedia.org/wiki/File:Moscow_-_Listvennichnaya_14_-_2026-09_-_p08.jpg",
+      "photo_date": "2026-09-20",
+      "limits": "Plain barrel approximation; photographed cross ribs, side doors and windows not yet reconstructed"
+    },
+    {
+      "way": "way/858862427",
+      "building": "way/27874463",
+      "visual": "completed_architecture_dorm3",
+      "lining_material": "red_plaster",
+      "source": "https://commons.wikimedia.org/wiki/File:Moscow_-_Listvennichnaya_16_-_2026-09_-_p05.jpg",
+      "interior_source": "https://commons.wikimedia.org/wiki/File:Moscow_-_Listvennichnaya_16_-_2026-09_-_p06.jpg",
+      "photo_date": "2026-09-20",
+      "limits": "Mapped block node8006259869 retained; barrel approximation, no measured swept clearance"
+    },
+    {
+      "way": "way/68706090",
+      "building": "way/27874465",
+      "visual": "completed_architecture_dorm1",
+      "lining_material": "cream_plaster",
+      "source": "https://commons.wikimedia.org/wiki/File:Moscow_-_Listvennichnaya_12_-_2026-009_-_p11.jpg",
+      "photo_date": "2026-09",
+      "limits": "Cross ribs and inner doors remain simplified; measured clearance and access not established; mapped gates preserved"
+    },
+    {
+      "way": "way/839891693",
+      "building": "way/27874394",
+      "visual": "completed_architecture_dorm13",
+      "lining_material": "cream_plaster",
+      "source": "https://commons.wikimedia.org/wiki/File:Moscow_-_Listvennichnaya_18_-_2026-09_-_p06.jpg",
+      "photo_date": "2026-09",
+      "limits": "Cross ribs and inner doors remain simplified; measured clearance and access not established; mapped gates preserved"
+    }
+  ],
+  "deferred": []
+}

@@ -1,0 +1,1377 @@
+{
+  "source": "campus_geodata/raw/corridor_context.osm",
+  "bounds": "original OSM response bounds plus ground support around existing whole footprints; not a surveyed campus edge",
+  "support_margin_m": 2.0,
+  "external_ground_area_m2": 555062.5487147387,
+  "external_mapped_paving_m2": 44947.40654627883,
+  "external_buildings": [
+    {
+      "id": "way/27739009",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/27743496",
+      "height_m": 15.5,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/27871831",
+      "height_m": 27.900000000000002,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/27871835",
+      "height_m": 27.900000000000002,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/27872438",
+      "height_m": 27.900000000000002,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/27872440",
+      "height_m": 37.2,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/27872441",
+      "height_m": 43.4,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/28817604",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/30427071",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/32791291",
+      "height_m": 46.5,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/32791297",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/32791588",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/32791718",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/32791720",
+      "height_m": 49.6,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/32792021",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/32792022",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/32792023",
+      "height_m": 49.6,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/51277487",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/89005101",
+      "height_m": 3.1,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/100713581",
+      "height_m": 3.1,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/108296053",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/108296264",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/108296265",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/110923156",
+      "height_m": 6.2,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/135381287",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/135410746",
+      "height_m": 3.1,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/135410747",
+      "height_m": 3.1,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/135410748",
+      "height_m": 3.1,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/135410751",
+      "height_m": 3.1,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/221665012",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/273077344",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/273077346",
+      "height_m": 18.6,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/273077349",
+      "height_m": 18.6,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/273077355",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/273077359",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/273077361",
+      "height_m": 3.1,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/273077363",
+      "height_m": 15.5,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/273077365",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/273077371",
+      "height_m": 6.2,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/273077373",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/273077378",
+      "height_m": 15.5,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/273077384",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/273077387",
+      "height_m": 3.1,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/273077394",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/273077397",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/279461096",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/279461097",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/279461098",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/279461103",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/279461104",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/293288199",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/306362246",
+      "height_m": 3.1,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/306362247",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/448542421",
+      "height_m": 3.1,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/448542422",
+      "height_m": 3.1,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/465200063",
+      "height_m": 12.4,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/605601031",
+      "height_m": 3.1,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/605601033",
+      "height_m": 3.1,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/605629446",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/654425023",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/654425026",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/654425028",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/654425029",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/654425031",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/654425032",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/654425033",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/654425038",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/654425039",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/654425041",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/654425042",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/654425043",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/654425044",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/654425045",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/654425046",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/654425047",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/654425048",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/654425049",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/654425050",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/654425051",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/654425052",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/654425053",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/654425054",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/654425055",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/654425066",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/654425067",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/654425068",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/654425070",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/654425071",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/654425072",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/654425073",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/658517623",
+      "height_m": 43.4,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/719383908",
+      "height_m": 3.1,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/719387326",
+      "height_m": 3.1,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/754199688",
+      "height_m": 3.1,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/839537570",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/839550197",
+      "height_m": 34.1,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/839550218",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/843215515",
+      "height_m": 6.2,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/899557463",
+      "height_m": 3.1,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/900013397",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/905452303",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/1155976917",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/1155976918",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/1155976919",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/1155976920",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/1155976921",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/1155976922",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/1155976923",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/1328512570",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/1419296922",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    },
+    {
+      "id": "way/1419296923",
+      "height_m": 9.3,
+      "height_basis": "OSM height/levels, otherwise 3 floors estimated; no arbitrary 65m cap",
+      "footprint": "original complete OSM way",
+      "facade_rhythm": "estimated low-detail grid, not photographically confirmed",
+      "physics": "closed simplified static walls and roof"
+    }
+  ],
+  "external_trees": [
+    {
+      "xy": [
+        22.164582190738408,
+        -199.94839111126055
+      ],
+      "mapped_group": "way/839537539",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        321.5059341526553,
+        -202.5201765030455
+      ],
+      "mapped_group": "way/839537540",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        334.9261909680285,
+        -198.09141303883695
+      ],
+      "mapped_group": "way/839537540",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        13.170354331861049,
+        427.78188492645734
+      ],
+      "mapped_group": "way/839537543",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        19.568417773100066,
+        408.7031698823398
+      ],
+      "mapped_group": "way/839537543",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        -2.650248618089151,
+        459.2223655297545
+      ],
+      "mapped_group": "way/839537543",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        761.5399698750151,
+        -67.4655921893791
+      ],
+      "mapped_group": "way/839537555",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        791.1843687073309,
+        -202.77874069760156
+      ],
+      "mapped_group": "way/839537555",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        603.9695537605137,
+        504.10219424198993
+      ],
+      "mapped_group": "way/839537567",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        582.2347783907582,
+        490.91059712742344
+      ],
+      "mapped_group": "way/839537567",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        451.357570642109,
+        484.25396141967167
+      ],
+      "mapped_group": "way/839537567",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        468.10544919669337,
+        461.6461063789202
+      ],
+      "mapped_group": "way/839537567",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        516.3314788814446,
+        465.8689239792112
+      ],
+      "mapped_group": "way/839537567",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        451.71595741507343,
+        526.5962944485801
+      ],
+      "mapped_group": "way/839537567",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        423.98002471186373,
+        513.6641276260715
+      ],
+      "mapped_group": "way/839537567",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        436.5380827254424,
+        536.5888834928622
+      ],
+      "mapped_group": "way/839537567",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        576.7614111477241,
+        485.24394085119803
+      ],
+      "mapped_group": "way/839537567",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        515.8772082046904,
+        472.4366541907477
+      ],
+      "mapped_group": "way/839537567",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        466.2234161821397,
+        483.978399123214
+      ],
+      "mapped_group": "way/839537567",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        546.2138336263866,
+        475.17903552033937
+      ],
+      "mapped_group": "way/839537567",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        313.1495221191359,
+        560.1979959310395
+      ],
+      "mapped_group": "way/839537568",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        318.30551654921885,
+        565.7766457279171
+      ],
+      "mapped_group": "way/839537568",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        349.23473444516003,
+        581.807238936757
+      ],
+      "mapped_group": "way/839537568",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        -88.03274711064029,
+        392.79206444233034
+      ],
+      "mapped_group": "way/839537573",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        -50.95286033337273,
+        424.25931351335646
+      ],
+      "mapped_group": "way/839537573",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        -45.55901977741908,
+        417.2494719509842
+      ],
+      "mapped_group": "way/839537573",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        -50.164416828446534,
+        418.41990170820054
+      ],
+      "mapped_group": "way/839537573",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        410.1130236907751,
+        -179.70849508143573
+      ],
+      "mapped_group": "way/839537575",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        -159.52200412812792,
+        181.56512474493053
+      ],
+      "mapped_group": "way/839537603",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        -132.50494318343902,
+        192.59118929324526
+      ],
+      "mapped_group": "way/839537603",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        -121.86670646364261,
+        189.25073682450127
+      ],
+      "mapped_group": "way/839537603",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        51.26580938451501,
+        272.4409361208294
+      ],
+      "mapped_group": "way/839537604",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        149.90845110380357,
+        243.23141535923838
+      ],
+      "mapped_group": "way/839537604",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        94.2421040017203,
+        269.1104386810237
+      ],
+      "mapped_group": "way/839537604",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        65.46188563612561,
+        247.5266513641919
+      ],
+      "mapped_group": "way/839537604",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        132.15136905759712,
+        236.75026783863598
+      ],
+      "mapped_group": "way/839537604",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        64.60641238158286,
+        274.91816803268057
+      ],
+      "mapped_group": "way/839537604",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        136.32272243622108,
+        287.56315896781473
+      ],
+      "mapped_group": "way/839537604",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        105.42214096045664,
+        271.5542719740159
+      ],
+      "mapped_group": "way/839537604",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        94.41719297725247,
+        221.59768607479734
+      ],
+      "mapped_group": "way/839537604",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        106.09142624668198,
+        261.15725128957143
+      ],
+      "mapped_group": "way/839537604",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        134.86828984064908,
+        277.3706503920607
+      ],
+      "mapped_group": "way/839537604",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        -51.94825272811078,
+        -90.25995910735155
+      ],
+      "mapped_group": "way/839537611",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        545.4503897906044,
+        -189.66192556100842
+      ],
+      "mapped_group": "way/839539151",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        176.41874799599708,
+        568.7469770568633
+      ],
+      "mapped_group": "way/839552475",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        211.50153879452014,
+        641.2052861935057
+      ],
+      "mapped_group": "way/839552475",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        1002.3005792784985,
+        -17.050885606698998
+      ],
+      "mapped_group": "way/839557486",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        1003.8209877127421,
+        -23.998978451979696
+      ],
+      "mapped_group": "way/839557486",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        1012.39590813169,
+        -103.25482778560286
+      ],
+      "mapped_group": "way/839557486",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        1021.4486677869972,
+        -83.66379460925563
+      ],
+      "mapped_group": "way/839557486",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        1011.7427410911731,
+        -12.858248011474046
+      ],
+      "mapped_group": "way/839557486",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        1022.1767168084949,
+        -114.22165443341646
+      ],
+      "mapped_group": "way/839557486",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        747.2175062832829,
+        553.7669828679115
+      ],
+      "mapped_group": "way/839891708",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        665.6153777266868,
+        524.9233989321084
+      ],
+      "mapped_group": "way/839891708",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        649.2234350840687,
+        521.1078822710454
+      ],
+      "mapped_group": "way/839891708",
+      "individual_position": "estimated"
+    },
+    {
+      "xy": [
+        707.2275568633236,
+        536.1119534748865
+      ],
+      "mapped_group": "way/839891708",
+      "individual_position": "estimated"
+    }
+  ],
+  "shore_area_m2": 3406.9746680944445,
+  "shore_profile": {
+    "status": "mapped_plan_with_estimated_heights_and_shore_profile",
+    "source": "campus_geodata/raw/corridor_context.osm",
+    "shore_width_m": 3.0,
+    "shore_water_z_m": -0.45,
+    "shore_land_z_m": 0.0,
+    "shore_source": "outputs/final_completion/references/geography/kalugafoto_178.jpg; Кирилл Сальников, ноябрь 2024",
+    "shore_dimensions": "Пологий покрытый листвой берег подтверждён фото; ширина и глубина оценочные, не DEM",
+    "distant_tree_area_m2": 500,
+    "maximum_distant_trees": 500,
+    "road_default_widths_m": {
+      "footway": 1.5,
+      "path": 1.5,
+      "service": 3.5,
+      "residential": 4.5,
+      "unclassified": 4.5,
+      "tertiary": 8.0,
+      "secondary": 10.0,
+      "pedestrian": 2,
+      "primary": 6.0,
+      "track": 2.5,
+      "cycleway": 3
+    },
+    "road_width_status": "Same model defaults as core paths to avoid artificial width jumps; explicit OSM width used where present; defaults are estimates, not ground measurements"
+  },
+  "DEM_used_for_road_heights": false,
+  "physical_geometry_changed": true,
+  "new_building_ids_added": false,
+  "integration_requirement": "Use prepare_shore() to remove soft_pond_banks from flat ground/grass visuals; do not overlay unchanged zero-height ground."
+}

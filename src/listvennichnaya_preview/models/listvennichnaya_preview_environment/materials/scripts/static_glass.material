@@ -1,0 +1,36 @@
+material campus/ShuttleGlass
+{
+ technique
+ {
+  pass
+  {
+   ambient 0.6 0.65 0.68 1
+   diffuse 0.68 0.73 0.76 1
+   specular 0.7 0.8 0.9 1 65
+   texture_unit
+   {
+    texture soft_environment.png
+    env_map spherical
+    filtering trilinear
+   }
+  }
+ }
+}
+material campus/AutumnWater
+{
+ technique
+ {
+  pass
+  {
+   ambient 0.24 0.26 0.24 1
+   diffuse 0.32 0.36 0.34 1
+   specular 0.5 0.55 0.6 1 70
+   texture_unit
+   {
+    texture soft_environment.png
+    env_map spherical
+    filtering trilinear
+   }
+  }
+ }
+}

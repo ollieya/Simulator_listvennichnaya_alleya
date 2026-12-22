@@ -1,0 +1,25 @@
+{
+  "status": "mapped_plan_with_estimated_heights_and_shore_profile",
+  "source": "campus_geodata/raw/corridor_context.osm",
+  "shore_width_m": 3.0,
+  "shore_water_z_m": -0.45,
+  "shore_land_z_m": 0.0,
+  "shore_source": "outputs/final_completion/references/geography/kalugafoto_178.jpg; Кирилл Сальников, ноябрь 2024",
+  "shore_dimensions": "Пологий покрытый листвой берег подтверждён фото; ширина и глубина оценочные, не DEM",
+  "distant_tree_area_m2": 500,
+  "maximum_distant_trees": 500,
+  "road_default_widths_m": {
+    "footway": 1.5,
+    "path": 1.5,
+    "service": 3.5,
+    "residential": 4.5,
+    "unclassified": 4.5,
+    "tertiary": 8.0,
+    "secondary": 10.0,
+    "pedestrian": 2,
+    "primary": 6.0,
+    "track": 2.5,
+    "cycleway": 3
+  },
+  "road_width_status": "Same model defaults as core paths to avoid artificial width jumps; explicit OSM width used where present; defaults are estimates, not ground measurements"
+}

@@ -1,0 +1,177 @@
+{
+  "private_model": "listvennichnaya_training_environment",
+  "private_assets": [
+    {
+      "path": "models/listvennichnaya_training_environment/meshes/wood_trunks_benches.dae",
+      "sha256": "7d098bd474a44e15aa6a9ff54d9cc2d031c03ae392579ce77f08393523a9ec27"
+    },
+    {
+      "path": "models/listvennichnaya_training_environment/meshes/wood_trunks_benches_visual.dae",
+      "sha256": "8cf0293c5135f24fc8fd866dab1d91909a9d2536f98270dfd643dbcc0a97b05f"
+    },
+    {
+      "path": "models/listvennichnaya_training_environment/meshes/avenue_larch_stems_0_0.dae",
+      "sha256": "dbe5224ca6242dd809c223da581bb6891c4b590964c686e74bc44c3fdee77bbc"
+    },
+    {
+      "path": "models/listvennichnaya_training_environment/meshes/avenue_larch_stems_0_0_visual.dae",
+      "sha256": "7b296ab813bf3129f3f6719eb66f7442ed828490f887b9b8586dd7ee641d97d5"
+    },
+    {
+      "path": "models/listvennichnaya_training_environment/meshes/avenue_larch_needles_0_0_0.dae",
+      "sha256": "f48d1a55970a69cc20a851feb680434c0b93f3f869325fc5fe61547c169e600e"
+    },
+    {
+      "path": "models/listvennichnaya_training_environment/meshes/avenue_larch_needles_1_0_0.dae",
+      "sha256": "0f2d52864bee758406958f259892c77d640aad3bfc07905650830421217bf147"
+    },
+    {
+      "path": "models/listvennichnaya_training_environment/meshes/avenue_larch_needles_2_0_0.dae",
+      "sha256": "580a3304edde0d2922f87304557cad3906754690d75122dc716ce00a7bf1e7c5"
+    },
+    {
+      "path": "models/listvennichnaya_training_environment/meshes/lod_avenue_stems_0_0.dae",
+      "sha256": "551a7d1d6cccc1205857995bbf3c3f6e0c3696ad7080b87f6a13476dfe42c558"
+    },
+    {
+      "path": "models/listvennichnaya_training_environment/meshes/lod_avenue_foliage_0_0.dae",
+      "sha256": "a4834b4adaababb9e3944c8151db148686c0f2c8cc9ef50fb9f1cb57053fa479"
+    },
+    {
+      "path": "models/listvennichnaya_training_environment/meshes/road.dae",
+      "sha256": "7bfeea92a52dbafb8b6926badf63be75b1dde3f50560a8d372bb04423d5b77cf"
+    },
+    {
+      "path": "models/listvennichnaya_training_environment/meshes/road_visual.dae",
+      "sha256": "3395fc3294965f9a07e256ec830cc1245adf156217fb10c761e491ae453d1823"
+    },
+    {
+      "path": "models/listvennichnaya_training_environment/meshes/speed_bumps.dae",
+      "sha256": "1bb01ccbe37214ef453bcda240070eba671fa40335a340cc086c0a8a699d7de8"
+    },
+    {
+      "path": "models/listvennichnaya_training_environment/meshes/speed_bumps_visual.dae",
+      "sha256": "3cd69cac9fe765e7522a5c63e15a29f45d1206b7f2f9cac621101ca05f9d6604"
+    },
+    {
+      "path": "models/listvennichnaya_training_environment/meshes/curbs.dae",
+      "sha256": "30d76bbedc567f534443920f901d477dded0779294bf4ff616a381118e7df4eb"
+    },
+    {
+      "path": "models/listvennichnaya_training_environment/meshes/curbs_visual.dae",
+      "sha256": "7053cce26250aba78c27dd00d263a3b40ca92080e532ce62a0c9723213ad7b62"
+    },
+    {
+      "path": "models/listvennichnaya_training_environment/meshes/ramp.dae",
+      "sha256": "dce34bcec0c9e1b72aff5b06f80069f1e273d0a9ffe784e2b7c255a2004dfd70"
+    },
+    {
+      "path": "models/listvennichnaya_training_environment/meshes/ramp_visual.dae",
+      "sha256": "d413582255417335154c991e7a2963ba6b6256a6c716c34ff92522ec9a81c139"
+    },
+    {
+      "path": "models/listvennichnaya_training_environment/meshes/walkways.dae",
+      "sha256": "5b0d5ecf87e15afc32ea2c85c66897140c2c4f4032e03929d508ca3ef8b06443"
+    },
+    {
+      "path": "models/listvennichnaya_training_environment/meshes/walkways_visual.dae",
+      "sha256": "3aee318630c25889dc147c00dae998c80b7df9faefe4dd85a68939b7b5b85442"
+    },
+    {
+      "path": "models/listvennichnaya_training_environment/meshes/training_west_lawn.dae",
+      "sha256": "a76fa82368cfef09e152893fccd40d7770bbcc8e5cb70472de541fe6c4a05c24"
+    }
+  ],
+  "original_assets": [
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/curbs.dae",
+      "sha256": "3ecd05316dfd13d34ced2f8f2123cbf02c46cb474385aca47730a096bafe4545"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/curbs_visual.dae",
+      "sha256": "098259cf6b8b23e8c775eb862bd77daf06a61505057d22e2ae85408ccef15e31"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/ramp.dae",
+      "sha256": "5ed0dfcb29e8d0191e528602dec10ded89797a17fe9ba475ce902ee8270e8464"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/ramp_visual.dae",
+      "sha256": "929d300e2a7b12e383e3770fcfb4fac97defb62bd76b4482466949c08e675171"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/road.dae",
+      "sha256": "e6db25338121a7ecbbbd168c87d00175878c14c2f69326cd8f5b62b68743e6cc"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/road_visual.dae",
+      "sha256": "e2a19db6504dd8341f2bdbf3cf1222dc22288626c3b6c06e2e7080c88fd422b1"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/speed_bumps.dae",
+      "sha256": "1bb01ccbe37214ef453bcda240070eba671fa40335a340cc086c0a8a699d7de8"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/speed_bumps_visual.dae",
+      "sha256": "3cd69cac9fe765e7522a5c63e15a29f45d1206b7f2f9cac621101ca05f9d6604"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/walkways.dae",
+      "sha256": "b5297c027a430e51e1590312c1ff540ff7f33d307a075361a2aabcc41e0c6b4f"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/walkways_visual.dae",
+      "sha256": "f52618a72075d5e166ce3654696375574ec709571ac56ca6a550e216d61ae523"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/alley_reference_row_sprays_0.dae",
+      "sha256": "29d256e517380ee30c23e1d083577d64b4266e2547317e04cb7411dc09725d91"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/alley_reference_row_sprays_1.dae",
+      "sha256": "4705cadb1d5eba7865e9675eea7ff91e8198ce579f19ecd874ee1a730ea78055"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/alley_reference_row_sprays_2.dae",
+      "sha256": "b526b00244145bebf820b9841a9806aa38b905d7e28f1afa1d622db020054f73"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/avenue_larch_needles_0_0_0.dae",
+      "sha256": "16833c427a5a5df9706961d6e58c54a7fb3e0891b0c04a6b36df00a7f7668351"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/avenue_larch_needles_1_0_0.dae",
+      "sha256": "28ade1e561a5ea737a17b020729147dae5b7c8748c73487ec497a28160b5d847"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/avenue_larch_needles_2_0_0.dae",
+      "sha256": "6608aa2797b58284d0276ac09a134a5dd6151e14be0bb256aecc93dff925eb17"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/avenue_larch_stems_0_0.dae",
+      "sha256": "772668ddb2fa6efa9568e275a3729b4e9da134cc5246f7f59664997f79f281a7"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/avenue_larch_stems_0_0_visual.dae",
+      "sha256": "13d75d5417f5a32c9bab295e84a6ecdfb55c4c5cda369ef63f4f4d166b561e96"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/lod_avenue_foliage_0_0.dae",
+      "sha256": "66e9587896d28da934547bdef2f92c83e9ec5089974c59ec92615ecfe5173473"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/lod_avenue_stems_0_0.dae",
+      "sha256": "a53ef205dc49265876541a42a06473b54a080de5d190220150b2cb6d095d4181"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/wood_trunks_benches.dae",
+      "sha256": "fdfb68c1376a4e735353da27dcb0a284999675c403b7c775bbf7dc814f885876"
+    },
+    {
+      "path": "models/listvennichnaya_preview_environment/meshes/wood_trunks_benches_visual.dae",
+      "sha256": "097c4d20ef74f5e23b75ab1ac1bba0304582969e10cfe73fdec0c4f4723b6ab7"
+    }
+  ],
+  "original_scene_restored": true,
+  "project_edits_only_in_variant": true
+}

@@ -1,0 +1,474 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.6">
+  <model name="listvennichnaya_base">
+    <static>true</static>
+    <link name="diagram">
+      <visual name="CampusLabel1">
+        <pose>1020.8606819595308 280.88784926628585 1.1 0 0 0</pose>
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>42 9.302931596091206</size>
+          </plane>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://listvennichnaya_base/materials/scripts</uri>
+            <uri>model://listvennichnaya_base/materials/textures</uri>
+            <name>CampusLabel1</name>
+          </script>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="CampusLabel2">
+        <pose>907.3002818964112 238.01393674247 1.1 0 0 0</pose>
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>42 9.302931596091206</size>
+          </plane>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://listvennichnaya_base/materials/scripts</uri>
+            <uri>model://listvennichnaya_base/materials/textures</uri>
+            <name>CampusLabel2</name>
+          </script>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="CampusLabel3">
+        <pose>788.0412889932469 193.5553970241795 1.1 0 0 0</pose>
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>42 9.302931596091206</size>
+          </plane>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://listvennichnaya_base/materials/scripts</uri>
+            <uri>model://listvennichnaya_base/materials/textures</uri>
+            <name>CampusLabel3</name>
+          </script>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="CampusLabel4">
+        <pose>1028.3381794246238 160.35811857367304 1.1 0 0 0</pose>
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>42 9.302931596091206</size>
+          </plane>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://listvennichnaya_base/materials/scripts</uri>
+            <uri>model://listvennichnaya_base/materials/textures</uri>
+            <name>CampusLabel4</name>
+          </script>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="CampusLabel5">
+        <pose>1094.5555370414695 165.2735836349031 1.1 0 0 0</pose>
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>42 9.302931596091206</size>
+          </plane>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://listvennichnaya_base/materials/scripts</uri>
+            <uri>model://listvennichnaya_base/materials/textures</uri>
+            <name>CampusLabel5</name>
+          </script>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="CampusLabel6">
+        <pose>1083.6475087018605 201.16686972076013 1.1 0 0 0</pose>
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>42 12.310344827586206</size>
+          </plane>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://listvennichnaya_base/materials/scripts</uri>
+            <uri>model://listvennichnaya_base/materials/textures</uri>
+            <name>CampusLabel6</name>
+          </script>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="CampusLabel7">
+        <pose>256.73035302236735 49.306945124709934 1.1 0 0 0</pose>
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>42 8.981132075471699</size>
+          </plane>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://listvennichnaya_base/materials/scripts</uri>
+            <uri>model://listvennichnaya_base/materials/textures</uri>
+            <name>CampusLabel7</name>
+          </script>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="CampusLabel8">
+        <pose>338.51854194764576 71.50811401610785 1.1 0 0 0</pose>
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>42 8.350877192982455</size>
+          </plane>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://listvennichnaya_base/materials/scripts</uri>
+            <uri>model://listvennichnaya_base/materials/textures</uri>
+            <name>CampusLabel8</name>
+          </script>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="CampusLabel9">
+        <pose>38.38081512504912 -43.616754453622626 1.1 0 0 0</pose>
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>42 10.696629213483146</size>
+          </plane>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://listvennichnaya_base/materials/scripts</uri>
+            <uri>model://listvennichnaya_base/materials/textures</uri>
+            <name>CampusLabel9</name>
+          </script>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="CampusLabel10">
+        <pose>152.21908294804217 -36.614347434889616 1.1 0 0 0</pose>
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>42 8.350877192982455</size>
+          </plane>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://listvennichnaya_base/materials/scripts</uri>
+            <uri>model://listvennichnaya_base/materials/textures</uri>
+            <name>CampusLabel10</name>
+          </script>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="CampusLabel11">
+        <pose>324.40727177874123 161.92514795367657 1.1 0 0 0</pose>
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>42 8.350877192982455</size>
+          </plane>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://listvennichnaya_base/materials/scripts</uri>
+            <uri>model://listvennichnaya_base/materials/textures</uri>
+            <name>CampusLabel11</name>
+          </script>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="CampusLabel12">
+        <pose>268.60287184456126 208.13047454758197 1.1 0 0 0</pose>
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>42 12.310344827586206</size>
+          </plane>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://listvennichnaya_base/materials/scripts</uri>
+            <uri>model://listvennichnaya_base/materials/textures</uri>
+            <name>CampusLabel12</name>
+          </script>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="CampusLabel13">
+        <pose>99.22226681604465 77.89581445332584 1.1 0 0 0</pose>
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>42 8.981132075471699</size>
+          </plane>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://listvennichnaya_base/materials/scripts</uri>
+            <uri>model://listvennichnaya_base/materials/textures</uri>
+            <name>CampusLabel13</name>
+          </script>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="CampusLabel14">
+        <pose>390 470 1.1 0 0 0</pose>
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>310 59.88221436984688</size>
+          </plane>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://listvennichnaya_base/materials/scripts</uri>
+            <uri>model://listvennichnaya_base/materials/textures</uri>
+            <name>CampusLabel14</name>
+          </script>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="CampusLabel15">
+        <pose>850 70 1.1 0 0 0</pose>
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>180 32.93375394321767</size>
+          </plane>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://listvennichnaya_base/materials/scripts</uri>
+            <uri>model://listvennichnaya_base/materials/textures</uri>
+            <name>CampusLabel15</name>
+          </script>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="CampusLabel16">
+        <pose>700 -115 1.1 0 0 0</pose>
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>220 26.473029045643152</size>
+          </plane>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://listvennichnaya_base/materials/scripts</uri>
+            <uri>model://listvennichnaya_base/materials/textures</uri>
+            <name>CampusLabel16</name>
+          </script>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="CampusLabel17">
+        <pose>215 -100 1.1 0 0 0</pose>
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>220 36.08</size>
+          </plane>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://listvennichnaya_base/materials/scripts</uri>
+            <uri>model://listvennichnaya_base/materials/textures</uri>
+            <name>CampusLabel17</name>
+          </script>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="CampusLabel18">
+        <pose>1170 450 1.1 0 0 0</pose>
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>23 15.333333333333334</size>
+          </plane>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://listvennichnaya_base/materials/scripts</uri>
+            <uri>model://listvennichnaya_base/materials/textures</uri>
+            <name>CampusLabel18</name>
+          </script>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="CampusLabel19">
+        <pose>1090 -70 1.1 0 0 0</pose>
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>108 16.57787810383747</size>
+          </plane>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://listvennichnaya_base/materials/scripts</uri>
+            <uri>model://listvennichnaya_base/materials/textures</uri>
+            <name>CampusLabel19</name>
+          </script>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="buildings">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_base/meshes/buildings.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.56 0.43 0.29 1</ambient>
+          <diffuse>0.56 0.43 0.29 1</diffuse>
+          <emissive>0.168 0.129 0.087 1</emissive>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="building_fill">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_base/meshes/building_fill.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.91 0.86 0.75 1</ambient>
+          <diffuse>0.91 0.86 0.75 1</diffuse>
+          <emissive>0.273 0.258 0.22499999999999998 1</emissive>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="landcover">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_base/meshes/landcover.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.68 0.77 0.62 1</ambient>
+          <diffuse>0.68 0.77 0.62 1</diffuse>
+          <emissive>0.20400000000000001 0.23099999999999998 0.186 1</emissive>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="water">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_base/meshes/water.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.46 0.7 0.79 1</ambient>
+          <diffuse>0.46 0.7 0.79 1</diffuse>
+          <emissive>0.138 0.21 0.237 1</emissive>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="water_edge">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_base/meshes/water_edge.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.25 0.5 0.6 1</ambient>
+          <diffuse>0.25 0.5 0.6 1</diffuse>
+          <emissive>0.075 0.15 0.18 1</emissive>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="network">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_base/meshes/network.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.52 0.56 0.55 1</ambient>
+          <diffuse>0.52 0.56 0.55 1</diffuse>
+          <emissive>0.156 0.168 0.165 1</emissive>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="axis">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_base/meshes/axis.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.05 0.57 0.68 1</ambient>
+          <diffuse>0.05 0.57 0.68 1</diffuse>
+          <emissive>0.015 0.17099999999999999 0.20400000000000001 1</emissive>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="passenger">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_base/meshes/passenger.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.78 0.19 0.39 1</ambient>
+          <diffuse>0.78 0.19 0.39 1</diffuse>
+          <emissive>0.23399999999999999 0.056999999999999995 0.11699999999999999 1</emissive>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="barriers">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_base/meshes/barriers.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.77 0.25 0.16 1</ambient>
+          <diffuse>0.77 0.25 0.16 1</diffuse>
+          <emissive>0.23099999999999998 0.075 0.048 1</emissive>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="furniture">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_base/meshes/furniture.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.71 0.33 0.21 1</ambient>
+          <diffuse>0.71 0.33 0.21 1</diffuse>
+          <emissive>0.213 0.099 0.063 1</emissive>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="boundary">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_base/meshes/boundary.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.55 0.6 0.54 1</ambient>
+          <diffuse>0.55 0.6 0.54 1</diffuse>
+          <emissive>0.165 0.18 0.162 1</emissive>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+    </link>
+  </model>
+</sdf>

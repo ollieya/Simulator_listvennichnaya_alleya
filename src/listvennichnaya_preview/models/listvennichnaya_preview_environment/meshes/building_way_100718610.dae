@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1">
+  <asset>
+    <created>2026-11-02T00:00:00Z</created>
+    <modified>2026-11-02T00:00:00Z</modified>
+    <unit name="meter" meter="1" />
+    <up_axis>Z_UP</up_axis>
+  </asset>
+  <library_geometries>
+    <geometry id="geo">
+      <mesh>
+        <source id="pos">
+          <float_array id="pos-arr" count="60">850.6143643 163.0722630 0.0000000 860.3382763 166.5479516 0.0000000 860.3382763 166.5479516 3.7000000 850.6143643 163.0722630 3.7000000 860.3382763 166.5479516 0.0000000 859.6173136 168.5185059 0.0000000 859.6173136 168.5185059 3.7000000 860.3382763 166.5479516 3.7000000 859.6173136 168.5185059 0.0000000 849.9372772 164.9871582 0.0000000 849.9372772 164.9871582 3.7000000 859.6173136 168.5185059 3.7000000 849.9372772 164.9871582 0.0000000 850.6143643 163.0722630 0.0000000 850.6143643 163.0722630 3.7000000 849.9372772 164.9871582 3.7000000 849.9372772 164.9871582 3.7000000 850.6143643 163.0722630 3.7000000 860.3382763 166.5479516 3.7000000 859.6173136 168.5185059 3.7000000</float_array>
+          <technique_common>
+            <accessor source="#pos-arr" count="20" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="norm">
+          <float_array id="norm-arr" count="60">0.3365823 -0.9416541 0.0000000 0.3365823 -0.9416541 0.0000000 0.3365823 -0.9416541 0.0000000 0.3365823 -0.9416541 0.0000000 0.9391185 0.3435934 0.0000000 0.9391185 0.3435934 0.0000000 0.9391185 0.3435934 0.0000000 0.9391185 0.3435934 -0.0000000 -0.3427144 0.9394396 0.0000000 -0.3427144 0.9394396 0.0000000 -0.3427144 0.9394396 0.0000000 -0.3427144 0.9394396 0.0000000 -0.9427983 -0.3333637 0.0000000 -0.9427983 -0.3333637 0.0000000 -0.9427983 -0.3333637 0.0000000 -0.9427983 -0.3333637 0.0000000 -0.0000000 0.0000000 1.0000000 -0.0000000 0.0000000 1.0000000 -0.0000000 0.0000000 1.0000000 0.0000000 0.0000000 1.0000000</float_array>
+          <technique_common>
+            <accessor source="#norm-arr" count="20" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="vertices">
+          <input semantic="POSITION" source="#pos" />
+        </vertices>
+        <triangles count="10">
+          <input semantic="VERTEX" source="#vertices" offset="0" />
+          <input semantic="NORMAL" source="#norm" offset="1" />
+          <p>0 0 1 1 2 2 0 0 2 2 3 3 4 4 5 5 6 6 4 4 6 6 7 7 8 8 9 9 10 10 8 8 10 10 11 11 12 12 13 13 14 14 12 12 14 14 15 15 16 16 17 17 18 18 18 18 19 19 16 16</p>
+        </triangles>
+      </mesh>
+    </geometry>
+  </library_geometries>
+  <library_visual_scenes>
+    <visual_scene id="Scene">
+      <node id="mesh">
+        <instance_geometry url="#geo" />
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <scene>
+    <instance_visual_scene url="#Scene" />
+  </scene>
+</COLLADA>

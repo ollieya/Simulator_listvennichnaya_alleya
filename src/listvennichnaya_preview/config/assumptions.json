@@ -1,0 +1,1116 @@
+{
+  "version": "preliminary_physical_v1",
+  "warning": "Предварительная модель с допущениями; не точная копия и не завершённая испытательная трасса",
+  "datum": {
+    "ground_z": {
+      "value": 0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "временно плоская земля; реальный рельеф неизвестен",
+      "reference": "user-authorized simplification"
+    },
+    "road_z": {
+      "value": 0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "технический уровень непрерывного покрытия",
+      "reference": "temporary local datum"
+    },
+    "walkway_z": {
+      "value": 0.12,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "визуальная оценка небольшого подъёма боковых покрытий; временно",
+      "reference": "IMG_6013 02:30"
+    },
+    "water_z": {
+      "value": -0.2,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение; уровень воды не измерен",
+      "reference": "mapped pond outline"
+    },
+    "pond_bottom_z": {
+      "value": -1.5,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение; глубина неизвестна",
+      "reference": "no bathymetry"
+    }
+  },
+  "main_sections": [
+    {
+      "id": "west",
+      "from_node": 1250318677,
+      "to_node": 12716156195,
+      "width": {
+        "value": 4.5,
+        "units": "m",
+        "status": "temporary_assumption_not_measured",
+        "basis": "техническая оценка западного подхода по картографическому ориентиру",
+        "reference": "OSM 1373385600 / V01"
+      }
+    },
+    {
+      "id": "teaching",
+      "from_node": 12716156195,
+      "to_node": 663604818,
+      "width": {
+        "value": 6.5,
+        "units": "m",
+        "status": "temporary_assumption_not_measured",
+        "basis": "Выбрано 6.5 м вместо 7.5 м по совместной оценке видео и расстояний между независимыми OSM осями; рабочий диапазон 5.5–7.5 м, не измеренные кромки асфальта.",
+        "reference": "outputs/scale_return_revision/measurements/osm_cross_sections.json; IMG_6012/6013; preserved Yandex panoramas"
+      }
+    },
+    {
+      "id": "east",
+      "from_node": 663604818,
+      "to_node": 5923131250,
+      "width": {
+        "value": 5.0,
+        "units": "m",
+        "status": "temporary_assumption_not_measured",
+        "basis": "техническое значение вне покрытия видео; ось из OSM",
+        "reference": "OSM 110775114; not measured"
+      }
+    }
+  ],
+  "side_paths": {
+    "width_overrides": {
+      "way/52064309": {
+        "value": 2.2,
+        "basis": "filmed corpus3 area; provisional"
+      },
+      "way/623583780": {
+        "value": 2.2,
+        "basis": "corpus12 approaches; provisional"
+      },
+      "way/623583781": {
+        "value": 2.4,
+        "basis": "corpus2 approach; provisional"
+      },
+      "way/221694904": {
+        "value": 2.4,
+        "basis": "filmed cross-approach; provisional"
+      },
+      "way/822306939": {
+        "value": 2.2,
+        "basis": "short filmed approach; provisional"
+      },
+      "way/52064352": {
+        "value": 2.8,
+        "basis": "corpus24/26 junction; provisional"
+      },
+      "way/52064354": {
+        "value": 2.8,
+        "basis": "corpus24 approach; provisional"
+      },
+      "way/623583782": {
+        "value": 2.8,
+        "basis": "corpus26 approach; provisional"
+      },
+      "way/839891725": {
+        "value": 2.6,
+        "basis": "filmed east approach; provisional"
+      },
+      "way/839891726": {
+        "value": 2.6,
+        "basis": "corpus26 forecourt path; provisional"
+      },
+      "way/722290181": {
+        "value": 4.0,
+        "basis": "broad lateral asphalt approach visible in IMG_6012 00:18; provisional, not a vehicle-access permission",
+        "station_range_from_S1_m": [
+          80,
+          120
+        ],
+        "corridor_radius_m": 25
+      },
+      "way/623581824": {
+        "value": 2.2,
+        "basis": "Mapped parallel footway width estimate1.8–2.6m, centreline preserved"
+      },
+      "way/623581820": {
+        "value": 2.2,
+        "basis": "Mapped parallel footway width estimate1.8–2.6m, centreline preserved"
+      }
+    },
+    "width_by_highway": {
+      "footway": {
+        "value": 1.5,
+        "units": "m",
+        "status": "temporary_assumption_not_measured",
+        "basis": "визуальная оценка боковых подходов",
+        "reference": "V03/V09"
+      },
+      "path": {
+        "value": 1.5,
+        "units": "m",
+        "status": "temporary_assumption_not_measured",
+        "basis": "техническое значение",
+        "reference": "OSM path"
+      },
+      "service": {
+        "value": 3.5,
+        "units": "m",
+        "status": "temporary_assumption_not_measured",
+        "basis": "техническое значение для служебного проезда, не разрешение шаттлу",
+        "reference": "OSM service"
+      },
+      "track": {
+        "value": 2.5,
+        "units": "m",
+        "status": "temporary_assumption_not_measured",
+        "basis": "техническое значение",
+        "reference": "OSM track"
+      },
+      "cycleway": {
+        "value": 3,
+        "units": "m",
+        "status": "temporary_assumption_not_measured",
+        "basis": "явный тег ширины только у отдельного OSM cycleway",
+        "reference": "OSM 717053332 width=3"
+      },
+      "unclassified": {
+        "value": 4.5,
+        "units": "m",
+        "status": "temporary_assumption_not_measured",
+        "basis": "техническое значение для поперечного проезда",
+        "reference": "OSM highway"
+      },
+      "residential": {
+        "value": 4.5,
+        "units": "m",
+        "status": "temporary_assumption_not_measured",
+        "basis": "техническое значение",
+        "reference": "OSM highway"
+      },
+      "pedestrian": {
+        "value": 2,
+        "units": "m",
+        "status": "temporary_assumption_not_measured",
+        "basis": "техническое значение для отдельного подхода",
+        "reference": "OSM highway"
+      }
+    },
+    "excluded_highways": [
+      "primary",
+      "construction",
+      "steps"
+    ],
+    "policy": "Only preserved centerlines clipped to study boundary; pedestrian paths remain pedestrian. No inferred links.",
+    "existing_west_continuations": [
+      "way/1513425883",
+      "way/30630348",
+      "way/27745573",
+      "way/1373201647",
+      "way/1373201646",
+      "way/623581824"
+    ],
+    "display_axis_vertex_limits": {},
+    "display_trim_basis": "1373201646: omit display tail beyond last shared node with1373201647; terminal continuation is not established in saved network. Immutable source retained."
+  },
+  "observed_sidewalks": {
+    "width_profile": {
+      "station_from_S1_m": [
+        0,
+        2000
+      ],
+      "width_m": [
+        2.2,
+        2.2
+      ]
+    },
+    "separation_profile": {
+      "station_from_S1_m": [
+        7.221207499249697,
+        22.221207499249697,
+        57.2212074992497,
+        102.2212074992497,
+        157.2212074992497,
+        217.2212074992497,
+        257.2212074992497,
+        292.2212074992497,
+        327.2212074992497,
+        373.2212074992497
+      ],
+      "grass_gap_m": [
+        4.45861569237662,
+        4.219396617030519,
+        3.712662017406261,
+        3.720778361700391,
+        3.7544591399916434,
+        3.7750179872695298,
+        3.7887238854547873,
+        3.7023147918730817,
+        3.7538285112577117,
+        3.6961474784263877
+      ],
+      "south_grass_gap_m": [
+        3.2710353714049236,
+        3.4126765973718025,
+        3.7431727912945205,
+        3.5579452236299676,
+        3.312027754101027,
+        3.0675156952242078,
+        2.898820178113312,
+        2.852423561480244,
+        2.946528642826023,
+        2.5528525024047792
+      ],
+      "basis": "Independent OSM parallel axes; north/south ENU, chosen curb-width allocation. Positive strips persist eastward."
+    },
+    "width": {
+      "value": 2.2,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "Выбрано 2.2 м; оценочный диапазон 1.8–2.6 м. Положение осей дорожек сверено с отдельными OSM footway; кромки не являются натурным обмером.",
+      "reference": "IMG_6013 02:30"
+    },
+    "from_axis_node": 12716156195,
+    "to_axis_node": 663604818,
+    "curb_width": {
+      "value": 0.16,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение",
+      "reference": "video confirms kerb presence"
+    },
+    "curb_height": {
+      "value": 0.12,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "визуальная оценка; не измерение",
+      "reference": "IMG_6013 02:30"
+    },
+    "ramp_length": {
+      "value": 0.7,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое сопряжение временной модели",
+      "reference": "not a surveyed ramp"
+    }
+  },
+  "building_heights": {
+    "relation/1822358": {
+      "value": 10.1,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "relation/1822358 building:levels=3"
+    },
+    "relation/15618905": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "relation/15618905"
+    },
+    "way/27874394": {
+      "value": 13.3,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "way/27874394 building:levels=4"
+    },
+    "way/27874463": {
+      "value": 13.3,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "way/27874463 building:levels=4"
+    },
+    "way/27874464": {
+      "value": 13.3,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "way/27874464 building:levels=4"
+    },
+    "way/27874465": {
+      "value": 13.3,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "way/27874465 building:levels=4"
+    },
+    "way/32791290": {
+      "value": 48.5,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "way/32791290 building:levels=15"
+    },
+    "way/32791292": {
+      "value": 70.9,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "way/32791292 building:levels=22"
+    },
+    "way/32791293": {
+      "value": 70.9,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "way/32791293 building:levels=22"
+    },
+    "way/32791294": {
+      "value": 6.9,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "way/32791294 building:levels=2"
+    },
+    "way/32791298": {
+      "value": 10.1,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "way/32791298 building:levels=3"
+    },
+    "way/32791299": {
+      "value": 6.9,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "way/32791299 building:levels=2"
+    },
+    "way/32791390": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "way/32791390"
+    },
+    "way/32791392": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "way/32791392"
+    },
+    "way/32791394": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "way/32791394"
+    },
+    "way/32791395": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "way/32791395"
+    },
+    "way/32791397": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "way/32791397"
+    },
+    "way/32791399": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "way/32791399"
+    },
+    "way/32791401": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "way/32791401"
+    },
+    "way/32791585": {
+      "value": 10.1,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "way/32791585 building:levels=3"
+    },
+    "way/32791586": {
+      "value": 10.1,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "way/32791586 building:levels=3"
+    },
+    "way/32791721": {
+      "value": 10.1,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "way/32791721 building:levels=3"
+    },
+    "way/32791722": {
+      "value": 12.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "визуальная оценка по видео",
+      "reference": "V01/V10; way/32791722"
+    },
+    "way/32791835": {
+      "value": 12.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "визуальная оценка по видео",
+      "reference": "V01/V10; way/32791835"
+    },
+    "way/32791837": {
+      "value": 10.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "визуальная оценка по видео",
+      "reference": "V01/V10; way/32791837"
+    },
+    "way/32791873": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "way/32791873"
+    },
+    "way/32791874": {
+      "value": 10.1,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "way/32791874 building:levels=3"
+    },
+    "way/32791973": {
+      "value": 10.1,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "way/32791973 building:levels=3"
+    },
+    "way/100713590": {
+      "value": 6.9,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "way/100713590 building:levels=2"
+    },
+    "way/100718602": {
+      "value": 3.7,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "way/100718602 building:levels=1"
+    },
+    "way/100718603": {
+      "value": 6.9,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "way/100718603 building:levels=2"
+    },
+    "way/100718605": {
+      "value": 3.7,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "way/100718605 building:levels=1"
+    },
+    "way/100718607": {
+      "value": 10.1,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "way/100718607 building:levels=3"
+    },
+    "way/100718609": {
+      "value": 3.7,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "way/100718609 building:levels=1"
+    },
+    "way/100718610": {
+      "value": 3.7,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "way/100718610 building:levels=1"
+    },
+    "way/108295808": {
+      "value": 3.7,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "way/108295808 building:levels=1"
+    },
+    "way/108295809": {
+      "value": 3.7,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "way/108295809 building:levels=1"
+    },
+    "way/108295990": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "way/108295990"
+    },
+    "way/108296051": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "way/108296051"
+    },
+    "way/108296052": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "way/108296052"
+    },
+    "way/135385981": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "way/135385981"
+    },
+    "way/135385983": {
+      "value": 3.7,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "way/135385983 building:levels=1"
+    },
+    "way/135385989": {
+      "value": 3.7,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "way/135385989 building:levels=1"
+    },
+    "way/135411555": {
+      "value": 3.7,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "way/135411555 building:levels=1"
+    },
+    "way/135411556": {
+      "value": 6.9,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "way/135411556 building:levels=2"
+    },
+    "way/135411562": {
+      "value": 3.7,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "way/135411562 building:levels=1"
+    },
+    "way/140670273": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "way/140670273"
+    },
+    "way/243181932": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "way/243181932"
+    },
+    "way/243181934": {
+      "value": 3.7,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "way/243181934 building:levels=1"
+    },
+    "way/277905207": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "way/277905207"
+    },
+    "way/279461101": {
+      "value": 3.7,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "way/279461101 building:levels=1"
+    },
+    "way/279461106": {
+      "value": 3.7,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "way/279461106 building:levels=1"
+    },
+    "way/367416166": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "way/367416166"
+    },
+    "way/367416175": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "way/367416175"
+    },
+    "way/367416180": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "way/367416180"
+    },
+    "way/605629449": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "way/605629449"
+    },
+    "way/654286821": {
+      "value": 3.7,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "way/654286821 building:levels=1"
+    },
+    "way/654425034": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "way/654425034"
+    },
+    "way/654425035": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "way/654425035"
+    },
+    "way/654425036": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "way/654425036"
+    },
+    "way/654425037": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "way/654425037"
+    },
+    "way/654425056": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "way/654425056"
+    },
+    "way/654425057": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "way/654425057"
+    },
+    "way/654425058": {
+      "value": 6.9,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "way/654425058 building:levels=2"
+    },
+    "way/654425059": {
+      "value": 3.7,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "way/654425059 building:levels=1"
+    },
+    "way/654425060": {
+      "value": 16.5,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "way/654425060 building:levels=5"
+    },
+    "way/654425061": {
+      "value": 16.5,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "way/654425061 building:levels=5"
+    },
+    "way/654425062": {
+      "value": 6.9,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "OSM этажность × временные 3.2 м + 0.5 м кровли; не измерение",
+      "reference": "way/654425062 building:levels=2"
+    },
+    "way/654425063": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "way/654425063"
+    },
+    "way/654425064": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "way/654425064"
+    },
+    "way/839537560": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "way/839537560"
+    },
+    "way/839550213": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "way/839550213"
+    },
+    "way/839552471": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "way/839552471"
+    },
+    "way/839891704": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "way/839891704"
+    },
+    "way/844476450": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "way/844476450"
+    },
+    "way/844476451": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "way/844476451"
+    },
+    "way/844476452": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "way/844476452"
+    },
+    "way/1155449233": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "way/1155449233"
+    },
+    "way/1155449234": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "way/1155449234"
+    },
+    "way/1155449235": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "way/1155449235"
+    },
+    "way/1562782470": {
+      "value": 7.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение для неизвестного здания",
+      "reference": "way/1562782470"
+    }
+  },
+  "obstacles": {
+    "bollard_radius": {
+      "value": 0.1,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "технический размер неподтверждённого столбика",
+      "reference": "OSM barrier node"
+    },
+    "bollard_height": {
+      "value": 0.85,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "технический размер",
+      "reference": "OSM barrier node"
+    },
+    "gate_clear_width": {
+      "value": 3.0,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "технический размер, фактический просвет неизвестен",
+      "reference": "OSM gate point"
+    },
+    "gate_height": {
+      "value": 1.8,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "технический размер",
+      "reference": "OSM gate point"
+    },
+    "fence_height": {
+      "value": 1.8,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "технический размер",
+      "reference": "OSM fence line"
+    },
+    "fence_thickness": {
+      "value": 0.08,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "технический размер",
+      "reference": "OSM fence line"
+    },
+    "wall_height": {
+      "value": 2,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "технический размер",
+      "reference": "OSM wall line"
+    },
+    "lamp_height": {
+      "value": 4.5,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "визуальная оценка",
+      "reference": "IMG_6013 02:30"
+    },
+    "tree_height": {
+      "value": 10,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "визуальная оценка",
+      "reference": "IMG_6012/6013"
+    },
+    "tree_trunk_radius": {
+      "value": 0.23,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "визуальная оценка",
+      "reference": "IMG_6013"
+    },
+    "tree_crown_radius": {
+      "value": 2.3,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническая низкополигональная крона",
+      "reference": "video"
+    },
+    "bench_length": {
+      "value": 1.8,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "визуальная оценка",
+      "reference": "IMG_6013 02:30"
+    },
+    "bench_seat_height": {
+      "value": 0.45,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение",
+      "reference": "video"
+    },
+    "bump_height": {
+      "value": 0.04,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение, сам объект требует натурной проверки",
+      "reference": "OSM traffic_calming"
+    },
+    "bump_length": {
+      "value": 1,
+      "units": "m",
+      "status": "temporary_assumption_not_measured",
+      "basis": "техническое значение",
+      "reference": "OSM traffic_calming"
+    }
+  },
+  "visual_estimated_furniture": {
+    "status": "estimated_layout_not_surveyed",
+    "basis": "Видеосъёмка подтверждает ряды деревьев/фонари/скамьи вдоль учебной части. Только ограниченная показанная зона; позиции по пикетажу приблизительные, не GPS камеры.",
+    "axis_start_node": 12716156195,
+    "placements": [
+      {
+        "kind": "tree",
+        "from_S1_m": 45,
+        "side": 1
+      },
+      {
+        "kind": "tree",
+        "from_S1_m": 85,
+        "side": 1
+      },
+      {
+        "kind": "tree",
+        "from_S1_m": 125,
+        "side": 1
+      },
+      {
+        "kind": "tree",
+        "from_S1_m": 180,
+        "side": 1
+      },
+      {
+        "kind": "tree",
+        "from_S1_m": 230,
+        "side": 1
+      },
+      {
+        "kind": "tree",
+        "from_S1_m": 280,
+        "side": 1
+      },
+      {
+        "kind": "tree",
+        "from_S1_m": 45,
+        "side": -1
+      },
+      {
+        "kind": "tree",
+        "from_S1_m": 95,
+        "side": -1
+      },
+      {
+        "kind": "tree",
+        "from_S1_m": 150,
+        "side": -1
+      },
+      {
+        "kind": "tree",
+        "from_S1_m": 205,
+        "side": -1
+      },
+      {
+        "kind": "tree",
+        "from_S1_m": 260,
+        "side": -1
+      },
+      {
+        "kind": "tree",
+        "from_S1_m": 310,
+        "side": -1
+      },
+      {
+        "kind": "lamp",
+        "from_S1_m": 75,
+        "side": 1
+      },
+      {
+        "kind": "lamp",
+        "from_S1_m": 175,
+        "side": 1
+      },
+      {
+        "kind": "lamp",
+        "from_S1_m": 285,
+        "side": 1
+      },
+      {
+        "kind": "lamp",
+        "from_S1_m": 120,
+        "side": -1
+      },
+      {
+        "kind": "lamp",
+        "from_S1_m": 240,
+        "side": -1
+      },
+      {
+        "kind": "bench",
+        "from_S1_m": 90,
+        "side": 1
+      },
+      {
+        "kind": "bench",
+        "from_S1_m": 195,
+        "side": 1
+      },
+      {
+        "kind": "bench",
+        "from_S1_m": 275,
+        "side": 1
+      }
+    ]
+  },
+  "facades": {
+    "policy": "Photo-guided cleaned/reconstructed textures on explicitly selected walls of buildings 12 and 3; source frames retained separately. Hidden details and repeated bays are approximate. See photo_facades.json.",
+    "reviewed_frames": [
+      "V01 6012 00:04",
+      "V05 6013 01:05",
+      "V06 6013 01:34.967",
+      "V09 6013 02:50",
+      "V10 6013 03:00"
+    ],
+    "textures_applied": [
+      "way/32791722",
+      "way/32791874",
+      "way/32791586",
+      "way/32791835"
+    ]
+  },
+  "mapped_tree_visuals": {
+    "node/10792260541": {
+      "species": "Populus",
+      "height_m": 18,
+      "radius_m": 3.4,
+      "binding": "mapped individual XY; species from OSM; visual dimensions estimated, not surveyed"
+    },
+    "node/14222511307": {
+      "species": "Populus",
+      "height_m": 18,
+      "radius_m": 3.4,
+      "binding": "mapped individual XY; species from OSM; visual dimensions estimated, not surveyed"
+    }
+  },
+  "mapped_context_roads": [
+    {
+      "way": "way/48371584",
+      "width_m": 6.0,
+      "status": "temporary_width_not_measured",
+      "basis": "Mapped one-way asphalt primary road at the eastern scene edge; 6m is an explicit placeholder, not a lane/width survey"
+    }
+  ]
+}

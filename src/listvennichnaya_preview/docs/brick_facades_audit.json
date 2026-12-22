@@ -1,0 +1,18 @@
+[
+  {
+    "building": "way/32791874",
+    "source": "Commons Moscow - Listvenichnaya 3 - 2024-04-20.jpg; IMG_6013 01:05",
+    "material": "Красный кирпич подтверждён фотографиями; размер кирпича, тон и старение текстуры оценочные",
+    "texture_tile_m": 2,
+    "collision_changed": false,
+    "facade_openings_changed": false
+  },
+  {
+    "building": "way/32791585",
+    "source": "reference_sasin_corpus2.jpg; IMG_6013 01:34.967",
+    "material": "Красный кирпич подтверждён фотографиями; размер кирпича, тон и старение текстуры оценочные",
+    "texture_tile_m": 2,
+    "collision_changed": false,
+    "facade_openings_changed": false
+  }
+]

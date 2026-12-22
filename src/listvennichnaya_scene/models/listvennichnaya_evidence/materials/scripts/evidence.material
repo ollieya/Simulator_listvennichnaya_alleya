@@ -1,0 +1,45 @@
+material CampusEvidenceV01
+{
+ technique { pass { lighting off
+ cull_hardware none
+ scene_blend alpha_blend
+ depth_write off
+ texture_unit { texture V01.png }
+ } }
+}
+material CampusEvidenceV05
+{
+ technique { pass { lighting off
+ cull_hardware none
+ scene_blend alpha_blend
+ depth_write off
+ texture_unit { texture V05.png }
+ } }
+}
+material CampusEvidenceV06
+{
+ technique { pass { lighting off
+ cull_hardware none
+ scene_blend alpha_blend
+ depth_write off
+ texture_unit { texture V06.png }
+ } }
+}
+material CampusEvidenceV09
+{
+ technique { pass { lighting off
+ cull_hardware none
+ scene_blend alpha_blend
+ depth_write off
+ texture_unit { texture V09.png }
+ } }
+}
+material CampusEvidenceV10
+{
+ technique { pass { lighting off
+ cull_hardware none
+ scene_blend alpha_blend
+ depth_write off
+ texture_unit { texture V10.png }
+ } }
+}

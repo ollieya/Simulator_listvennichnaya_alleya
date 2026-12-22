@@ -1,0 +1,153 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.6">
+  <model name="listvennichnaya_markers">
+    <static>true</static>
+    <link name="diagram">
+      <visual name="CampusMarkerS1">
+        <pose>21.29838890956517 17.060981241955623 1.25 0 0 0</pose>
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>14 10.6</size>
+          </plane>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://listvennichnaya_markers/materials/scripts</uri>
+            <uri>model://listvennichnaya_markers/materials/textures</uri>
+            <name>CampusMarkerS1</name>
+          </script>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="CampusMarkerS2">
+        <pose>114.86878338627963 51.18779206414382 1.25 0 0 0</pose>
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>14 10.6</size>
+          </plane>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://listvennichnaya_markers/materials/scripts</uri>
+            <uri>model://listvennichnaya_markers/materials/textures</uri>
+            <name>CampusMarkerS2</name>
+          </script>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="CampusMarkerS3">
+        <pose>277.0987546531024 109.13583583963991 1.25 0 0 0</pose>
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>14 10.6</size>
+          </plane>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://listvennichnaya_markers/materials/scripts</uri>
+            <uri>model://listvennichnaya_markers/materials/textures</uri>
+            <name>CampusMarkerS3</name>
+          </script>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="CampusMarkerS4">
+        <pose>339.23006515504346 131.78656367121212 1.25 0 0 0</pose>
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>14 10.6</size>
+          </plane>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://listvennichnaya_markers/materials/scripts</uri>
+            <uri>model://listvennichnaya_markers/materials/textures</uri>
+            <name>CampusMarkerS4</name>
+          </script>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="stops">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_markers/meshes/stops.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.78 0.12 0.32 1</ambient>
+          <diffuse>0.78 0.12 0.32 1</diffuse>
+          <emissive>0.23399999999999999 0.036 0.096 1</emissive>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="CampusMarkerR1">
+        <pose>394.48737212355957 153.0083158802474 1.25 0 0 0</pose>
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>14 10.6</size>
+          </plane>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://listvennichnaya_markers/materials/scripts</uri>
+            <uri>model://listvennichnaya_markers/materials/textures</uri>
+            <name>CampusMarkerR1</name>
+          </script>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="CampusMarkerR2">
+        <pose>509.24218356674226 193.99295405434248 1.25 0 0 0</pose>
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>14 10.6</size>
+          </plane>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://listvennichnaya_markers/materials/scripts</uri>
+            <uri>model://listvennichnaya_markers/materials/textures</uri>
+            <name>CampusMarkerR2</name>
+          </script>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="CampusMarkerR3">
+        <pose>686.5923331602796 258.58278325415193 1.25 0 0 0</pose>
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>14 10.6</size>
+          </plane>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://listvennichnaya_markers/materials/scripts</uri>
+            <uri>model://listvennichnaya_markers/materials/textures</uri>
+            <name>CampusMarkerR3</name>
+          </script>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+      <visual name="returns">
+        <geometry>
+          <mesh>
+            <uri>model://listvennichnaya_markers/meshes/returns.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.92 0.49 0.07 1</ambient>
+          <diffuse>0.92 0.49 0.07 1</diffuse>
+          <emissive>0.276 0.147 0.021 1</emissive>
+        </material>
+        <cast_shadows>false</cast_shadows>
+      </visual>
+    </link>
+  </model>
+</sdf>

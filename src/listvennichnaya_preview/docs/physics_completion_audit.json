@@ -1,0 +1,1188 @@
+{
+  "status": "static collision alignment, not a new geographical survey",
+  "replaced_buildings": 81,
+  "collision_records": [
+    {
+      "name": "building_way_32791874",
+      "triangles": 478,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_32791874.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_32791874.dae",
+      "source": {
+        "building": "way/32791874",
+        "architectural_source": "Commons Moscow - Listvenichnaya 3 - 2024-04-20.jpg; IMG_6012/6013",
+        "roof_triangles_from_visual": 342,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "physics_detail_corpus3_attachments",
+      "triangles": 80,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_corpus3_attachments.dae",
+      "previous_uri": "",
+      "source": {
+        "building": "way/32791874",
+        "source": "existing visible architectural configuration",
+        "estimated_dimensions": true,
+        "railings_simplified": true
+      }
+    },
+    {
+      "name": "building_way_32791722",
+      "triangles": 425,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_32791722.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_32791722.dae",
+      "source": {
+        "building": "way/32791722",
+        "architectural_source": "Commons Moscow - Listvenichnaya 2 - 2024-04-20 - p1/p10/p11/p12.jpg",
+        "roof_triangles_from_visual": 385,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "physics_detail_corpus12_attachments",
+      "triangles": 10,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_corpus12_attachments.dae",
+      "previous_uri": "",
+      "source": {
+        "building": "way/32791722",
+        "source": "existing visible architectural configuration",
+        "estimated_dimensions": true,
+        "railings_simplified": true
+      }
+    },
+    {
+      "name": "building_way_32791585",
+      "triangles": 232,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_32791585.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_32791585.dae",
+      "source": {
+        "building": "way/32791585",
+        "architectural_source": "IMG_6013 01:34.967; https://kalugafoto.net/goroda-i-strany/moskva/3982-timiryazevskaya-akademiya фото 2024mosvka180",
+        "roof_triangles_from_visual": 202,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "physics_detail_corpus2_attachments",
+      "triangles": 12,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_corpus2_attachments.dae",
+      "previous_uri": "",
+      "source": {
+        "building": "way/32791585",
+        "source": "existing visible architectural configuration",
+        "estimated_dimensions": true,
+        "railings_simplified": true
+      }
+    },
+    {
+      "name": "building_way_32791586",
+      "triangles": 390,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_32791586.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_32791586.dae",
+      "source": {
+        "building": "way/32791586",
+        "architectural_source": "https://kalugafoto.net/goroda-i-strany/moskva/3982-timiryazevskaya-akademiya фото179, ноябрь2024; фото входа corpus24_clients_03.jpg (дата не установлена); официальный план956.pdf24–26",
+        "roof_triangles_from_visual": 358,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "physics_detail_corpus24_attachments",
+      "triangles": 218,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_corpus24_attachments.dae",
+      "previous_uri": "",
+      "source": {
+        "building": "way/32791586",
+        "source": "existing visible architectural configuration",
+        "estimated_dimensions": true,
+        "railings_simplified": true
+      }
+    },
+    {
+      "name": "building_way_32791835",
+      "triangles": 92,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_32791835.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_32791835.dae",
+      "source": {
+        "building": "way/32791835",
+        "architectural_source": "IMG_6013 03:00; сохранённая панорама Яндекс S4 2012",
+        "roof_triangles_from_visual": 64,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_27874463",
+      "triangles": 552,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_27874463.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_27874463.dae",
+      "source": {
+        "building": "way/27874463",
+        "architectural_source": "Commons Moscow - Listvennichnaya 16 - 2026-09 - p01.jpg; OSM way/27874463",
+        "roof_triangles_from_visual": 498,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "physics_detail_dorm3_attachments",
+      "triangles": 30,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_dorm3_attachments.dae",
+      "previous_uri": "",
+      "source": {
+        "building": "way/27874463",
+        "source": "existing visible architectural configuration",
+        "estimated_dimensions": true,
+        "railings_simplified": true
+      }
+    },
+    {
+      "name": "building_way_27874464",
+      "triangles": 467,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_27874464.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_27874464.dae",
+      "source": {
+        "building": "way/27874464",
+        "architectural_source": "Commons Moscow - Listvennichnaya 14 - 2026-09 - p01/p04/p07/p08.jpg; exposed red brick and arch confirmed, metric dimensions not measured",
+        "roof_triangles_from_visual": 421,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_27874465",
+      "triangles": 492,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_27874465.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_27874465.dae",
+      "source": {
+        "building": "way/27874465",
+        "architectural_source": "Commons Moscow - Listvennichnaya 12 - 2026-009 - p01/p02/p03/p11/p14.jpg, 2026-09; brick and passage confirmed; dimensions estimated",
+        "roof_triangles_from_visual": 442,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_32791290",
+      "triangles": 38,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_32791290.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_32791290.dae",
+      "source": {
+        "building": "way/32791290",
+        "architectural_source": "OSM: адреса, этажность, материалы; общий ансамбль на пользовательских и открытых фотографиях",
+        "roof_triangles_from_visual": 22,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_32791292",
+      "triangles": 63,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_32791292.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_32791292.dae",
+      "source": {
+        "building": "way/32791292",
+        "architectural_source": "OSM: адреса, этажность, материалы; общий ансамбль на пользовательских и открытых фотографиях",
+        "roof_triangles_from_visual": 37,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_32791293",
+      "triangles": 73,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_32791293.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_32791293.dae",
+      "source": {
+        "building": "way/32791293",
+        "architectural_source": "OSM: адреса, этажность, материалы; общий ансамбль на пользовательских и открытых фотографиях",
+        "roof_triangles_from_visual": 43,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_relation_1822358",
+      "triangles": 45,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_relation_1822358.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_relation_1822358.dae",
+      "source": {
+        "building": "relation/1822358",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 27,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_relation_15618905",
+      "triangles": 65,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_relation_15618905.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_relation_15618905.dae",
+      "source": {
+        "building": "relation/15618905",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 39,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_27874394",
+      "triangles": 472,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_27874394.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_27874394.dae",
+      "source": {
+        "building": "way/27874394",
+        "architectural_source": "Commons Moscow - Listvennichnaya 18 - 2026-09 - p06.jpg and OSM way27874394; four storeys and beige plaster confirmed, dimensions estimated",
+        "roof_triangles_from_visual": 428,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_32791294",
+      "triangles": 28,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_32791294.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_32791294.dae",
+      "source": {
+        "building": "way/32791294",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 16,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_32791298",
+      "triangles": 70,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_32791298.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_32791298.dae",
+      "source": {
+        "building": "way/32791298",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 58,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_32791299",
+      "triangles": 48,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_32791299.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_32791299.dae",
+      "source": {
+        "building": "way/32791299",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 28,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_32791390",
+      "triangles": 28,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_32791390.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_32791390.dae",
+      "source": {
+        "building": "way/32791390",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 16,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_32791392",
+      "triangles": 43,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_32791392.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_32791392.dae",
+      "source": {
+        "building": "way/32791392",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 25,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_32791394",
+      "triangles": 23,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_32791394.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_32791394.dae",
+      "source": {
+        "building": "way/32791394",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 13,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_32791395",
+      "triangles": 38,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_32791395.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_32791395.dae",
+      "source": {
+        "building": "way/32791395",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 22,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_32791397",
+      "triangles": 18,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_32791397.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_32791397.dae",
+      "source": {
+        "building": "way/32791397",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 10,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_32791399",
+      "triangles": 43,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_32791399.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_32791399.dae",
+      "source": {
+        "building": "way/32791399",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 25,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_32791401",
+      "triangles": 18,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_32791401.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_32791401.dae",
+      "source": {
+        "building": "way/32791401",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 10,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_32791721",
+      "triangles": 48,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_32791721.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_32791721.dae",
+      "source": {
+        "building": "way/32791721",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 28,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_32791837",
+      "triangles": 108,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_32791837.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_32791837.dae",
+      "source": {
+        "building": "way/32791837",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 64,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_32791873",
+      "triangles": 68,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_32791873.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_32791873.dae",
+      "source": {
+        "building": "way/32791873",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 40,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_32791973",
+      "triangles": 193,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_32791973.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_32791973.dae",
+      "source": {
+        "building": "way/32791973",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 115,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_100713590",
+      "triangles": 28,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_100713590.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_100713590.dae",
+      "source": {
+        "building": "way/100713590",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 16,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_100718602",
+      "triangles": 78,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_100718602.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_100718602.dae",
+      "source": {
+        "building": "way/100718602",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 66,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_100718603",
+      "triangles": 18,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_100718603.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_100718603.dae",
+      "source": {
+        "building": "way/100718603",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 10,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_100718605",
+      "triangles": 98,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_100718605.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_100718605.dae",
+      "source": {
+        "building": "way/100718605",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 82,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_100718607",
+      "triangles": 28,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_100718607.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_100718607.dae",
+      "source": {
+        "building": "way/100718607",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 16,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_100718609",
+      "triangles": 48,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_100718609.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_100718609.dae",
+      "source": {
+        "building": "way/100718609",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 28,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_100718610",
+      "triangles": 18,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_100718610.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_100718610.dae",
+      "source": {
+        "building": "way/100718610",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 10,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_108295808",
+      "triangles": 28,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_108295808.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_108295808.dae",
+      "source": {
+        "building": "way/108295808",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 16,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_108295809",
+      "triangles": 18,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_108295809.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_108295809.dae",
+      "source": {
+        "building": "way/108295809",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 10,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_108295990",
+      "triangles": 18,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_108295990.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_108295990.dae",
+      "source": {
+        "building": "way/108295990",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 10,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_108296051",
+      "triangles": 18,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_108296051.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_108296051.dae",
+      "source": {
+        "building": "way/108296051",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 10,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_108296052",
+      "triangles": 18,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_108296052.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_108296052.dae",
+      "source": {
+        "building": "way/108296052",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 10,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_135385981",
+      "triangles": 38,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_135385981.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_135385981.dae",
+      "source": {
+        "building": "way/135385981",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 22,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_135385983",
+      "triangles": 38,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_135385983.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_135385983.dae",
+      "source": {
+        "building": "way/135385983",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 22,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_135385989",
+      "triangles": 28,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_135385989.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_135385989.dae",
+      "source": {
+        "building": "way/135385989",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 16,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_135411555",
+      "triangles": 18,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_135411555.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_135411555.dae",
+      "source": {
+        "building": "way/135411555",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 10,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_135411556",
+      "triangles": 18,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_135411556.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_135411556.dae",
+      "source": {
+        "building": "way/135411556",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 10,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_135411562",
+      "triangles": 65,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_135411562.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_135411562.dae",
+      "source": {
+        "building": "way/135411562",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 53,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_140670273",
+      "triangles": 18,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_140670273.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_140670273.dae",
+      "source": {
+        "building": "way/140670273",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 10,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_243181932",
+      "triangles": 18,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_243181932.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_243181932.dae",
+      "source": {
+        "building": "way/243181932",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 10,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_243181934",
+      "triangles": 53,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_243181934.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_243181934.dae",
+      "source": {
+        "building": "way/243181934",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 31,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_277905207",
+      "triangles": 18,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_277905207.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_277905207.dae",
+      "source": {
+        "building": "way/277905207",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 10,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_279461101",
+      "triangles": 43,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_279461101.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_279461101.dae",
+      "source": {
+        "building": "way/279461101",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 25,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_279461106",
+      "triangles": 18,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_279461106.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_279461106.dae",
+      "source": {
+        "building": "way/279461106",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 10,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_367416166",
+      "triangles": 28,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_367416166.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_367416166.dae",
+      "source": {
+        "building": "way/367416166",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 16,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_367416175",
+      "triangles": 18,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_367416175.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_367416175.dae",
+      "source": {
+        "building": "way/367416175",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 10,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_367416180",
+      "triangles": 18,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_367416180.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_367416180.dae",
+      "source": {
+        "building": "way/367416180",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 10,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_605629449",
+      "triangles": 18,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_605629449.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_605629449.dae",
+      "source": {
+        "building": "way/605629449",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 10,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_654286821",
+      "triangles": 18,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_654286821.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_654286821.dae",
+      "source": {
+        "building": "way/654286821",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 10,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_654425034",
+      "triangles": 18,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_654425034.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_654425034.dae",
+      "source": {
+        "building": "way/654425034",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 10,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_654425035",
+      "triangles": 18,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_654425035.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_654425035.dae",
+      "source": {
+        "building": "way/654425035",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 10,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_654425036",
+      "triangles": 18,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_654425036.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_654425036.dae",
+      "source": {
+        "building": "way/654425036",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 10,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_654425037",
+      "triangles": 18,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_654425037.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_654425037.dae",
+      "source": {
+        "building": "way/654425037",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 10,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_654425056",
+      "triangles": 18,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_654425056.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_654425056.dae",
+      "source": {
+        "building": "way/654425056",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 10,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_654425057",
+      "triangles": 18,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_654425057.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_654425057.dae",
+      "source": {
+        "building": "way/654425057",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 10,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_654425058",
+      "triangles": 68,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_654425058.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_654425058.dae",
+      "source": {
+        "building": "way/654425058",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 40,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_654425059",
+      "triangles": 38,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_654425059.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_654425059.dae",
+      "source": {
+        "building": "way/654425059",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 22,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_654425060",
+      "triangles": 28,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_654425060.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_654425060.dae",
+      "source": {
+        "building": "way/654425060",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 16,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_654425061",
+      "triangles": 28,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_654425061.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_654425061.dae",
+      "source": {
+        "building": "way/654425061",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 16,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_654425062",
+      "triangles": 43,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_654425062.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_654425062.dae",
+      "source": {
+        "building": "way/654425062",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 25,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_654425063",
+      "triangles": 18,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_654425063.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_654425063.dae",
+      "source": {
+        "building": "way/654425063",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 10,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_654425064",
+      "triangles": 18,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_654425064.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_654425064.dae",
+      "source": {
+        "building": "way/654425064",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 10,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_839537560",
+      "triangles": 18,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_839537560.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_839537560.dae",
+      "source": {
+        "building": "way/839537560",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 10,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_839550213",
+      "triangles": 18,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_839550213.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_839550213.dae",
+      "source": {
+        "building": "way/839550213",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 10,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_839552471",
+      "triangles": 58,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_839552471.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_839552471.dae",
+      "source": {
+        "building": "way/839552471",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 34,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_839891704",
+      "triangles": 18,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_839891704.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_839891704.dae",
+      "source": {
+        "building": "way/839891704",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 10,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_844476450",
+      "triangles": 23,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_844476450.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_844476450.dae",
+      "source": {
+        "building": "way/844476450",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 13,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_844476451",
+      "triangles": 28,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_844476451.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_844476451.dae",
+      "source": {
+        "building": "way/844476451",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 16,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_844476452",
+      "triangles": 108,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_844476452.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_844476452.dae",
+      "source": {
+        "building": "way/844476452",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 64,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_1155449233",
+      "triangles": 23,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_1155449233.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_1155449233.dae",
+      "source": {
+        "building": "way/1155449233",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 13,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_1155449234",
+      "triangles": 18,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_1155449234.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_1155449234.dae",
+      "source": {
+        "building": "way/1155449234",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 10,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_1155449235",
+      "triangles": 18,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_1155449235.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_1155449235.dae",
+      "source": {
+        "building": "way/1155449235",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 10,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "building_way_1562782470",
+      "triangles": 18,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_building_way_1562782470.dae",
+      "previous_uri": "model://listvennichnaya_preview_environment/meshes/building_way_1562782470.dae",
+      "source": {
+        "building": "way/1562782470",
+        "architectural_source": "Preserved OSM footprints, building/roof/material tags; untagged dimensions and facade rhythm explicitly estimated, not surveyed or photo-confirmed",
+        "roof_triangles_from_visual": 10,
+        "base_footprint_unchanged": true,
+        "estimated_dimensions": true
+      }
+    },
+    {
+      "name": "physics_detail_modern26_granite",
+      "triangles": 170,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_modern26_granite.dae",
+      "previous_uri": "",
+      "source": {
+        "visual": "modern26_granite",
+        "dimensions": "identical to displayed mesh; original estimate status unchanged"
+      }
+    },
+    {
+      "name": "physics_detail_modern26_ceiling",
+      "triangles": 12,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_modern26_ceiling.dae",
+      "previous_uri": "",
+      "source": {
+        "visual": "modern26_ceiling",
+        "dimensions": "identical to displayed mesh; original estimate status unchanged"
+      }
+    },
+    {
+      "name": "physics_detail_modern26_reveals",
+      "triangles": 4,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_modern26_reveals.dae",
+      "previous_uri": "",
+      "source": {
+        "visual": "modern26_reveals",
+        "dimensions": "identical to displayed mesh; original estimate status unchanged"
+      }
+    },
+    {
+      "name": "physics_detail_modern26_glazing",
+      "triangles": 2,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_modern26_glazing.dae",
+      "previous_uri": "",
+      "source": {
+        "visual": "modern26_glazing",
+        "dimensions": "identical to displayed mesh; original estimate status unchanged"
+      }
+    },
+    {
+      "name": "physics_detail_modern26_paving",
+      "triangles": 36,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_modern26_paving.dae",
+      "previous_uri": "",
+      "source": {
+        "visual": "modern26_paving",
+        "dimensions": "identical to displayed mesh; original estimate status unchanged"
+      }
+    },
+    {
+      "name": "physics_detail_terrain_visual_repairs",
+      "triangles": 27,
+      "uri": "model://listvennichnaya_preview_environment/meshes/physics_terrain_visual_repairs.dae",
+      "previous_uri": "",
+      "source": {
+        "visual": "terrain_visual_repairs",
+        "dimensions": "identical to displayed mesh; original estimate status unchanged"
+      }
+    }
+  ],
+  "triangles": 6845,
+  "source_footprints_changed": false,
+  "vehicle_changed": false,
+  "window_recess_simplification_m": 0.2,
+  "limitations": [
+    "Windows/glass sealed; frames, fine railings and downpipes simplified",
+    "Unsurveyed heights, tree positions and flat datum retain previous uncertainty",
+    "Distant context remains visual-only and outside the validated operating area"
+  ]
+}

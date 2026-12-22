@@ -1,0 +1,13 @@
+{
+  "status": "photo_guided_visual_estimates_not_surveyed",
+  "footprints_and_collisions": "unchanged",
+  "roofs": [
+    {"building":"way/32791586","name":"corpus24","edges":"all","rise_m":1.0,"run_m":5.5,"color":[0.27,0.28,0.26,1],"source":"IMG_6013/frame_170.000s.jpg","basis":"Shallow pitched roof and dark projecting eave visible above three storeys; pitch and hidden junctions estimated."},
+    {"building":"way/32791722","name":"corpus12_straight","edges":[0,1,17,18],"rise_m":1.15,"run_m":5.0,"color":[0.42,0.44,0.41,1],"source":"IMG_6012/frame_004.000s.jpg; reference_sasin_corpus12.jpg","basis":"Metal pitch on straight wing confirmed; rounded wing left flat. Only source-supported edge slopes, hidden roof topology omitted."},
+    {"building":"way/32791874","name":"corpus3_alley","edges":[0,1,2],"height_m":13.3,"rise_m":0.85,"run_m":4.5,"color":[0.40,0.42,0.40,1],"source":"IMG_6012/frame_006.000s.jpg; reference_sasin_corpus3.jpg","basis":"Four-storey alley wing already established by facade config; shallow metal pitch approximate."},
+    {"building":"way/32791874","name":"corpus3_courtyard","edges":[3,18,19,20,21,23,24,25,26,36,38,39,40,41,42,43],"rise_m":0.85,"run_m":4.5,"color":[0.40,0.42,0.40,1],"source":"IMG_6013/frame_090.000s.jpg; reference_sasin_corpus3.jpg","basis":"Three-storey courtyard has shallow metal pitch; rounded stair projections keep flat tops with narrow dark rims."}
+  ],
+  "tower_rims": {"building":"way/32791874","edges":[4,5,6,7,8,9,10,11,12,27,28,29,30,31,32,33,34,35],"source":"reference_sasin_corpus3.jpg","thickness_m":0.10,"projection_m":0.16},
+  "entrance_glazing": {"id":"corpus26_entrance","source":"IMG_6013/frame_180.000s.jpg","basis":"Broad entrance is dark glazed vestibule with vertical divisions, not an opaque garage-sized door. Existing anchored width and steps retained; mullion positions approximate.","bays":5,"glass_color":[0.13,0.17,0.17,1],"frame_color":[0.26,0.25,0.22,1]},
+  "deferred": ["Corpus26 roof is cropped out of frame180: no invented roof pitch or rooftop plant.","Northern pond buildings have OSM footprints but no identified facade/roof image: no invented architectural forms.","Roof slopes are low-detail visual estimates, not exact measured ridges; no chimneys or dormers reconstructed."]
+}

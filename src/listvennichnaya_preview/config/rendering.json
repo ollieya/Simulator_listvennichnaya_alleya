@@ -1,0 +1,13 @@
+{
+  "default": "standard",
+  "standard": {
+    "window_width": 1920,
+    "window_height": 1047,
+    "shadows": false,
+    "description": "Пасмурное рассеянное освещение и умеренный размер окна; подробная геометрия сохранена"
+  },
+  "maximum": {
+    "shadows": true,
+    "description": "Максимальное окно и полные тени; для крупных демонстрационных кадров"
+  }
+}

@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<launch>
+  <arg name="gui" default="true"/><arg name="paused" default="true"/>
+  <arg name="view" default="route"/><arg name="diagnostics" default="false"/>
+  <arg name="shuttle" default="true"/><arg name="project" default="false"/>
+  <arg name="quality" default="standard"/>
+  <rosparam command="load" file="$(find listvennichnaya_preview)/data/spawn.json" ns="campus_preview_spawn"/>
+  <env name="GAZEBO_IP" value="$(optenv GAZEBO_IP 127.0.0.1)"/>
+  <env name="GAZEBO_MODEL_DATABASE_URI" value=""/>
+  <env name="GAZEBO_PLUGIN_PATH" value="$(find listvennichnaya_preview)/../../lib:/opt/ros/noetic/lib:$(optenv GAZEBO_PLUGIN_PATH)"/>
+  <env name="GAZEBO_MODEL_PATH" value="$(find listvennichnaya_preview)/models:$(find listvennichnaya_scene)/models:$(optenv GAZEBO_MODEL_PATH)"/>
+  <include file="$(find gazebo_ros)/launch/empty_world.launch">
+    <arg name="world_name" value="$(eval find('listvennichnaya_preview') + '/worlds/preview_' + arg('view') + '_d' + ('1' if arg('diagnostics') else '0') + {'standard':'_standard','maximum':''}[arg('quality')] + '.world')"/>
+    <arg name="gui" value="$(arg gui)"/><arg name="paused" value="$(arg paused)"/>
+    <arg name="use_sim_time" value="true"/><arg name="server_required" value="true"/>
+  </include>
+  <!-- Visual inspection only: unchanged vehicle geometry, no driving nodes. -->
+  <node if="$(arg project)" pkg="listvennichnaya_preview" type="preview_layers.py" name="project_layer" args="on --layer project" output="screen"/>
+  <include if="$(arg shuttle)" file="$(find listvennichnaya_preview)/launch/spawn_shuttle.launch"/>
+  <node if="$(arg gui)" pkg="listvennichnaya_preview" type="preview_camera.py"
+        name="campus_preview_camera" args="$(arg view) --wait" output="screen"/>
+</launch>
