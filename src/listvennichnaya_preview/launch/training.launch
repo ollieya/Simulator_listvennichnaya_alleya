@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<launch>
+  <arg name="gui" default="true"/>
+  <arg name="dashboard" default="true"/>
+  <arg name="project" default="false"/>
+  <arg name="view" default="route"/>
+  <arg name="quality" default="standard"/>
+  <include file="$(find listvennichnaya_preview)/launch/preview.launch">
+    <arg name="gui" value="$(arg gui)"/><arg name="paused" value="false"/>
+    <arg name="shuttle" value="false"/><arg name="view" value="$(arg view)"/>
+    <arg name="project" value="$(arg project)"/><arg name="quality" value="$(arg quality)"/>
+  </include>
+  <group ns="shuttle">
+    <param name="robot_description" command="python3 $(find listvennichnaya_preview)/scripts/training_sensors.py"/>
+    <rosparam command="load" file="$(find vehicle_control)/config/controllers.yaml"/>
+    <rosparam command="load" file="$(find vehicle_description)/config/shuttle.yaml" ns="model_parameters"/>
+    <node pkg="robot_state_publisher" type="robot_state_publisher" name="robot_state_publisher"/>
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_shuttle" output="screen"
+          args="-urdf -param robot_description -model shuttle -x 49.9704709694 -y 17.0228008315 -z 0.35 -Y 0.3545626349"/>
+    <node pkg="controller_manager" type="spawner" name="drive_controller_spawner" output="screen"
+          args="--timeout 180 joint_state_controller front_left_steering_drive front_right_steering_drive rear_left_velocity rear_right_velocity"/>
+    <node pkg="vehicle_control" type="shuttle_drive_node" name="drive" required="true" output="screen">
+      <remap from="/cmd_drive" to="/shuttle/drive_input"/>
+      <rosparam command="load" file="$(find vehicle_control)/config/control.yaml"/>
+      <!-- Wall-clock watchdogs allow rendering/ray bursts in this non-realtime simulator. -->
+      <param name="state_timeout" value="1.0"/>
+      <param name="pause_detection_timeout" value="1.0"/>
+    </node>
+  </group>
+  <node pkg="listvennichnaya_preview" type="training_runtime.py" name="training_runtime" output="screen"/>
+  <node pkg="listvennichnaya_preview" type="shuttle_autopilot.py" name="shuttle_autopilot" output="screen"/>
+  <node if="$(arg dashboard)" pkg="listvennichnaya_preview" type="sensor_dashboard.py" name="sensor_dashboard" output="screen"/>
+</launch>
