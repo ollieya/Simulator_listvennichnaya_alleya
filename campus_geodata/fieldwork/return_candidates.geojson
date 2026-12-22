@@ -1,0 +1,109 @@
+{
+  "type": "FeatureCollection",
+  "name": "return_candidates",
+  "attribution": "© OpenStreetMap contributors; ODbL 1.0; https://www.openstreetmap.org/copyright",
+  "coordinate_order": "WGS84 longitude,latitude",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "R1",
+      "properties": {
+        "name": "Узел у прудов после S4",
+        "priority": "Быстрый обмер ближайшего узла; пригодность не подтверждена",
+        "basis": "Существующее примыкание OSM 52064353/110775114. V11 только предположительно связан с этим узлом; V08–V10 подтверждают соседние здания и трактор.",
+        "confirmed": "На карте есть пешеходное примыкание и пруды. В кадрах соседней зоны видны ступени, фонари, деревья, трактор.",
+        "unknown": "Полный ровный твёрдый контур, все кромки/ограды, ширины и высоты, точная привязка V11; сам факт существования разворотной площадки не доказан.",
+        "obstacles": "Трактор на постаменте, ступени 24, деревья/фонари и ограды у прудов; местоположение отдельных препятствий требует обмера.",
+        "video_rows": [
+          "V08",
+          "V09",
+          "V10",
+          "V11"
+        ],
+        "field_points": [
+          "D06",
+          "D07",
+          "T01",
+          "T02",
+          "T03"
+        ],
+        "feasibility": null,
+        "after_S4_m": 58.50509149978632,
+        "reference_osm_node": 663604818,
+        "role": "survey_locator_not_measurement_endpoint_or_camera",
+        "measured_dimensions": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5583456,
+          55.8346998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "R2",
+      "properties": {
+        "name": "Служебная петля К1",
+        "priority": "Проверить доступ прежде подробного обмера",
+        "basis": "Замкнутая геометрия в сохранённом OSM, служебная часть 471 м, петля с аллеей 537 м. В доступных двух видео ворота и весь контур не показаны.",
+        "confirmed": "Связность OSM по общим узлам; access=private/motor_vehicle=private; ворота 7837513114 и 8361963704, шлагбаум 7837513113.",
+        "unknown": "Актуальный режим, разрешение на проезд и обход, односторонние ограничения на местности, все ширины, углы и постоянные/временные препятствия.",
+        "obstacles": "Оба mapped gate и lift_gate сохранены. Ничего не удалено и не раскрыто автоматически.",
+        "video_rows": [],
+        "field_points": [
+          "D08",
+          "D09",
+          "T04",
+          "T05",
+          "T06",
+          "T07"
+        ],
+        "feasibility": null,
+        "after_S4_m": 180.35913259030826,
+        "reference_osm_node": 7837513116,
+        "role": "survey_locator_not_measurement_endpoint_or_camera",
+        "measured_dimensions": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5601771,
+          55.8350678
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "R3",
+      "properties": {
+        "name": "Узел Продольной аллеи",
+        "priority": "Проверить реальные просветы и предел доступного контура",
+        "basis": "Общий узел 336250777: главная пешеходная аллея, Продольная 30475922 (access=destination), северный track 623581823, связанный через node 5888867961 с service 1160379103.",
+        "confirmed": "В OSM есть перекрёстный узел, столбик 1250318689 на южной горловине и ворота 7834237763 на северном служебном проезде. Северная связность подтверждается общими node ID.",
+        "unknown": "Все габариты, фактический доступ, состояние ворот, другие столбики/парковка, возможность манёвра без пересечения газонов и оград. Видео этой зоны пока нет.",
+        "obstacles": "Южный столбик и северные ворота; режим назначения access=destination не равен разрешению шаттлу.",
+        "video_rows": [],
+        "field_points": [
+          "D10",
+          "T08",
+          "T09",
+          "T10"
+        ],
+        "feasibility": null,
+        "after_S4_m": 369.10777512229186,
+        "reference_osm_node": 336250777,
+        "role": "survey_locator_not_measurement_endpoint_or_camera",
+        "measured_dimensions": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5630077,
+          55.8356477
+        ]
+      }
+    }
+  ]
+}

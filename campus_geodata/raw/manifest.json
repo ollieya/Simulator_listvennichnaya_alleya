@@ -1,0 +1,186 @@
+[
+  {
+    "requested_url": "https://api.openstreetmap.org/api/0.6/way/110775114/full.json",
+    "retrieved_at_utc": "2026-11-01T11:24:23.432849+00:00",
+    "file": "way_110775114_full.json",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  {
+    "requested_url": "https://www.timacad.ru/student-life/skhema-territorii",
+    "retrieved_at_utc": "2026-11-01T11:24:23.516224+00:00",
+    "file": "campus_scheme.html",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  {
+    "requested_url": "https://www.timacad.ru/sveden/common/",
+    "retrieved_at_utc": "2026-11-01T11:24:23.566208+00:00",
+    "file": "official_addresses.html",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  {
+    "requested_url": "https://www.timacad.ru/student-life/studencheskii-gorodok",
+    "retrieved_at_utc": "2026-11-01T11:24:23.609422+00:00",
+    "file": "dormitories.html",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  {
+    "requested_url": "https://api.openstreetmap.org/api/0.6/way/110775114/full.json",
+    "resolved_url": "https://api.openstreetmap.org/api/0.6/way/110775114/full.json",
+    "retrieved_at_utc": "2026-11-01T11:24:41.614472+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "last_modified": null,
+    "file": "way_110775114_full.json",
+    "sha256": "013acabcb892c76eb12bc798f75b7d7e5ee6b1552cdb893cf365facdc996cd3a",
+    "bytes": 5107
+  },
+  {
+    "requested_url": "https://www.timacad.ru/student-life/skhema-territorii",
+    "resolved_url": "https://www.timacad.ru/student-life/skhema-territorii",
+    "retrieved_at_utc": "2026-11-01T11:24:46.503569+00:00",
+    "http_status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": null,
+    "file": "campus_scheme.html",
+    "sha256": "baec9b107c3daa75f6ffee555dd7173760cc6ff92ef927143001e9838da98df2",
+    "bytes": 86284
+  },
+  {
+    "requested_url": "https://www.timacad.ru/sveden/common/",
+    "resolved_url": "https://www.timacad.ru/sveden/common/",
+    "retrieved_at_utc": "2026-11-01T11:24:51.754975+00:00",
+    "http_status": 200,
+    "content_type": "text/html",
+    "last_modified": null,
+    "file": "official_addresses.html",
+    "sha256": "f5fc5362c6b1db59144247708bf12da6d46e92b648239bee0a27f61782e835f8",
+    "bytes": 168580
+  },
+  {
+    "requested_url": "https://www.timacad.ru/student-life/studencheskii-gorodok",
+    "resolved_url": "https://www.timacad.ru/student-life/studencheskii-gorodok",
+    "retrieved_at_utc": "2026-11-01T11:25:03.672661+00:00",
+    "http_status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "last_modified": null,
+    "file": "dormitories.html",
+    "sha256": "6d9b6ddaa82ccae5d251c977a693fb12f98f67b6fe1340b116a479d11fbeb0fe",
+    "bytes": 66638
+  },
+  {
+    "requested_url": "https://api.openstreetmap.org/api/0.6/map?bbox=37.5495,55.8315,37.5735,55.8392",
+    "resolved_url": "https://api.openstreetmap.org/api/0.6/map?bbox=37.5495,55.8315,37.5735,55.8392",
+    "retrieved_at_utc": "2026-11-01T11:25:32.435829+00:00",
+    "http_status": 200,
+    "content_type": "application/xml; charset=utf-8",
+    "last_modified": null,
+    "file": "corridor_context.osm",
+    "sha256": "15ad4d9462b87f6cadde77d370a5b1b8e3114ea70fc4e2860ee1189e2807ad15",
+    "bytes": 5774510
+  },
+  {
+    "requested_url": "https://www.timacad.ru/media/site/kampus-map.png",
+    "resolved_url": "https://www.timacad.ru/media/site/kampus-map.png",
+    "retrieved_at_utc": "2026-11-01T11:26:48.673739+00:00",
+    "http_status": 200,
+    "content_type": "image/png",
+    "last_modified": "Sat, 04 Jul 2026 16:32:18 GMT",
+    "file": "campus_identification.png",
+    "sha256": "e3d39bd8ee3561c563301672740d88e97275f12505669347b336ebd826fbe0b4",
+    "bytes": 3050788
+  },
+  {
+    "requested_url": "https://www.timacad.ru/sveden/objects/",
+    "resolved_url": "https://www.timacad.ru/sveden/objects/",
+    "retrieved_at_utc": "2026-11-01T12:10:59.610933+00:00",
+    "http_status": 200,
+    "content_type": "text/html",
+    "last_modified": null,
+    "file": "official_objects.html",
+    "sha256": "0eda782890ec84ca7b1eb4bc2bc6134844bd4eecc7c879252aad2d62ed88a177",
+    "bytes": 1164219
+  },
+  {
+    "requested_url": "https://dmitry-sasin.livejournal.com/211273.html",
+    "resolved_url": "https://dmitry-sasin.livejournal.com/211273.html",
+    "retrieved_at_utc": "2026-11-01T12:11:41.048426+00:00",
+    "http_status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": null,
+    "file": "reference_sasin_buildings.html",
+    "sha256": "2d16ead87391d4f9aee9988186fea6814bbb6e795672fa465a4c4bc0352d6d94",
+    "bytes": 805021
+  },
+  {
+    "requested_url": "https://content.foto.my.mail.ru/mail/sasin62/17950/h-18021.jpg",
+    "resolved_url": "https://content.foto.my.mail.ru/mail/sasin62/17950/h-18021.jpg",
+    "retrieved_at_utc": "2026-11-01T12:11:47.683328+00:00",
+    "http_status": 200,
+    "content_type": "image/jpeg",
+    "last_modified": "Sun, 01 Nov 2026 12:11:50 GMT",
+    "file": "../../media/references/fieldwork/reference_sasin_corpus3.jpg",
+    "sha256": "ef3c5bba776fb3fbfc945698f333d989df6b7c54f1ed5c9af679ae312b75c7e6",
+    "bytes": 659368
+  },
+  {
+    "requested_url": "https://content.foto.my.mail.ru/mail/sasin62/17950/h-18013.jpg",
+    "resolved_url": "https://content.foto.my.mail.ru/mail/sasin62/17950/h-18013.jpg",
+    "retrieved_at_utc": "2026-11-01T12:11:52.435975+00:00",
+    "http_status": 200,
+    "content_type": "image/jpeg",
+    "last_modified": "Sun, 01 Nov 2026 12:11:55 GMT",
+    "file": "../../media/references/fieldwork/reference_sasin_corpus2.jpg",
+    "sha256": "67795a6eb3d46c386166d89675a72eaccb170e94b0b186ac40020888cdd72810",
+    "bytes": 903028
+  },
+  {
+    "requested_url": "https://content.foto.my.mail.ru/mail/sasin62/17950/h-18033.jpg",
+    "resolved_url": "https://content.foto.my.mail.ru/mail/sasin62/17950/h-18033.jpg",
+    "retrieved_at_utc": "2026-11-01T12:11:59.135926+00:00",
+    "http_status": 200,
+    "content_type": "image/jpeg",
+    "last_modified": "Sun, 01 Nov 2026 12:12:01 GMT",
+    "file": "../../media/references/fieldwork/reference_sasin_corpus12.jpg",
+    "sha256": "0f8ed9d04b4ef605605b9f7cddf12f40395a4004103b5eca306c9eeb3095792f",
+    "bytes": 942245
+  },
+  {
+    "requested_url": "https://content.foto.my.mail.ru/mail/sasin62/17950/h-18019.jpg",
+    "resolved_url": "https://content.foto.my.mail.ru/mail/sasin62/17950/h-18019.jpg",
+    "retrieved_at_utc": "2026-11-01T12:12:05.305503+00:00",
+    "http_status": 200,
+    "content_type": "image/jpeg",
+    "last_modified": "Sun, 01 Nov 2026 12:12:07 GMT",
+    "file": "../../media/references/fieldwork/reference_sasin_corpus24.jpg",
+    "sha256": "3b315f65a28ddeb7e3fe1f6ea2f690e193eb6be7ef3bf01a6375803f9107aec1",
+    "bytes": 833290
+  },
+  {
+    "requested_url": "https://bolid.ru/projects/projectsview/projectsview_5178.html",
+    "resolved_url": "https://bolid.ru/projects/projectsview/projectsview_5178.html",
+    "retrieved_at_utc": "2026-11-01T12:12:12.047201+00:00",
+    "http_status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": "Fri, 30 Oct 2026 21:00:00 GMT",
+    "file": "reference_library_bolid.html",
+    "sha256": "6f3c74e99af2435c2579829e5cd070f2b6372acb65192c448501d7f4789dda3f",
+    "bytes": 41106
+  },
+  {
+    "requested_url": "https://bolid.ru/files/549/727/Fasal_zdaniya_JPG.jpg",
+    "resolved_url": "https://bolid.ru/files/549/727/Fasal_zdaniya_JPG.jpg",
+    "retrieved_at_utc": "2026-11-01T12:12:14.523020+00:00",
+    "http_status": 200,
+    "content_type": "image/jpeg",
+    "last_modified": "Tue, 03 May 2022 14:43:48 GMT",
+    "file": "../../media/references/fieldwork/reference_library_bolid.jpg",
+    "sha256": "c5ea2ad3ec9a13e2d5120139ad2ebd4b078e6d4f9147f8a40626103e9faa29c5",
+    "bytes": 209365
+  },
+  {
+    "requested_url": "https://technomuzei.ru/2018/02/27/pamyatniki-v-timiryazevke-plug-polutorka-i-traktor/",
+    "retrieved_at_utc": "2026-11-01T12:12:17.255825+00:00",
+    "file": "reference_tractor.html",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'technomuzei.ru'. (_ssl.c:1108)>"
+  }
+]

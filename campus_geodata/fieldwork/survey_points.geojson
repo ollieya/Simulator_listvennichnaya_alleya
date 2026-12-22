@@ -1,0 +1,558 @@
+{
+  "type": "FeatureCollection",
+  "name": "survey_points",
+  "attribution": "© OpenStreetMap contributors; ODbL 1.0; https://www.openstreetmap.org/copyright",
+  "coordinate_order": "WGS84 longitude,latitude",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "D01",
+      "properties": {
+        "group": "road_geometry",
+        "name": "Западный столбик",
+        "measure": "Зазоры между всеми столбиками/оградами; оба края покрытия; начало осевой цепочки.",
+        "photo": "Вид вдоль аллеи на восток/запад и поперёк столбиков; детали оснований.",
+        "chainage_from_S1_m": -22.778792500750303,
+        "status": "to_measure_in_field",
+        "reference_osm_node": 1250318677,
+        "role": "survey_locator_not_measurement_endpoint_or_camera",
+        "measured_dimensions": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5520498,
+          55.8334245
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "D02",
+      "properties": {
+        "group": "road_geometry",
+        "name": "S1 и боковой подход",
+        "measure": "Полная ширина асфальта и отдельной боковой дорожки; свободная полоса по обе стороны будущего кузова.",
+        "photo": "Обе стороны зоны, бордюры и места возможной посадки; вход в примыкание.",
+        "chainage_from_S1_m": 0.0,
+        "status": "to_measure_in_field",
+        "reference_osm_node": 12716156195,
+        "role": "survey_locator_not_measurement_endpoint_or_camera",
+        "measured_dimensions": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5523897,
+          55.8334969
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "D03",
+      "properties": {
+        "group": "road_geometry",
+        "name": "S2, корпуса 3/12",
+        "measure": "Ширины между реальными кромками до и после подхода; положение деревьев/урн/скамей от кромки.",
+        "photo": "Фасады 3 и 12 с читаемыми табличками; поперечный обзор обоих краёв.",
+        "chainage_from_S1_m": 99.60116550045083,
+        "status": "to_measure_in_field",
+        "reference_osm_node": 6775178247,
+        "role": "survey_locator_not_measurement_endpoint_or_camera",
+        "measured_dimensions": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.553883,
+          55.8338034
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "D04",
+      "properties": {
+        "group": "road_geometry",
+        "name": "S3, подход к корпусу 2",
+        "measure": "Ширина главной части и примыкающей дорожки; радиусы/изломы кромок по точкам; ступени и ближайшие опоры.",
+        "photo": "Вход и округлый выступ корпуса 2; весь узел без перекрытия краёв людьми.",
+        "chainage_from_S1_m": 271.86996739283217,
+        "status": "to_measure_in_field",
+        "reference_osm_node": 663604816,
+        "role": "survey_locator_not_measurement_endpoint_or_camera",
+        "measured_dimensions": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5564721,
+          55.8343238
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "D05",
+      "properties": {
+        "group": "road_geometry",
+        "name": "Неровность перед S4",
+        "measure": "Длина/высота/профиль неровности, если она существует; поперечные отметки и водоотвод.",
+        "photo": "Низкий боковой ракурс неровности с рейкой и общий вид; если объекта нет — обзор створа.",
+        "chainage_from_S1_m": 307.689765331085,
+        "status": "to_measure_in_field",
+        "reference_osm_node": 7837513120,
+        "role": "survey_locator_not_measurement_endpoint_or_camera",
+        "measured_dimensions": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5570095,
+          55.8344335
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "D06",
+      "properties": {
+        "group": "road_geometry",
+        "name": "S4, пара 26/24",
+        "measure": "Обе кромки, горловины подходов, расстояния до оснований фонарей/деревьев и постамента.",
+        "photo": "Трактор и фасад 26, фасад 24 напротив; два общих кадра с одними и теми же ориентирами.",
+        "chainage_from_S1_m": 338.00141076323797,
+        "status": "to_measure_in_field",
+        "reference_osm_node": 5888917076,
+        "role": "survey_locator_not_measurement_endpoint_or_camera",
+        "measured_dimensions": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5574637,
+          55.8345272
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "D07",
+      "properties": {
+        "group": "road_geometry",
+        "name": "Примыкание у прудов, после S4",
+        "measure": "Покрытие в четырёх направлениях, границы травы/бордюров, ограды и перепады у прудов.",
+        "photo": "Связная серия от угла 24 к обоим прудам, весь узел и ограничения прохода.",
+        "chainage_from_S1_m": 396.5065022630243,
+        "status": "to_measure_in_field",
+        "reference_osm_node": 663604818,
+        "role": "survey_locator_not_measurement_endpoint_or_camera",
+        "measured_dimensions": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5583456,
+          55.8346998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "D08",
+      "properties": {
+        "group": "road_geometry",
+        "name": "Западное примыкание К1",
+        "measure": "Горловина служебного проезда; ширины до/после ворот, состояние и режим доступа.",
+        "photo": "Вход в проезд, все створки/стойки, таблички ограничений; за закрытые ворота не заходить.",
+        "chainage_from_S1_m": 518.3605433535462,
+        "status": "to_measure_in_field",
+        "reference_osm_node": 7837513116,
+        "role": "survey_locator_not_measurement_endpoint_or_camera",
+        "measured_dimensions": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5601771,
+          55.8350678
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "D09",
+      "properties": {
+        "group": "road_geometry",
+        "name": "Восточное примыкание К1",
+        "measure": "Ширина горловины и переход к главной аллее; непрерывность кромок и препятствия.",
+        "photo": "Узел со стороны аллеи и доступной части проезда; ворота и ограничения.",
+        "chainage_from_S1_m": 584.1809819865074,
+        "status": "to_measure_in_field",
+        "reference_osm_node": 8361963706,
+        "role": "survey_locator_not_measurement_endpoint_or_camera",
+        "measured_dimensions": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5611614,
+          55.8352743
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "D10",
+      "properties": {
+        "group": "road_geometry",
+        "name": "Продольная аллея",
+        "measure": "Главная аллея и южная горловина по обеим кромкам; северный короткий подход и переход в служебный проезд.",
+        "photo": "Панорама четырёх направлений, столбики к югу, северные ворота и служебный проезд.",
+        "chainage_from_S1_m": 707.1091858855298,
+        "status": "to_measure_in_field",
+        "reference_osm_node": 336250777,
+        "role": "survey_locator_not_measurement_endpoint_or_camera",
+        "measured_dimensions": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5630077,
+          55.8356477
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "D11",
+      "properties": {
+        "group": "road_geometry",
+        "name": "Фронт общежития 1",
+        "measure": "Ширина аллеи, боковые дорожки и их примыкания; кромки без усреднения с учебной частью.",
+        "photo": "Продольные и поперечный кадры; фасад с адресом для привязки.",
+        "chainage_from_S1_m": 784.2909623782944,
+        "status": "to_measure_in_field",
+        "reference_osm_node": 697434506,
+        "role": "survey_locator_not_measurement_endpoint_or_camera",
+        "measured_dimensions": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5641667,
+          55.8358825
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "D12",
+      "properties": {
+        "group": "road_geometry",
+        "name": "Фронт общежития 2",
+        "measure": "Локальные сужения, бордюры и боковые входы; снять каждое изменение профиля.",
+        "photo": "Обе стороны аллеи, места сужений и читаемый адрес.",
+        "chainage_from_S1_m": 910.74138106376,
+        "status": "to_measure_in_field",
+        "reference_osm_node": 8006259862,
+        "role": "survey_locator_not_measurement_endpoint_or_camera",
+        "measured_dimensions": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5660642,
+          55.8362691
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "D13",
+      "properties": {
+        "group": "road_geometry",
+        "name": "Фронт общежития 3",
+        "measure": "Ширины и доступные боковые подходы; проход к 4/5 обследовать отдельно, без назначения остановки.",
+        "photo": "Фасад 3, ворота и начало подходов к 4/5; схема связи направлений.",
+        "chainage_from_S1_m": 1037.9387603592509,
+        "status": "to_measure_in_field",
+        "reference_osm_node": 8006259868,
+        "role": "survey_locator_not_measurement_endpoint_or_camera",
+        "measured_dimensions": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5679756,
+          55.836654
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "D14",
+      "properties": {
+        "group": "road_geometry",
+        "name": "Восточные примыкания студгородка",
+        "measure": "Кромки и зазоры у восточных ворот/столбиков; продолжение боковой дорожки.",
+        "photo": "Общий узел, ограничения доступа и каждое препятствие в контексте.",
+        "chainage_from_S1_m": 1128.5638860010579,
+        "status": "to_measure_in_field",
+        "reference_osm_node": 7872938400,
+        "role": "survey_locator_not_measurement_endpoint_or_camera",
+        "measured_dimensions": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5693377,
+          55.8369278
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "D15",
+      "properties": {
+        "group": "road_geometry",
+        "name": "Восточный конец пешеходной оси",
+        "measure": "Конец покрытия и связь с короткими продолжениями, бордюры, столбики и переходы.",
+        "photo": "Конец коридора во всех направлениях с названиями улиц/табличками; выезд шаттла не назначается.",
+        "chainage_from_S1_m": 1215.056432871179,
+        "status": "to_measure_in_field",
+        "reference_osm_node": 5923131250,
+        "role": "survey_locator_not_measurement_endpoint_or_camera",
+        "measured_dimensions": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5706358,
+          55.8371921
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "T01",
+      "properties": {
+        "group": "return_feasibility",
+        "candidate": "R1",
+        "name": "Горловины узла у прудов",
+        "measure": "Снять весь фактически ровный твёрдый контур узла: все углы/изломы, ширины каждой горловины на входе и в узком месте; привязать препятствия минимум к двум известным точкам.",
+        "photo": "Панорама из середины узла и четыре вида навстречу, с рейкой у препятствий.",
+        "status": "to_measure_in_field",
+        "reference_osm_node": 663604818,
+        "role": "survey_locator_not_measurement_endpoint_or_camera",
+        "measured_dimensions": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5583456,
+          55.8346998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "T02",
+      "properties": {
+        "group": "return_feasibility",
+        "candidate": "R1",
+        "name": "Постамент трактора и ближайшие опоры",
+        "measure": "Длина/ширина и выступы основания, зазор до ближайшей кромки, фонаря, дерева; отделить газон от реально проезжаемого покрытия.",
+        "photo": "Постамент целиком, его связь с кромкой и низкий боковой ракурс основания.",
+        "status": "to_measure_in_field",
+        "reference_osm_node": 5743698774,
+        "role": "survey_locator_not_measurement_endpoint_or_camera",
+        "measured_dimensions": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5577283,
+          55.8347905
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "T03",
+      "properties": {
+        "group": "return_feasibility",
+        "candidate": "R1",
+        "name": "Сторона корпуса 24",
+        "measure": "Найти на месте вход V09: ступени/площадки/поручни, край бордюра и доступный остаток прохода. Точка на карте — угол OSM-здания, не координата ступеней.",
+        "photo": "Вход V09, ступени сбоку с рейкой, поворот к пруду и непрерывная связь с T01.",
+        "status": "to_measure_in_field",
+        "reference_osm_node": 369504917,
+        "role": "survey_locator_not_measurement_endpoint_or_camera",
+        "measured_dimensions": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5580542,
+          55.8344324
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "T04",
+      "properties": {
+        "group": "return_feasibility",
+        "candidate": "R2",
+        "name": "Западные ворота К1",
+        "measure": "Чистый просвет между неподвижными частями, высота ограничителей, доступное положение створок и зазор до стен. Уточнить разрешение и режим, не снимать препятствие.",
+        "photo": "Ворота целиком, таблички, защёлки/ограничители и обзор подхода.",
+        "status": "to_measure_in_field",
+        "reference_osm_node": 7837513114,
+        "role": "survey_locator_not_measurement_endpoint_or_camera",
+        "measured_dimensions": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5602289,
+          55.8349849
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "T05",
+      "properties": {
+        "group": "return_feasibility",
+        "candidate": "R2",
+        "name": "Шлагбаум К1",
+        "measure": "Просвет, положение опоры и тумбы, высота и рабочие положения стрелы; фактический режим доступа.",
+        "photo": "Обе стороны шлагбаума с привязкой к кромкам; детали без изменения положения оборудования.",
+        "status": "to_measure_in_field",
+        "reference_osm_node": 7837513113,
+        "role": "survey_locator_not_measurement_endpoint_or_camera",
+        "measured_dimensions": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5604869,
+          55.834615
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "T06",
+      "properties": {
+        "group": "return_feasibility",
+        "candidate": "R2",
+        "name": "Восточные частные ворота К1",
+        "measure": "Просвет и створки, препятствия у горловины, возможные ограничения высоты/массы и разрешённые направления.",
+        "photo": "Обзор с доступной стороны, все знаки и связь с D09.",
+        "status": "to_measure_in_field",
+        "reference_osm_node": 8361963704,
+        "role": "survey_locator_not_measurement_endpoint_or_camera",
+        "measured_dimensions": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5612095,
+          55.8351909
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "T07",
+      "properties": {
+        "group": "return_feasibility",
+        "candidate": "R2",
+        "name": "Весь контур петли К1",
+        "measure": "Только при разрешённом доступе: измерить обе кромки по всему обходу, каждый поворот и самое узкое место; внутренние/наружные углы, свесы, стены, парковку. Не ограничиваться тремя воротами.",
+        "photo": "Перекрывающаяся серия вдоль разрешённого контура с кадрами каждого поворота в обе стороны.",
+        "status": "to_measure_in_field",
+        "reference_osm_node": 7837513116,
+        "role": "survey_locator_not_measurement_endpoint_or_camera",
+        "measured_dimensions": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5601771,
+          55.8350678
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "T08",
+      "properties": {
+        "group": "return_feasibility",
+        "candidate": "R3",
+        "name": "Столбик на Продольной",
+        "measure": "Найти все столбики, измерить каждый чистый промежуток и основания; зазоры до кромок, стен/ограды; съёмность не предполагать.",
+        "photo": "Поперёк ряда и вдоль горловины с обеих доступных сторон; крупно каждое основание.",
+        "status": "to_measure_in_field",
+        "reference_osm_node": 1250318689,
+        "role": "survey_locator_not_measurement_endpoint_or_camera",
+        "measured_dimensions": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.563053,
+          55.8355599
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "T09",
+      "properties": {
+        "group": "return_feasibility",
+        "candidate": "R3",
+        "name": "Северные ворота и служебный проезд",
+        "measure": "Проверить на месте OSM-связь track 623581823 через node 5888867961 со служебным 1160379103 и воротами; измерить оба края, просвет и ограничения.",
+        "photo": "Вся связь от D10 через короткий track до ворот и доступной части проезда в перекрывающейся серии.",
+        "status": "to_measure_in_field",
+        "reference_osm_node": 7834237763,
+        "role": "survey_locator_not_measurement_endpoint_or_camera",
+        "measured_dimensions": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5629532,
+          55.8357546
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "T10",
+      "properties": {
+        "group": "return_feasibility",
+        "candidate": "R3",
+        "name": "Полный доступный контур перекрёстка",
+        "measure": "Все твёрдые границы четырёх подходов и островки/опоры, углы кромок, пространство за столбиком без удаления препятствий; направления/режим доступа.",
+        "photo": "Четыре горловины, таблички и горизонтальная панорама с одинаковой опорной точкой.",
+        "status": "to_measure_in_field",
+        "reference_osm_node": 336250777,
+        "role": "survey_locator_not_measurement_endpoint_or_camera",
+        "measured_dimensions": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5630077,
+          55.8356477
+        ]
+      }
+    }
+  ]
+}

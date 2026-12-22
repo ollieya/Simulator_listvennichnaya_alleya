@@ -1,0 +1,100 @@
+{
+  "type": "FeatureCollection",
+  "name": "landmarks",
+  "attribution": "© OpenStreetMap contributors; ODbL 1.0; https://www.openstreetmap.org/copyright",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "node/1205463816",
+      "properties": {
+        "name": "Центральная научная библиотека им. Н. И. Железнова РГАУ",
+        "osm_id": 1205463816,
+        "osm_type": "node",
+        "osm_version": 38,
+        "osm_timestamp": "2023-09-17T22:47:20Z",
+        "tags": {
+          "amenity": "library",
+          "name": "Центральная научная библиотека им. Н. И. Железнова РГАУ"
+        },
+        "source_file": "raw/corridor_context.osm",
+        "source_url": "https://www.openstreetmap.org/node/1205463816",
+        "evidence": "mapped_OSM_landmark; media corroboration only where listed",
+        "footprint_m": null,
+        "height_m": null,
+        "camera_position": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5527181,
+          55.8329968
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1264096918",
+      "properties": {
+        "name": "Н. И. Железнову",
+        "osm_id": 1264096918,
+        "osm_type": "node",
+        "osm_version": 31,
+        "osm_timestamp": "2026-05-14T09:21:04Z",
+        "tags": {
+          "historic": "memorial",
+          "inscription": "Железнов Николай Иванович 1816 - 1877 Академик, первый директор Петровской земледельческой и лесной академии",
+          "memorial": "bust",
+          "memorial:subject": "Николай Иванович Железнов",
+          "name": "Н. И. Железнову"
+        },
+        "source_file": "raw/corridor_context.osm",
+        "source_url": "https://www.openstreetmap.org/node/1264096918",
+        "evidence": "mapped_OSM_landmark; media corroboration only where listed",
+        "footprint_m": null,
+        "height_m": null,
+        "camera_position": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5523348,
+          55.8333081
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5743698774",
+      "properties": {
+        "name": "Слава труженикам села",
+        "osm_id": 5743698774,
+        "osm_type": "node",
+        "osm_version": 24,
+        "osm_timestamp": "2023-09-17T00:03:31Z",
+        "tags": {
+          "description": "СХТЗ 15/30",
+          "historic": "memorial",
+          "inscription:1": "Первенец советского тракторостроения Трактор СХТЗ 15/30 1934г. выпуска. Восстановили студенты Рукосуев Р. И. Антонов Д. А. Анурьев А. В.",
+          "inscription:2": "и сотрудники кафедры \"тракторы и автомобили\" Свешников К. Г. Симоненко А. Н. Лихтер В. Р. 16 июня 2004 г.",
+          "memorial": "tractor",
+          "name": "Слава труженикам села",
+          "subject:wikidata": "Q4403308",
+          "subject:wikipedia": "ru:СХТЗ 15/30"
+        },
+        "source_file": "raw/corridor_context.osm",
+        "source_url": "https://www.openstreetmap.org/node/5743698774",
+        "evidence": "mapped_OSM_landmark; media corroboration only where listed",
+        "footprint_m": null,
+        "height_m": null,
+        "camera_position": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5577283,
+          55.8347905
+        ]
+      }
+    }
+  ]
+}

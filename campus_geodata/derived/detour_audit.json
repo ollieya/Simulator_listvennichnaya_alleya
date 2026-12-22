@@ -1,0 +1,804 @@
+[
+  {
+    "from_node": "6387493664",
+    "to_node": "336250777",
+    "length_m": 1167.422217532855,
+    "way_ids": [
+      "32791597",
+      "32791596",
+      "1157162316",
+      "495590710",
+      "1157162314",
+      "30475922"
+    ],
+    "node_ids": [
+      "6387493664",
+      "369512189",
+      "5888867508",
+      "5888917201",
+      "1055584026",
+      "5888917047",
+      "369512186",
+      "6387493663",
+      "5888917050",
+      "369505349",
+      "5888917068",
+      "7678045068",
+      "7678045073",
+      "14222480299",
+      "369505347",
+      "10760941250",
+      "369496582",
+      "43079161",
+      "5888917036",
+      "3712596197",
+      "10760941259",
+      "2823459710",
+      "336250778",
+      "5743698799",
+      "5720824621",
+      "2823459713",
+      "336250781",
+      "2823459716",
+      "1250318689",
+      "5888867505",
+      "336250777"
+    ],
+    "barriers": [
+      {
+        "node": "369512189",
+        "tags": {
+          "barrier": "bollard",
+          "motor_vehicle": "no"
+        }
+      },
+      {
+        "node": "7678045073",
+        "tags": {
+          "barrier": "lift_gate"
+        }
+      },
+      {
+        "node": "5720824621",
+        "tags": {
+          "barrier": "lift_gate",
+          "bicycle": "yes",
+          "foot": "yes",
+          "motor_vehicle": "private"
+        }
+      },
+      {
+        "node": "1250318689",
+        "tags": {
+          "barrier": "bollard"
+        }
+      }
+    ],
+    "way_tags": {
+      "32791597": {
+        "access": "destination",
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "service",
+        "surface": "asphalt"
+      },
+      "32791596": {
+        "access": "destination",
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "service",
+        "surface": "asphalt"
+      },
+      "1157162316": {
+        "cycleway": "lane",
+        "highway": "unclassified",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "30",
+        "name": "Верхняя аллея",
+        "omkum:old_name": "улица Верхняя Дорога (1927 г.)",
+        "smoothness": "excellent",
+        "surface": "asphalt"
+      },
+      "495590710": {
+        "cycleway": "lane",
+        "highway": "unclassified",
+        "lanes": "2",
+        "maxspeed": "30",
+        "maxspeed:backward": "40",
+        "maxspeed:forward": "RU:urban",
+        "name": "Верхняя аллея",
+        "omkum:old_name": "улица Верхняя Дорога (1927 г.)",
+        "smoothness": "excellent",
+        "surface": "asphalt"
+      },
+      "1157162314": {
+        "cycleway": "lane",
+        "highway": "unclassified",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "20",
+        "name": "Верхняя аллея",
+        "omkum:old_name": "улица Верхняя Дорога (1927 г.)",
+        "smoothness": "excellent",
+        "surface": "asphalt"
+      },
+      "30475922": {
+        "access": "destination",
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "unclassified",
+        "lanes": "2",
+        "name": "Продольная аллея",
+        "postal_code": "127550",
+        "surface": "asphalt"
+      }
+    },
+    "status": "topology_only_not_vehicle_approved"
+  },
+  {
+    "from_node": "6387493664",
+    "to_node": "697434506",
+    "length_m": 1252.0320852950508,
+    "way_ids": [
+      "32791597",
+      "32791596",
+      "1157162316",
+      "495590710",
+      "1157162314",
+      "30475922",
+      "760835692",
+      "277905209",
+      "277905215",
+      "68706091"
+    ],
+    "node_ids": [
+      "6387493664",
+      "369512189",
+      "5888867508",
+      "5888917201",
+      "1055584026",
+      "5888917047",
+      "369512186",
+      "6387493663",
+      "5888917050",
+      "369505349",
+      "5888917068",
+      "7678045068",
+      "7678045073",
+      "14222480299",
+      "369505347",
+      "10760941250",
+      "369496582",
+      "43079161",
+      "5888917036",
+      "3712596197",
+      "10760941259",
+      "2823459710",
+      "336250778",
+      "5743698799",
+      "5720824621",
+      "2823459713",
+      "336250781",
+      "2823459716",
+      "2823459720",
+      "2823459722",
+      "2823459724",
+      "2823459726",
+      "2823459727",
+      "2823459725",
+      "2823459728",
+      "2823459729",
+      "2823459734",
+      "2823459739",
+      "1250318688",
+      "5888867504",
+      "697434506"
+    ],
+    "barriers": [
+      {
+        "node": "369512189",
+        "tags": {
+          "barrier": "bollard",
+          "motor_vehicle": "no"
+        }
+      },
+      {
+        "node": "7678045073",
+        "tags": {
+          "barrier": "lift_gate"
+        }
+      },
+      {
+        "node": "5720824621",
+        "tags": {
+          "barrier": "lift_gate",
+          "bicycle": "yes",
+          "foot": "yes",
+          "motor_vehicle": "private"
+        }
+      },
+      {
+        "node": "2823459720",
+        "tags": {
+          "barrier": "block"
+        }
+      },
+      {
+        "node": "1250318688",
+        "tags": {
+          "barrier": "bollard"
+        }
+      }
+    ],
+    "way_tags": {
+      "32791597": {
+        "access": "destination",
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "service",
+        "surface": "asphalt"
+      },
+      "32791596": {
+        "access": "destination",
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "service",
+        "surface": "asphalt"
+      },
+      "1157162316": {
+        "cycleway": "lane",
+        "highway": "unclassified",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "30",
+        "name": "Верхняя аллея",
+        "omkum:old_name": "улица Верхняя Дорога (1927 г.)",
+        "smoothness": "excellent",
+        "surface": "asphalt"
+      },
+      "495590710": {
+        "cycleway": "lane",
+        "highway": "unclassified",
+        "lanes": "2",
+        "maxspeed": "30",
+        "maxspeed:backward": "40",
+        "maxspeed:forward": "RU:urban",
+        "name": "Верхняя аллея",
+        "omkum:old_name": "улица Верхняя Дорога (1927 г.)",
+        "smoothness": "excellent",
+        "surface": "asphalt"
+      },
+      "1157162314": {
+        "cycleway": "lane",
+        "highway": "unclassified",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "20",
+        "name": "Верхняя аллея",
+        "omkum:old_name": "улица Верхняя Дорога (1927 г.)",
+        "smoothness": "excellent",
+        "surface": "asphalt"
+      },
+      "30475922": {
+        "access": "destination",
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "unclassified",
+        "lanes": "2",
+        "name": "Продольная аллея",
+        "postal_code": "127550",
+        "surface": "asphalt"
+      },
+      "760835692": {
+        "access": "destination",
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "service",
+        "lanes": "1",
+        "service": "driveway"
+      },
+      "277905209": {
+        "access": "destination",
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "service",
+        "lanes": "1",
+        "service": "driveway"
+      },
+      "277905215": {
+        "access": "destination",
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "service",
+        "lanes": "1",
+        "service": "driveway"
+      },
+      "68706091": {
+        "access": "destination",
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "service",
+        "lanes": "1",
+        "surface": "asphalt"
+      }
+    },
+    "status": "topology_only_not_vehicle_approved"
+  },
+  {
+    "from_node": "6387493664",
+    "to_node": "8361963701",
+    "length_m": 1336.8627155877937,
+    "way_ids": [
+      "32791597",
+      "32791596",
+      "1157162316",
+      "495590710",
+      "1157162314",
+      "30475922",
+      "30475923",
+      "900013387"
+    ],
+    "node_ids": [
+      "6387493664",
+      "369512189",
+      "5888867508",
+      "5888917201",
+      "1055584026",
+      "5888917047",
+      "369512186",
+      "6387493663",
+      "5888917050",
+      "369505349",
+      "5888917068",
+      "7678045068",
+      "7678045073",
+      "14222480299",
+      "369505347",
+      "10760941250",
+      "369496582",
+      "43079161",
+      "5888917036",
+      "3712596197",
+      "10760941259",
+      "2823459710",
+      "336250778",
+      "5743698799",
+      "5720824621",
+      "2823459713",
+      "336250781",
+      "336250782",
+      "697434499",
+      "697434504",
+      "8361963697",
+      "8361963698",
+      "8361963699",
+      "8361963700",
+      "8361963701"
+    ],
+    "barriers": [
+      {
+        "node": "369512189",
+        "tags": {
+          "barrier": "bollard",
+          "motor_vehicle": "no"
+        }
+      },
+      {
+        "node": "7678045073",
+        "tags": {
+          "barrier": "lift_gate"
+        }
+      },
+      {
+        "node": "5720824621",
+        "tags": {
+          "barrier": "lift_gate",
+          "bicycle": "yes",
+          "foot": "yes",
+          "motor_vehicle": "private"
+        }
+      }
+    ],
+    "way_tags": {
+      "32791597": {
+        "access": "destination",
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "service",
+        "surface": "asphalt"
+      },
+      "32791596": {
+        "access": "destination",
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "service",
+        "surface": "asphalt"
+      },
+      "1157162316": {
+        "cycleway": "lane",
+        "highway": "unclassified",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "30",
+        "name": "Верхняя аллея",
+        "omkum:old_name": "улица Верхняя Дорога (1927 г.)",
+        "smoothness": "excellent",
+        "surface": "asphalt"
+      },
+      "495590710": {
+        "cycleway": "lane",
+        "highway": "unclassified",
+        "lanes": "2",
+        "maxspeed": "30",
+        "maxspeed:backward": "40",
+        "maxspeed:forward": "RU:urban",
+        "name": "Верхняя аллея",
+        "omkum:old_name": "улица Верхняя Дорога (1927 г.)",
+        "smoothness": "excellent",
+        "surface": "asphalt"
+      },
+      "1157162314": {
+        "cycleway": "lane",
+        "highway": "unclassified",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "20",
+        "name": "Верхняя аллея",
+        "omkum:old_name": "улица Верхняя Дорога (1927 г.)",
+        "smoothness": "excellent",
+        "surface": "asphalt"
+      },
+      "30475922": {
+        "access": "destination",
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "unclassified",
+        "lanes": "2",
+        "name": "Продольная аллея",
+        "postal_code": "127550",
+        "surface": "asphalt"
+      },
+      "30475923": {
+        "access": "destination",
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "service",
+        "lanes": "1",
+        "surface": "asphalt"
+      },
+      "900013387": {
+        "access": "destination",
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "service",
+        "lanes": "1",
+        "surface": "asphalt"
+      }
+    },
+    "status": "topology_only_not_vehicle_approved"
+  },
+  {
+    "from_node": "6387493664",
+    "to_node": "8006259862",
+    "length_m": 1382.2544801329818,
+    "way_ids": [
+      "32791597",
+      "32791596",
+      "1157162316",
+      "495590710",
+      "1157162314",
+      "30475922",
+      "30475923",
+      "860306047",
+      "860306046",
+      "858862426",
+      "858862425"
+    ],
+    "node_ids": [
+      "6387493664",
+      "369512189",
+      "5888867508",
+      "5888917201",
+      "1055584026",
+      "5888917047",
+      "369512186",
+      "6387493663",
+      "5888917050",
+      "369505349",
+      "5888917068",
+      "7678045068",
+      "7678045073",
+      "14222480299",
+      "369505347",
+      "10760941250",
+      "369496582",
+      "43079161",
+      "5888917036",
+      "3712596197",
+      "10760941259",
+      "2823459710",
+      "336250778",
+      "5743698799",
+      "5720824621",
+      "2823459713",
+      "336250781",
+      "336250782",
+      "697434499",
+      "697434504",
+      "8361963697",
+      "1164315667",
+      "8018150619",
+      "8018150618",
+      "8018150615",
+      "8006259864",
+      "8006259863",
+      "8006259870",
+      "8006259862"
+    ],
+    "barriers": [
+      {
+        "node": "369512189",
+        "tags": {
+          "barrier": "bollard",
+          "motor_vehicle": "no"
+        }
+      },
+      {
+        "node": "7678045073",
+        "tags": {
+          "barrier": "lift_gate"
+        }
+      },
+      {
+        "node": "5720824621",
+        "tags": {
+          "barrier": "lift_gate",
+          "bicycle": "yes",
+          "foot": "yes",
+          "motor_vehicle": "private"
+        }
+      }
+    ],
+    "way_tags": {
+      "32791597": {
+        "access": "destination",
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "service",
+        "surface": "asphalt"
+      },
+      "32791596": {
+        "access": "destination",
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "service",
+        "surface": "asphalt"
+      },
+      "1157162316": {
+        "cycleway": "lane",
+        "highway": "unclassified",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "30",
+        "name": "Верхняя аллея",
+        "omkum:old_name": "улица Верхняя Дорога (1927 г.)",
+        "smoothness": "excellent",
+        "surface": "asphalt"
+      },
+      "495590710": {
+        "cycleway": "lane",
+        "highway": "unclassified",
+        "lanes": "2",
+        "maxspeed": "30",
+        "maxspeed:backward": "40",
+        "maxspeed:forward": "RU:urban",
+        "name": "Верхняя аллея",
+        "omkum:old_name": "улица Верхняя Дорога (1927 г.)",
+        "smoothness": "excellent",
+        "surface": "asphalt"
+      },
+      "1157162314": {
+        "cycleway": "lane",
+        "highway": "unclassified",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "20",
+        "name": "Верхняя аллея",
+        "omkum:old_name": "улица Верхняя Дорога (1927 г.)",
+        "smoothness": "excellent",
+        "surface": "asphalt"
+      },
+      "30475922": {
+        "access": "destination",
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "unclassified",
+        "lanes": "2",
+        "name": "Продольная аллея",
+        "postal_code": "127550",
+        "surface": "asphalt"
+      },
+      "30475923": {
+        "access": "destination",
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "service",
+        "lanes": "1",
+        "surface": "asphalt"
+      },
+      "860306047": {
+        "access": "destination",
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "service",
+        "lanes": "1",
+        "surface": "asphalt"
+      },
+      "860306046": {
+        "access": "destination",
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "service",
+        "lanes": "1",
+        "surface": "asphalt"
+      },
+      "858862426": {
+        "access": "destination",
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "service",
+        "lanes": "1",
+        "surface": "asphalt",
+        "tunnel": "building_passage"
+      },
+      "858862425": {
+        "access": "destination",
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "service",
+        "lanes": "1",
+        "surface": "asphalt"
+      }
+    },
+    "status": "topology_only_not_vehicle_approved"
+  },
+  {
+    "from_node": "7837513116",
+    "to_node": "8361963706",
+    "length_m": 471.37707679167767,
+    "way_ids": [
+      "839891722",
+      "839891702",
+      "900013388"
+    ],
+    "node_ids": [
+      "7837513116",
+      "7837513115",
+      "7837513114",
+      "7837513113",
+      "7837513112",
+      "7837513111",
+      "7837513110",
+      "7837512934",
+      "7837512931",
+      "7837512930",
+      "7837512929",
+      "7837512928",
+      "7837512927",
+      "7837512926",
+      "8361963703",
+      "8361963704",
+      "8361963705",
+      "8361963706"
+    ],
+    "barriers": [
+      {
+        "node": "7837513114",
+        "tags": {
+          "barrier": "gate"
+        }
+      },
+      {
+        "node": "7837513113",
+        "tags": {
+          "barrier": "lift_gate"
+        }
+      },
+      {
+        "node": "8361963704",
+        "tags": {
+          "access": "private",
+          "barrier": "gate"
+        }
+      }
+    ],
+    "way_tags": {
+      "839891722": {
+        "access": "private",
+        "highway": "service",
+        "service": "driveway"
+      },
+      "839891702": {
+        "access": "private",
+        "highway": "service",
+        "service": "driveway"
+      },
+      "900013388": {
+        "highway": "service",
+        "motor_vehicle": "private",
+        "surface": "asphalt"
+      }
+    },
+    "status": "topology_only_not_vehicle_approved"
+  },
+  {
+    "from_node": "8361963706",
+    "to_node": "7837513116",
+    "length_m": 471.37707679167784,
+    "way_ids": [
+      "900013388",
+      "839891702",
+      "839891722"
+    ],
+    "node_ids": [
+      "8361963706",
+      "8361963705",
+      "8361963704",
+      "8361963703",
+      "7837512926",
+      "7837512927",
+      "7837512928",
+      "7837512929",
+      "7837512930",
+      "7837512931",
+      "7837512934",
+      "7837513110",
+      "7837513111",
+      "7837513112",
+      "7837513113",
+      "7837513114",
+      "7837513115",
+      "7837513116"
+    ],
+    "barriers": [
+      {
+        "node": "8361963704",
+        "tags": {
+          "access": "private",
+          "barrier": "gate"
+        }
+      },
+      {
+        "node": "7837513113",
+        "tags": {
+          "barrier": "lift_gate"
+        }
+      },
+      {
+        "node": "7837513114",
+        "tags": {
+          "barrier": "gate"
+        }
+      }
+    ],
+    "way_tags": {
+      "900013388": {
+        "highway": "service",
+        "motor_vehicle": "private",
+        "surface": "asphalt"
+      },
+      "839891702": {
+        "access": "private",
+        "highway": "service",
+        "service": "driveway"
+      },
+      "839891722": {
+        "access": "private",
+        "highway": "service",
+        "service": "driveway"
+      }
+    },
+    "status": "topology_only_not_vehicle_approved"
+  }
+]

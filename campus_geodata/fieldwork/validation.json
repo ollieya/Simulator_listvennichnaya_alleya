@@ -1,0 +1,16 @@
+{
+  "only_four_passenger_stop_zones": true,
+  "all_25_survey_locators_match_source_nodes_and_no_sizes_inferred": true,
+  "passenger_segment_length_m": 338.00141076323797,
+  "all_three_return_candidates_after_S4_and_unapproved": true,
+  "extensions_have_no_added_passenger_stops": true,
+  "K1_two_gates_and_lift_gate_retained": true,
+  "R3_north_service_connection_verified_by_node_ids": true,
+  "baseline_geodata_unchanged_from_first_delivery": true,
+  "honest_availability_two_of_five_and_original_frames_reused": true,
+  "report_and_brief_links_valid": true,
+  "svg_survey_and_frame_links_valid": true,
+  "all_survey_and_stop_cards_present": true,
+  "every_candidate_closeup_contains_its_survey_labels": true,
+  "fieldwork_text_encoding_valid": true
+}

@@ -1,0 +1,201 @@
+[
+  {
+    "alley_node": 1250318677,
+    "lonlat": [
+      37.5520498,
+      55.8334245
+    ],
+    "connected_ways": [
+      {
+        "way_id": 1373385600,
+        "tags": {
+          "highway": "service",
+          "name": "Лиственничная аллея",
+          "name:en": "Listvennichnaya Alley",
+          "omkum:old_name": "Петровский проспект (до 1917 г.)",
+          "postal_code": "127550",
+          "surface": "asphalt",
+          "wikidata": "Q4263380"
+        }
+      }
+    ]
+  },
+  {
+    "alley_node": 12714724932,
+    "lonlat": [
+      37.5520638,
+      55.8334285
+    ],
+    "connected_ways": [
+      {
+        "way_id": 1373385599,
+        "tags": {
+          "highway": "footway",
+          "lit": "yes"
+        }
+      }
+    ]
+  },
+  {
+    "alley_node": 12716156195,
+    "lonlat": [
+      37.5523897,
+      55.8334969
+    ],
+    "connected_ways": [
+      {
+        "way_id": 1373385598,
+        "tags": {
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "asphalt"
+        }
+      }
+    ]
+  },
+  {
+    "alley_node": 6387493664,
+    "lonlat": [
+      37.5532695,
+      55.8336802
+    ],
+    "connected_ways": [
+      {
+        "way_id": 32791597,
+        "tags": {
+          "access": "destination",
+          "bicycle": "yes",
+          "foot": "yes",
+          "highway": "service",
+          "surface": "asphalt"
+        }
+      }
+    ]
+  },
+  {
+    "alley_node": 6775178247,
+    "lonlat": [
+      37.553883,
+      55.8338034
+    ],
+    "connected_ways": [
+      {
+        "way_id": 722290181,
+        "tags": {
+          "highway": "footway"
+        }
+      }
+    ]
+  },
+  {
+    "alley_node": 2307358913,
+    "lonlat": [
+      37.5546791,
+      55.8339633
+    ],
+    "connected_ways": [
+      {
+        "way_id": 221694904,
+        "tags": {
+          "highway": "footway"
+        }
+      }
+    ]
+  },
+  {
+    "alley_node": 663604816,
+    "lonlat": [
+      37.5564721,
+      55.8343238
+    ],
+    "connected_ways": [
+      {
+        "way_id": 52064352,
+        "tags": {
+          "highway": "footway"
+        }
+      }
+    ]
+  },
+  {
+    "alley_node": 5888917076,
+    "lonlat": [
+      37.5574637,
+      55.8345272
+    ],
+    "connected_ways": [
+      {
+        "way_id": 623583782,
+        "tags": {
+          "highway": "footway",
+          "surface": "asphalt"
+        }
+      }
+    ]
+  },
+  {
+    "alley_node": 663604818,
+    "lonlat": [
+      37.5583456,
+      55.8346998
+    ],
+    "connected_ways": [
+      {
+        "way_id": 52064353,
+        "tags": {
+          "highway": "footway",
+          "lanes": "1"
+        }
+      }
+    ]
+  },
+  {
+    "alley_node": 671374828,
+    "lonlat": [
+      37.5595451,
+      55.8349408
+    ],
+    "connected_ways": [
+      {
+        "way_id": 623583758,
+        "tags": {
+          "highway": "footway"
+        }
+      }
+    ]
+  },
+  {
+    "alley_node": 7837513116,
+    "lonlat": [
+      37.5601771,
+      55.8350678
+    ],
+    "connected_ways": [
+      {
+        "way_id": 839891722,
+        "tags": {
+          "access": "private",
+          "highway": "service",
+          "service": "driveway"
+        }
+      }
+    ]
+  },
+  {
+    "alley_node": 8361963706,
+    "lonlat": [
+      37.5611614,
+      55.8352743
+    ],
+    "connected_ways": [
+      {
+        "way_id": 900013388,
+        "tags": {
+          "highway": "service",
+          "motor_vehicle": "private",
+          "surface": "asphalt"
+        }
+      }
+    ]
+  }
+]

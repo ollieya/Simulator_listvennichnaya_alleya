@@ -1,0 +1,22 @@
+{
+  "S1_to_S4_axis_length_m": 338.00141076323797,
+  "S4_not_mandatory_turn_location": true,
+  "active_stops": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+  ],
+  "S5_in_operational_scenario": false,
+  "full_axis_length_m": 1262.9535993769634,
+  "candidate_after_S4_m": {
+    "R1": 58.50509149978632,
+    "R2": 180.35913259030826,
+    "R3": 369.10777512229186
+  },
+  "road_survey_points": 15,
+  "return_survey_points": 10,
+  "frame_camera_coordinates_inferred": false,
+  "source_geodata_rebuilt": false,
+  "simulator_modified": false
+}

@@ -1,0 +1,277 @@
+{
+  "type": "FeatureCollection",
+  "name": "movement_options",
+  "attribution": "© OpenStreetMap contributors; ODbL 1.0; https://www.openstreetmap.org/copyright",
+  "coordinate_order": "WGS84 longitude,latitude",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "passenger_segment",
+      "properties": {
+        "name": "S1–S4: только четыре зоны",
+        "role_scenario": "passenger_concept",
+        "length_m": 338.00141076323797,
+        "role": "conceptual_centerline_not_drivable_surface",
+        "physical_width_m": null,
+        "vehicle_permission": null
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            37.5523897,
+            55.8334969
+          ],
+          [
+            37.5532695,
+            55.8336802
+          ],
+          [
+            37.553883,
+            55.8338034
+          ],
+          [
+            37.5546791,
+            55.8339633
+          ],
+          [
+            37.5564721,
+            55.8343238
+          ],
+          [
+            37.5570095,
+            55.8344335
+          ],
+          [
+            37.5574637,
+            55.8345272
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "approach_R1",
+      "properties": {
+        "name": "После S4 к R1 без пассажирских остановок",
+        "role_scenario": "conditional_research_extension",
+        "candidate": "R1",
+        "length_m": 58.50509149978632,
+        "role": "conceptual_centerline_not_drivable_surface",
+        "physical_width_m": null,
+        "vehicle_permission": null
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            37.5574637,
+            55.8345272
+          ],
+          [
+            37.5583456,
+            55.8346998
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "approach_R2",
+      "properties": {
+        "name": "После S4 к R2 без пассажирских остановок",
+        "role_scenario": "conditional_research_extension",
+        "candidate": "R2",
+        "length_m": 180.35913259030826,
+        "role": "conceptual_centerline_not_drivable_surface",
+        "physical_width_m": null,
+        "vehicle_permission": null
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            37.5574637,
+            55.8345272
+          ],
+          [
+            37.5583456,
+            55.8346998
+          ],
+          [
+            37.5595451,
+            55.8349408
+          ],
+          [
+            37.5601771,
+            55.8350678
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "approach_R3",
+      "properties": {
+        "name": "После S4 к R3 без пассажирских остановок",
+        "role_scenario": "conditional_research_extension",
+        "candidate": "R3",
+        "length_m": 369.10777512229186,
+        "role": "conceptual_centerline_not_drivable_surface",
+        "physical_width_m": null,
+        "vehicle_permission": null
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            37.5574637,
+            55.8345272
+          ],
+          [
+            37.5583456,
+            55.8346998
+          ],
+          [
+            37.5595451,
+            55.8349408
+          ],
+          [
+            37.5601771,
+            55.8350678
+          ],
+          [
+            37.5611614,
+            55.8352743
+          ],
+          [
+            37.5630077,
+            55.8356477
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "R2_existing_loop",
+      "properties": {
+        "name": "К1: служебная петля — доступ не подтверждён",
+        "evidence": "mapped_network_candidate_BLOCKED_BY_PRIVATE_ACCESS",
+        "way_ids": [
+          "839891722",
+          "839891702",
+          "900013388",
+          "110775114"
+        ],
+        "length_m_including_alley": 537.1975154246388,
+        "barriers": [
+          {
+            "node": "7837513114",
+            "tags": {
+              "barrier": "gate"
+            }
+          },
+          {
+            "node": "7837513113",
+            "tags": {
+              "barrier": "lift_gate"
+            }
+          },
+          {
+            "node": "8361963704",
+            "tags": {
+              "access": "private",
+              "barrier": "gate"
+            }
+          }
+        ],
+        "restrictions_in_raw": [],
+        "access_status": "private on ways 839891722 and 900013388; gates/lift_gate; NOT approved",
+        "swept_path_fits": null,
+        "role_scenario": "existing_OSM_loop_unapproved",
+        "physical_width_m": null
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            37.5601771,
+            55.8350678
+          ],
+          [
+            37.56021,
+            55.8350148
+          ],
+          [
+            37.5602289,
+            55.8349849
+          ],
+          [
+            37.5604869,
+            55.834615
+          ],
+          [
+            37.5604427,
+            55.8345088
+          ],
+          [
+            37.5601906,
+            55.8344591
+          ],
+          [
+            37.5604963,
+            55.8339244
+          ],
+          [
+            37.560727,
+            55.8338702
+          ],
+          [
+            37.5611669,
+            55.8339553
+          ],
+          [
+            37.5614083,
+            55.8335583
+          ],
+          [
+            37.561698,
+            55.8336156
+          ],
+          [
+            37.5614351,
+            55.8340291
+          ],
+          [
+            37.5617234,
+            55.8340893
+          ],
+          [
+            37.5614639,
+            55.8344737
+          ],
+          [
+            37.5616258,
+            55.8345047
+          ],
+          [
+            37.5612095,
+            55.8351909
+          ],
+          [
+            37.5611944,
+            55.8352158
+          ],
+          [
+            37.5611614,
+            55.8352743
+          ],
+          [
+            37.5601771,
+            55.8350678
+          ]
+        ]
+      }
+    }
+  ]
+}

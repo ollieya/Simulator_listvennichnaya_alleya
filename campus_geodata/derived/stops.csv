@@ -1,0 +1,6 @@
+﻿id,name,latitude_deg,longitude_deg,east_m,north_m,status
+S1,Западный вход,55.8334969,37.5523897,21.29838890956517,8.060981241955623,zone_reference_NOT_boarding_coordinate
+S2,Корпус 3,55.8338034,37.553883,114.86878338627963,42.18779206414382,zone_reference_NOT_boarding_coordinate
+S3,Корпуса 2 и 24,55.8343238,37.5564721,277.0987546531024,100.13583583963991,zone_reference_NOT_boarding_coordinate
+S4,Подходы к корпусам 23/26,55.8345272,37.5574637,339.23006515504346,122.78656367121212,zone_reference_NOT_boarding_coordinate
+S5,Студгородок — следующий этап,55.836654,37.5679756,997.8417158597506,359.6834846127325,zone_reference_NOT_boarding_coordinate

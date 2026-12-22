@@ -1,0 +1,46 @@
+[
+  {
+    "provided_path": "C:\\Users\\HP\\Downloads\\Telegram Desktop\\IMG_6012.MOV",
+    "provided_name": "IMG_6012.MOV",
+    "stored_file": "../media/references/fieldwork/IMG_6012.MOV",
+    "bytes": 7152119,
+    "sha256": "d585fa70bf9f8049285189903750595453b5b287d9521985ffe00db54dc52151",
+    "duplicate_of": null,
+    "ingested_at_utc": "2026-11-01T12:06:42.646573+00:00",
+    "capture_date_status": "unverified; filename and filesystem times not used",
+    "source": "user supplied local media"
+  },
+  {
+    "provided_path": "C:\\Users\\HP\\Downloads\\Telegram Desktop\\IMG_6013.MOV",
+    "provided_name": "IMG_6013.MOV",
+    "stored_file": "../media/references/fieldwork/IMG_6013.MOV",
+    "bytes": 83175291,
+    "sha256": "ddee5f818e6a461b92f54a43acdad68d3ef158f0822ecf0686fa26f2fcfec1d7",
+    "duplicate_of": null,
+    "ingested_at_utc": "2026-11-01T12:06:42.854643+00:00",
+    "capture_date_status": "unverified; filename and filesystem times not used",
+    "source": "user supplied local media"
+  },
+  {
+    "provided_path": "C:\\Users\\HP\\Downloads\\Telegram Desktop\\photo_2_2026-11-01_14-46-07.jpg",
+    "provided_name": "photo_2_2026-11-01_14-46-07.jpg",
+    "stored_file": "../media/references/fieldwork/photo_2_2026-11-01_14-46-07.jpg",
+    "bytes": 1089669,
+    "sha256": "5c2cb53e9794854ed83b863bf97803fbdc7800e145e93c43a634d8b0f6785d6d",
+    "duplicate_of": null,
+    "ingested_at_utc": "2026-11-01T12:06:42.862301+00:00",
+    "capture_date_status": "unverified; filename and filesystem times not used",
+    "source": "user supplied local media"
+  },
+  {
+    "provided_path": "C:\\Users\\HP\\Downloads\\Telegram Desktop\\photo_2_2026-11-01_15-03-30.jpg",
+    "provided_name": "photo_2_2026-11-01_15-03-30.jpg",
+    "stored_file": "../media/references/fieldwork/photo_2_2026-11-01_14-46-07.jpg",
+    "bytes": 1089669,
+    "sha256": "5c2cb53e9794854ed83b863bf97803fbdc7800e145e93c43a634d8b0f6785d6d",
+    "duplicate_of": "photo_2_2026-11-01_14-46-07.jpg",
+    "ingested_at_utc": "2026-11-01T12:06:42.865249+00:00",
+    "capture_date_status": "unverified; filename and filesystem times not used",
+    "source": "user supplied local media"
+  }
+]

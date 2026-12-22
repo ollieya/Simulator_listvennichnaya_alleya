@@ -1,0 +1,9 @@
+{
+  "updated": "2026-11-02",
+  "required": ["IMG_6012.MOV", "IMG_6013.MOV"],
+  "available_and_analyzed": ["IMG_6012.MOV", "IMG_6013.MOV"],
+  "excluded_by_user": ["IMG_6014", "IMG_6015", "IMG_6016"],
+  "exclusion_reason": "The user confirmed these show a different part of the road.",
+  "missing_video_blocker": false,
+  "outside_video_coverage": "Use preserved OSM and official sources; retain unknown widths, edges, heights and obstacles."
+}

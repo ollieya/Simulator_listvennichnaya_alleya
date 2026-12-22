@@ -1,0 +1,35 @@
+{
+  "checked_on": "2026-11-01",
+  "available": [
+    {
+      "file": "IMG_6012.MOV",
+      "found_path": "C:/Users/HP/Downloads/Telegram Desktop/IMG_6012.MOV",
+      "preserved_path": "../media/references/fieldwork/IMG_6012.MOV",
+      "bytes": 7152119,
+      "sha256": "d585fa70bf9f8049285189903750595453b5b287d9521985ffe00db54dc52151",
+      "analysis": "existing frames and alignment reused; no redundant decoding"
+    },
+    {
+      "file": "IMG_6013.MOV",
+      "found_path": "C:/Users/HP/Downloads/Telegram Desktop/IMG_6013.MOV",
+      "preserved_path": "../media/references/fieldwork/IMG_6013.MOV",
+      "bytes": 83175291,
+      "sha256": "ddee5f818e6a461b92f54a43acdad68d3ef158f0822ecf0686fa26f2fcfec1d7",
+      "analysis": "existing frames and alignment reused; no redundant decoding"
+    }
+  ],
+  "missing": [
+    "IMG_6014.mp4/MOV",
+    "IMG_6015.mp4/MOV",
+    "IMG_6016.mp4/MOV"
+  ],
+  "mp4_versions_found": [],
+  "searched_roots": [
+    "C:/Users/HP/Downloads",
+    "C:/Users/HP/Desktop",
+    "C:/Users/HP/Videos",
+    "C:/Users/HP/Documents",
+    "C:/Users/HP/.codex/attachments"
+  ],
+  "all_five_analyzed": false
+}

@@ -1,0 +1,128 @@
+{
+  "type": "FeatureCollection",
+  "name": "candidate_loops",
+  "attribution": "© OpenStreetMap contributors; ODbL 1.0; https://www.openstreetmap.org/copyright",
+  "coordinate_system": "WGS84 longitude,latitude; RFC7946",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "K1",
+      "properties": {
+        "name": "К1: служебная петля — доступ не подтверждён",
+        "evidence": "mapped_network_candidate_BLOCKED_BY_PRIVATE_ACCESS",
+        "way_ids": [
+          "839891722",
+          "839891702",
+          "900013388",
+          "110775114"
+        ],
+        "length_m_including_alley": 537.1975154246388,
+        "barriers": [
+          {
+            "node": "7837513114",
+            "tags": {
+              "barrier": "gate"
+            }
+          },
+          {
+            "node": "7837513113",
+            "tags": {
+              "barrier": "lift_gate"
+            }
+          },
+          {
+            "node": "8361963704",
+            "tags": {
+              "access": "private",
+              "barrier": "gate"
+            }
+          }
+        ],
+        "restrictions_in_raw": [],
+        "access_status": "private on ways 839891722 and 900013388; gates/lift_gate; NOT approved",
+        "swept_path_fits": null
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            37.5601771,
+            55.8350678
+          ],
+          [
+            37.56021,
+            55.8350148
+          ],
+          [
+            37.5602289,
+            55.8349849
+          ],
+          [
+            37.5604869,
+            55.834615
+          ],
+          [
+            37.5604427,
+            55.8345088
+          ],
+          [
+            37.5601906,
+            55.8344591
+          ],
+          [
+            37.5604963,
+            55.8339244
+          ],
+          [
+            37.560727,
+            55.8338702
+          ],
+          [
+            37.5611669,
+            55.8339553
+          ],
+          [
+            37.5614083,
+            55.8335583
+          ],
+          [
+            37.561698,
+            55.8336156
+          ],
+          [
+            37.5614351,
+            55.8340291
+          ],
+          [
+            37.5617234,
+            55.8340893
+          ],
+          [
+            37.5614639,
+            55.8344737
+          ],
+          [
+            37.5616258,
+            55.8345047
+          ],
+          [
+            37.5612095,
+            55.8351909
+          ],
+          [
+            37.5611944,
+            55.8352158
+          ],
+          [
+            37.5611614,
+            55.8352743
+          ],
+          [
+            37.5601771,
+            55.8350678
+          ]
+        ]
+      }
+    }
+  ]
+}

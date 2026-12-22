@@ -1,0 +1,309 @@
+{
+  "type": "FeatureCollection",
+  "name": "proposals",
+  "attribution": "© OpenStreetMap contributors; ODbL 1.0; https://www.openstreetmap.org/copyright",
+  "coordinate_system": "local ENU metres; see crs.json; NOT RFC7946",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "S1",
+      "properties": {
+        "name": "Западный вход",
+        "evidence": "proposal_requires_survey",
+        "phase": 1,
+        "reference_osm_node": 12716156195,
+        "reference_role": "zone_locator_on_axis_NOT_boarding_point",
+        "extent_m": null,
+        "boarding_lonlat": null,
+        "pedestrian_clearance_m": null,
+        "turn_feasibility": "unknown",
+        "note": "Северная/южная стороны и проход через столбики требуют обмера"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.29838890956517,
+          8.060981241955623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "S2",
+      "properties": {
+        "name": "Корпус 3",
+        "evidence": "proposal_requires_survey",
+        "phase": 1,
+        "reference_osm_node": 6775178247,
+        "reference_role": "zone_locator_on_axis_NOT_boarding_point",
+        "extent_m": null,
+        "boarding_lonlat": null,
+        "pedestrian_clearance_m": null,
+        "turn_feasibility": "unknown",
+        "note": "Подход к корпусу 3 с северной стороны; обратное направление требует отдельной точки"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.86878338627963,
+          42.18779206414382
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "S3",
+      "properties": {
+        "name": "Корпуса 2 и 24",
+        "evidence": "proposal_requires_survey",
+        "phase": 1,
+        "reference_osm_node": 663604816,
+        "reference_role": "zone_locator_on_axis_NOT_boarding_point",
+        "extent_m": null,
+        "boarding_lonlat": null,
+        "pedestrian_clearance_m": null,
+        "turn_feasibility": "unknown",
+        "note": "Южные подходы к корпусам 2/24; посадочные точки ещё не определены"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          277.0987546531024,
+          100.13583583963991
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "S4",
+      "properties": {
+        "name": "Подходы к корпусам 23/26",
+        "evidence": "proposal_requires_survey",
+        "phase": 1,
+        "reference_osm_node": 5888917076,
+        "reference_role": "zone_locator_on_axis_NOT_boarding_point",
+        "extent_m": null,
+        "boarding_lonlat": null,
+        "pedestrian_clearance_m": null,
+        "turn_feasibility": "unknown",
+        "note": "Северные подходы; разворот не подтверждён"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          339.23006515504346,
+          122.78656367121212
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "S5",
+      "properties": {
+        "name": "Студгородок — следующий этап",
+        "evidence": "proposal_requires_survey",
+        "phase": 2,
+        "reference_osm_node": 8006259868,
+        "reference_role": "zone_locator_on_axis_NOT_boarding_point",
+        "extent_m": null,
+        "boarding_lonlat": null,
+        "pedestrian_clearance_m": null,
+        "turn_feasibility": "unknown",
+        "note": "Подход к общежитию 3 и далее к 4/5; точка на оси лишь ориентир зоны"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          997.8417158597506,
+          359.6834846127325
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route-phase-1",
+      "properties": {
+        "name": "Четыре зоны: концепция туда/обратно",
+        "phase": 1,
+        "evidence": "proposal_following_mapped_axis",
+        "vehicle_access": "unconfirmed",
+        "physical_width_m": null,
+        "not_a_drivable_surface": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -16.31064301723373,
+            -5.188357276001379
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.8772520395427459,
+            0.44535527757374205
+          ],
+          [
+            21.29838890956517,
+            8.060981241955623
+          ],
+          [
+            76.4269572458023,
+            28.470004135807677
+          ],
+          [
+            114.86878338627963,
+            42.18779206414382
+          ],
+          [
+            164.7519380833503,
+            59.992474400561015
+          ],
+          [
+            277.0987546531024,
+            100.13583583963991
+          ],
+          [
+            310.7710522702953,
+            112.35198488573656
+          ],
+          [
+            339.23006515504346,
+            122.78656367121212
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route-phase-2",
+      "properties": {
+        "name": "Продолжение территории и будущей трассы",
+        "phase": 2,
+        "evidence": "proposal_following_mapped_axis",
+        "vehicle_access": "unconfirmed",
+        "physical_width_m": null,
+        "not_a_drivable_surface": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            339.23006515504346,
+            122.78656367121212
+          ],
+          [
+            394.48737212355957,
+            142.0083158802474
+          ],
+          [
+            469.64371680175964,
+            168.8484562382192
+          ],
+          [
+            509.24218356674226,
+            182.99295405434248
+          ],
+          [
+            570.9136476223244,
+            205.99209888793234
+          ],
+          [
+            686.5923331602796,
+            247.58278325415193
+          ],
+          [
+            759.207558312327,
+            273.7372417401641
+          ],
+          [
+            803.665989474066,
+            289.4774276750638
+          ],
+          [
+            818.0884856771922,
+            295.1695381672689
+          ],
+          [
+            878.0903384371297,
+            316.8032710775568
+          ],
+          [
+            938.461296837894,
+            338.2820399954411
+          ],
+          [
+            997.8417158597506,
+            359.6834846127325
+          ],
+          [
+            1059.050919874362,
+            381.7653557942703
+          ],
+          [
+            1083.177394544572,
+            390.18853007869956
+          ],
+          [
+            1116.2938956017426,
+            402.0656472144875
+          ],
+          [
+            1164.5022506235005,
+            419.6364579996813
+          ],
+          [
+            1167.2212355243432,
+            420.5056318131508
+          ],
+          [
+            1172.1643106145152,
+            421.94323587197823
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "T1",
+      "properties": {
+        "name": "Кандидат обследования разворота T1",
+        "evidence": "unverified_no_turn_surface",
+        "note": "Западная зона: столбики; выезд на Тимирязевский проезд не принят как разворот",
+        "clear_space_m": null,
+        "swept_path_fits": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.29838890956517,
+          8.060981241955623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "T4",
+      "properties": {
+        "name": "Кандидат обследования разворота T4",
+        "evidence": "unverified_no_turn_surface",
+        "note": "Узел у подходов 23/26: только место обследования, площадка не подтверждена",
+        "clear_space_m": null,
+        "swept_path_fits": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          339.23006515504346,
+          122.78656367121212
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+﻿name,osm_feature,address,official_source_in_raw,confidence
+Корпус 2,way/32791585,"Лиственничная аллея, 4",official_addresses.html,address_and_scheme_match_not_field_verified
+Корпус 3,way/32791874,"Лиственничная аллея, 3",official_addresses.html,address_and_scheme_match_not_field_verified
+Корпус 24,way/32791586,"Лиственничная аллея, 6",campus_identification.png,address_and_scheme_match_not_field_verified
+Корпус 23,way/32791837,"Лиственничная аллея, 7 с2",official_addresses.html;campus_identification.png,address_and_scheme_match_not_field_verified
+Корпус 26,way/32791835,"Лиственничная аллея, 7",official_addresses.html;campus_identification.png,address_and_scheme_match_not_field_verified
+Корпус 25,way/32791294,"Лиственничная аллея, 16А к2",official_addresses.html;campus_identification.png,address_and_scheme_match_not_field_verified
+Общежитие 3,way/27874463,"Лиственничная аллея, 16",dormitories.html;campus_identification.png,address_and_scheme_match_not_field_verified
+Общежитие 4,way/32791292,"Лиственничная аллея, 16А к4",dormitories.html;campus_identification.png,address_and_scheme_match_not_field_verified
+Общежитие 5,way/32791293,"Лиственничная аллея, 16А к3",dormitories.html;campus_identification.png,address_and_scheme_match_not_field_verified
