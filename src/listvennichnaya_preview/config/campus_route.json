@@ -1,0 +1,63 @@
+{
+  "id": "C1",
+  "name": "Учебная аллея",
+  "status": "proposed_demonstration_route_not_existing_service",
+  "direction": "proposed_two_way_right_hand_terminal_turns_unresolved",
+  "lane_offset_m": 1.55,
+  "platform_length_m": 8.0,
+  "platform_depth_m": 2.4,
+  "connector_width_m": 1.8,
+  "stops": [
+    {
+      "id": "A",
+      "name": "Западный вход",
+      "role": "start",
+      "station_from_S1_m": 30,
+      "side": -1,
+      "shelter": true,
+      "basis": "Western teaching approach; access towards building12, not its facade doorway"
+    },
+    {
+      "id": "02",
+      "name": "Корпус 3",
+      "role": "intermediate",
+      "station_from_S1_m": 120,
+      "side": -1,
+      "shelter": false
+    },
+    {
+      "id": "03",
+      "name": "Корпуса 2 и 24",
+      "role": "intermediate",
+      "station_from_S1_m": 240,
+      "side": -1,
+      "shelter": false
+    },
+    {
+      "id": "B",
+      "name": "Корпус 26",
+      "role": "intermediate",
+      "station_from_S1_m": 320,
+      "side": -1,
+      "shelter": false
+    },
+    {
+      "id": "E",
+      "name": "Восточная аллея",
+      "station_from_S1_m": 1110,
+      "role": "finish",
+      "side": -1,
+      "shelter": false,
+      "marker_only": true,
+      "basis": "Proposed landmark near eastern buildings, no verified passenger platform"
+    }
+  ],
+  "basis": "Existing avenue alignment only. No new pavement or curb changes. Return at both ends unresolved from saved sources.",
+  "return_status": "UNRESOLVED_AT_BOTH_ENDS",
+  "stop_equipment": "Proposed removable stop signs, benches and terminal canopies at existing sidewalk edges; no paving or curb edits",
+  "east_offset_m": 1.22,
+  "taper_m": [
+    350,
+    390
+  ]
+}
