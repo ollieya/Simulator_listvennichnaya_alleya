@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="educational_shuttle">
+  <xacro:arg name="drive" default="false" /><xacro:property name="drive_mode" value="${'$(arg drive)' == 'true'}" /><xacro:macro name="side_details" params="sign">
+      <link name="side_${sign}_Teal_link" /><joint name="side_${sign}_Teal_link_fixed" type="fixed"><parent link="base_link" /><child link="side_${sign}_Teal_link" /></joint><gazebo reference="side_${sign}_Teal_link" /><link name="side_${sign}_Glass_link" /><joint name="side_${sign}_Glass_link_fixed" type="fixed"><parent link="base_link" /><child link="side_${sign}_Glass_link" /></joint><gazebo reference="side_${sign}_Glass_link" /><link name="side_${sign}_Headlight_link"><xacro:if value="${sign == 1}"><visual><geometry><mesh filename="package://vehicle_description/meshes/shuttle_lamp.dae" scale="${L/5.5} ${B/1.94} ${(p['height']-R)/2.16}" /></geometry></visual></xacro:if></link><joint name="side_${sign}_Headlight_link_fixed" type="fixed"><parent link="base_link" /><child link="side_${sign}_Headlight_link" /></joint><gazebo reference="side_${sign}_Headlight_link" /><link name="side_${sign}_Tail_link"><xacro:if value="${sign == 1}"><visual><geometry><mesh filename="package://vehicle_description/meshes/shuttle_red.dae" scale="${L/5.5} ${B/1.94} ${(p['height']-R)/2.16}" /></geometry></visual></xacro:if></link><joint name="side_${sign}_Tail_link_fixed" type="fixed"><parent link="base_link" /><child link="side_${sign}_Tail_link" /></joint><gazebo reference="side_${sign}_Tail_link" /></xacro:macro>
+    <xacro:arg name="robot_namespace" default="shuttle" />
+  <xacro:arg name="parameters" default="$(find vehicle_description)/config/shuttle.yaml" />
+  <xacro:property name="p" value="${xacro.load_yaml('$(arg parameters)')}" />
+  <xacro:property name="R" value="${p['wheel_radius']}" />
+  <xacro:property name="W" value="${p['wheel_width']}" />
+  <xacro:property name="L" value="${p['length']}" />
+  <xacro:property name="B" value="${p['body_width']}" />
+  <xacro:property name="cabin_bottom" value="${R+0.04}" />
+  <xacro:property name="cabin_height" value="${p['height']-R-cabin_bottom}" />
+  <material name="Ivory"><color rgba="0.88 0.92 0.91 1" /></material>
+  <material name="Glass"><color rgba="0.055 0.15 0.20 1" /></material>
+  <material name="Teal"><color rgba="0.015 0.43 0.46 1" /></material>
+  <material name="Rubber"><color rgba="0.035 0.04 0.045 1" /></material>
+  <material name="Metal"><color rgba="0.48 0.53 0.56 1" /></material>
+  <material name="Headlight"><color rgba="1 0.98 0.75 1" /></material>
+  <material name="Tail"><color rgba="0.8 0.025 0.02 1" /></material>
+  <xacro:macro name="box_visual" params="name xyz size material">
+    </xacro:macro>
+  <xacro:macro name="cuboid_inertia" params="mass x y z xyz">
+    <inertial><origin xyz="${xyz}" /><mass value="${mass}" />
+      <inertia ixx="${mass*(y*y+z*z)/12}" iyy="${mass*(x*x+z*z)/12}" izz="${mass*(x*x+y*y)/12}" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </xacro:macro>
+  <link name="base_link">
+    <xacro:cuboid_inertia mass="${p['body_mass']}" x="${p['inertia_length']}" y="${p['inertia_width']}" z="${p['inertia_height']}" xyz="${p['body_com_x']} ${p['body_com_y']} ${p['body_com_z']}" />
+    <collision name="cabin"><origin xyz="0 0 ${cabin_bottom+cabin_height/2}" /><geometry><box size="${L-0.5} ${B-0.04} ${cabin_height-0.08}" /></geometry></collision>
+    <collision name="battery"><origin xyz="0 0 ${p['ground_clearance']-R+0.2}" /><geometry><box size="${p['wheelbase']-2*R-0.12} 1.38 0.4" /></geometry></collision>
+    <visual><geometry><mesh filename="package://vehicle_description/meshes/shuttle_white.dae" scale="${L/5.5} ${B/1.94} ${(p['height']-R)/2.16}" /></geometry></visual></link>
+  <xacro:macro name="transmission" params="joint">
+    <transmission name="${joint}_transmission"><type>transmission_interface/SimpleTransmission</type>
+      <joint name="${joint}"><hardwareInterface>${'hardware_interface/EffortJointInterface' if drive_mode and 'wheel_joint' in joint else 'hardware_interface/PositionJointInterface'}</hardwareInterface></joint>
+      <actuator name="${joint}_actuator"><mechanicalReduction>1</mechanicalReduction></actuator>
+    </transmission>
+  </xacro:macro>
+  <xacro:macro name="wheel" params="name parent xyz">
+    <link name="${name}_wheel_link">
+      <inertial><mass value="${p['wheel_mass']}" /><inertia ixx="${p['wheel_mass']*(3*R*R+W*W)/12}" iyy="${p['wheel_mass']*R*R/2}" izz="${p['wheel_mass']*(3*R*R+W*W)/12}" ixy="0" ixz="0" iyz="0" /></inertial>
+      <collision name="rolling_contact"><origin rpy="${pi/2} 0 0" /><geometry><cylinder radius="${R}" length="${W}" /></geometry></collision>
+    <visual><geometry><mesh filename="package://vehicle_description/meshes/shuttle_wheel_tire.dae" scale="${R/0.34} ${W/0.26} ${R/0.34}" /></geometry></visual></link>
+    <joint name="${name}_wheel_joint" type="continuous"><parent link="${parent}" /><child link="${name}_wheel_link" /><origin xyz="${xyz}" /><axis xyz="0 1 0" /><limit effort="${p['wheel_effort']}" velocity="${p['wheel_speed_limit']}" /><dynamics damping="${p['joint_damping']}" friction="0" /></joint>
+    <xacro:transmission joint="${name}_wheel_joint" />
+    <gazebo reference="${name}_wheel_link"><mu1>${p['contact_mu']}</mu1><mu2>${p['contact_mu']}</mu2><kp>${p['contact_kp']}</kp><kd>${p['contact_kd']}</kd><minDepth>0.001</minDepth><maxVel>0.05</maxVel></gazebo>
+  <link name="${name}_rim_link"><visual><geometry><mesh filename="package://vehicle_description/meshes/shuttle_wheel_rim.dae" scale="${R/0.34} ${W/0.26} ${R/0.34}" /></geometry></visual></link><joint name="${name}_rim_link_fixed" type="fixed"><parent link="${name}_wheel_link" /><child link="${name}_rim_link" /></joint><gazebo reference="${name}_rim_link" /><gazebo reference="${name}_wheel_link" /></xacro:macro>
+  <xacro:macro name="front" params="name sign">
+    <link name="${name}_knuckle_link"><xacro:cuboid_inertia mass="${p['knuckle_mass']}" x="${p['knuckle_size']}" y="${p['knuckle_size']}" z="${p['knuckle_size']}" xyz="0 0 0" /></link>
+    <joint name="${name}_steering_joint" type="revolute"><parent link="base_link" /><child link="${name}_knuckle_link" /><origin xyz="${p['wheelbase']/2} ${sign*p['front_track']/2} 0" /><axis xyz="0 0 1" /><limit lower="${-p['steering_limit']}" upper="${p['steering_limit']}" effort="${p['steering_effort']}" velocity="${p['steering_rate']}" /><dynamics damping="${p['joint_damping']}" friction="0" /></joint>
+    <xacro:transmission joint="${name}_steering_joint" />
+    <xacro:wheel name="${name}" parent="${name}_knuckle_link" xyz="0 0 0" />
+  </xacro:macro>
+  <xacro:front name="front_left" sign="1" /><xacro:front name="front_right" sign="-1" />
+  <xacro:wheel name="rear_left" parent="base_link" xyz="${-p['wheelbase']/2} ${p['rear_track']/2} 0" />
+  <xacro:wheel name="rear_right" parent="base_link" xyz="${-p['wheelbase']/2} ${-p['rear_track']/2} 0" />
+  <gazebo><plugin name="gazebo_ros_control" filename="libgazebo_ros_control.so"><robotNamespace>/$(arg robot_namespace)</robotNamespace><robotParam>/$(arg robot_namespace)/robot_description</robotParam><controlPeriod>0.001</controlPeriod></plugin></gazebo>
+<link name="body_Teal_link"><visual><geometry><mesh filename="package://vehicle_description/meshes/shuttle_trim.dae" scale="${L/5.5} ${B/1.94} ${(p['height']-R)/2.16}" /></geometry></visual></link><joint name="body_Teal_link_fixed" type="fixed"><parent link="base_link" /><child link="body_Teal_link" /></joint><gazebo reference="body_Teal_link" /><link name="body_Glass_link"><visual><geometry><mesh filename="package://vehicle_description/meshes/shuttle_glass.dae" scale="${L/5.5} ${B/1.94} ${(p['height']-R)/2.16}" /></geometry></visual></link><joint name="body_Glass_link_fixed" type="fixed"><parent link="base_link" /><child link="body_Glass_link" /></joint><gazebo reference="body_Glass_link" /><link name="body_Headlight_link"><visual><geometry><mesh filename="package://vehicle_description/meshes/shuttle_metal_body.dae" scale="${L/5.5} ${B/1.94} ${(p['height']-R)/2.16}" /></geometry></visual></link><joint name="body_Headlight_link_fixed" type="fixed"><parent link="base_link" /><child link="body_Headlight_link" /></joint><gazebo reference="body_Headlight_link" /><xacro:side_details sign="1" /><xacro:side_details sign="-1" />
+    
+    <gazebo reference="base_link" /></robot>
