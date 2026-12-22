@@ -1,0 +1,10 @@
+forward_limit: 2.0
+reverse_limit: 0.5
+acceleration_limit: 0.5
+deceleration_limit: 1.0
+command_timeout: 0.5
+state_timeout: 0.3
+steering_rate_limit: 0.3
+pause_detection_timeout: 0.2
+reverse_stop_speed: 0.02
+reverse_dwell: 0.2

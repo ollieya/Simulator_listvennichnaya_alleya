@@ -1,0 +1,24 @@
+# Steering PositionJointInterface uses PID -> bounded torque, never SetPosition.
+# Wheel transmissions are EffortJointInterface in drive mode. Front effort=0:
+# no position/velocity controller or hidden position servo on the front wheels.
+joint_state_controller:
+  type: joint_state_controller/JointStateController
+  publish_rate: 50
+gazebo_ros_control:
+  pid_gains:
+    front_left_steering_joint: {p: 6000.0, i: 0.0, d: 250.0, i_clamp: 0.0}
+    front_right_steering_joint: {p: 6000.0, i: 0.0, d: 250.0, i_clamp: 0.0}
+front_left_steering_drive:
+  type: position_controllers/JointPositionController
+  joint: front_left_steering_joint
+front_right_steering_drive:
+  type: position_controllers/JointPositionController
+  joint: front_right_steering_joint
+rear_left_velocity:
+  type: effort_controllers/JointVelocityController
+  joint: rear_left_wheel_joint
+  pid: {p: 1000.0, i: 100.0, d: 0.0, i_clamp: 300.0, antiwindup: true}
+rear_right_velocity:
+  type: effort_controllers/JointVelocityController
+  joint: rear_right_wheel_joint
+  pid: {p: 1000.0, i: 100.0, d: 0.0, i_clamp: 300.0, antiwindup: true}
