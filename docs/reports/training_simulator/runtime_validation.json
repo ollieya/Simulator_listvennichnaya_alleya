@@ -1,0 +1,37 @@
+{
+  "toggle_off_on": true,
+  "messages_in_4_wall_seconds": {
+    "cloud": 8,
+    "odom": 85,
+    "imu": 42,
+    "front": 13,
+    "rear": 13,
+    "annotated": 13,
+    "detections": 13,
+    "range_front": 8,
+    "range_rear": 8,
+    "range_left": 8,
+    "range_right": 8
+  },
+  "cloud_points": 2880,
+  "known_wall_range_m": 5.150047779083252,
+  "expected_wall_range_m": 5.1534736436251105,
+  "lidar_wall_reflections": 56,
+  "lidar_wall_highlighted": true,
+  "divider_detections": {
+    "stamp": 39.189,
+    "detections": [
+      {
+        "label": "marking candidates",
+        "segments": 7,
+        "method": "color_and_line_heuristic"
+      }
+    ]
+  },
+  "straight_drive": {
+    "actual_distance_m": 3.2240284173739595,
+    "odometry_distance_m": 3.221345314927077
+  },
+  "passed": true,
+  "checked_at": "2026-12-21 22:52:05"
+}

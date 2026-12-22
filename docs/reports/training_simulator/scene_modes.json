@@ -1,0 +1,116 @@
+{
+  "modes": [
+    {
+      "state": "off",
+      "actual_private_geometry": false,
+      "project_lawn": false,
+      "vehicle_present": true,
+      "pause_preserved": true
+    },
+    {
+      "state": "on",
+      "actual_private_geometry": true,
+      "project_lawn": true,
+      "vehicle_present": true,
+      "pause_preserved": true
+    },
+    {
+      "state": "off",
+      "actual_private_geometry": false,
+      "project_lawn": false,
+      "vehicle_present": true,
+      "pause_preserved": true
+    }
+  ],
+  "canonical_assets": [
+    {
+      "name": "curbs.dae",
+      "original_restored": true
+    },
+    {
+      "name": "curbs_visual.dae",
+      "original_restored": true
+    },
+    {
+      "name": "ramp.dae",
+      "original_restored": true
+    },
+    {
+      "name": "ramp_visual.dae",
+      "original_restored": true
+    },
+    {
+      "name": "road.dae",
+      "original_restored": true
+    },
+    {
+      "name": "road_visual.dae",
+      "original_restored": true
+    },
+    {
+      "name": "speed_bumps.dae",
+      "original_restored": true
+    },
+    {
+      "name": "speed_bumps_visual.dae",
+      "original_restored": true
+    },
+    {
+      "name": "walkways.dae",
+      "original_restored": true
+    },
+    {
+      "name": "walkways_visual.dae",
+      "original_restored": true
+    },
+    {
+      "name": "alley_reference_row_sprays_0.dae",
+      "original_restored": true
+    },
+    {
+      "name": "alley_reference_row_sprays_1.dae",
+      "original_restored": true
+    },
+    {
+      "name": "alley_reference_row_sprays_2.dae",
+      "original_restored": true
+    },
+    {
+      "name": "avenue_larch_needles_0_0_0.dae",
+      "original_restored": true
+    },
+    {
+      "name": "avenue_larch_needles_1_0_0.dae",
+      "original_restored": true
+    },
+    {
+      "name": "avenue_larch_needles_2_0_0.dae",
+      "original_restored": true
+    },
+    {
+      "name": "avenue_larch_stems_0_0.dae",
+      "original_restored": true
+    },
+    {
+      "name": "avenue_larch_stems_0_0_visual.dae",
+      "original_restored": true
+    },
+    {
+      "name": "lod_avenue_foliage_0_0.dae",
+      "original_restored": true
+    },
+    {
+      "name": "lod_avenue_stems_0_0.dae",
+      "original_restored": true
+    },
+    {
+      "name": "wood_trunks_benches.dae",
+      "original_restored": true
+    },
+    {
+      "name": "wood_trunks_benches_visual.dae",
+      "original_restored": true
+    }
+  ],
+  "passed": true
+}

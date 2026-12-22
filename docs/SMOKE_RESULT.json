@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "checks": {
+    "world_models": [
+      "listvennichnaya_preview_environment",
+      "listvennichnaya_project_route",
+      "shuttle"
+    ],
+    "/shuttle/odom": "received",
+    "/shuttle/imu": "received",
+    "/shuttle/lidar/points": "received",
+    "/shuttle/front_camera/image_raw": "received"
+  }
+}

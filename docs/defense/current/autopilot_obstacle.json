@@ -1,0 +1,25 @@
+{
+  "stopped": {
+    "active": true,
+    "state": "Препятствие",
+    "progress_m": 66.11052480342998,
+    "length_m": 2301.3636358261956,
+    "speed": 0.048928404222620236,
+    "steering": -0.00011810453298808416,
+    "obstacle_m": 1.4605273008346558,
+    "cross_track_m": 0.0003952199924296283,
+    "localization": "gazebo_ground_truth"
+  },
+  "resumed": {
+    "active": true,
+    "state": "Движение",
+    "progress_m": 66.11263919720378,
+    "length_m": 2301.3636358261956,
+    "speed": 0.3966284473880934,
+    "steering": -0.00011342613385874175,
+    "obstacle_m": 8.0,
+    "cross_track_m": 0.00041628270018997227,
+    "localization": "gazebo_ground_truth"
+  },
+  "passed": true
+}
