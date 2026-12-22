@@ -23,7 +23,10 @@ bash scripts/run.sh alley project standard
 
 ## Материалы проекта
 
-- [Сравнение с реальностью](media/comparison)
-- [Видео и скриншоты симулятора](media/simulator)
+- [Сравнение с реальностью](media/comparison/Listvennichnaya_comparison.pdf)
+- [Видео маршрута](media/simulator/videos)
+- [Скриншоты симулятора](media/simulator/photos)
+
+Исходные фото и видео съёмки сохранены отдельно, для запуска не нужны.
 
 Геоданные: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL 1.0. Источники карт и фотографий указаны в [реестре материалов](campus_geodata/raw/manifest.json); лицензии на внешние фото отдельно не установлены.
